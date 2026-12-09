@@ -34,7 +34,7 @@ client (intake, status, changelog, deploy plan) live in the `business-studio` re
   FAQAccordion, VideoModal, CartDrawer, BackorderModal (never shows stock numbers).
 - `src/data/*.js` — **all site content lives here, not in JSX.**
   - `products.js`: 7 products (`stub-ease-ii-system` core kit; `seii-cap`, `bend-ease`,
-    `stand-ease` components "Included in Kit Only"; `seg18-riser-ease` and `stub-down`
+    `stand-ease` components "Included in Kit Only"; `sog-ease` (spotlight: src/data/sogEase.js + components/SogEaseSpotlight.jsx) and `stub-down`
     coming soon; `stub-ease-original` special order) with slug/status/specs/gallery/cta,
     plus `submittals` (7 PDFs) and `metallicTransitionOptions`.
   - `inventory.js`: kit SKUs `SE2-{34|1}-{8|12}-{10|25}` and component SKUs with QOH (2026

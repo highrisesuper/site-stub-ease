@@ -140,24 +140,24 @@ export const products = [
     purchasable: false,
   },
   {
-    slug: 'seg18-riser-ease',
+    slug: 'sog-ease',
     status: 'coming-soon',
     statusLabel: 'In Development',
-    name: 'SEG18 + Riser-EASE™',
-    tagline: 'Coming soon — for below-grade and riser applications.',
-    image: 'https://stubease.pplx.app/images/products/riser-ease-clean.jpg',
-    gallery: [
-      'https://stubease.pplx.app/images/products/riser-ease-clean.jpg',
-      'https://stubease.pplx.app/images/seg18-stake-clean.png',
-    ],
+    name: 'SOG-EASE™',
+    tagline: 'Coming soon — set to elevation for slab-on-grade.',
+    image: '/images/products/sog-ease-hero.jpg',
+    gallery: ['/images/products/sog-ease-hero.jpg', '/images/products/sog-ease-in-grade.jpg'],
     description:
-      'Two components that work in tandem for below-grade and riser applications. The SEG18 is an 18" Z80 galvanized grade stake driven into grade with an impact driver — features an integrated hex attachment point so you hit your exact elevation without guesswork. Riser-EASE™ click-locks onto the SEG18 to accept conduit rising from below the slab, replacing Bend-EASE™ in vertical riser configurations. Patent Pending 19/022,537.',
+      'A set-to-elevation fitting for slab-on-grade work. The SOG-EASE™ fitting seats in an 18" galvanized steel stake that you drive into the subgrade with an impact driver. Shoot grade on the tab, drive until you are on elevation, and the Stub-EASE II™ convex cap finishes flush with the top of the slab. Built for data centers, warehouses and every large slab-on-grade pour where hundreds of conduit locations have to land at the right height. SOG-EASE™ is not a replacement for the original Stub-EASE® — it adds the ability to set the elevation.',
     specs: [
-      { label: 'SEG18 height', value: '18" — impact driver hex drive for precision elevation setting' },
-      { label: 'SEG18 material', value: 'Same Z80 galvanized steel as SE8 and SE12' },
-      { label: 'Riser-EASE™ engagement', value: 'Dual click-lock to Stand-EASE™ (two engagement points)' },
-      { label: 'Riser-EASE™ connection', value: 'PVC glue socket bell-end accepts Schedule 40/80 riser' },
-      { label: 'Trade sizes', value: '3/4" and 1"' },
+      { label: 'Application', value: 'Set-to-elevation, slab-on-grade' },
+      { label: 'Trade sizes', value: '1/2" · 3/4" · 1" · 1-1/4" · 1-1/2" · 2"' },
+      { label: 'Stake', value: '18" galvanized steel, one stake for every trade size' },
+      { label: 'Drive', value: '1/4" square drive socket over the stake, for an impact driver' },
+      { label: 'Grade check', value: 'Tab flush with finished slab, for your grade rod' },
+      { label: 'Elevation marks', value: '1" to 7" below finished slab, every 1/2"' },
+      { label: 'Conduit', value: 'Schedule 40 PVC socket' },
+      { label: 'Cap', value: 'Stub-EASE II™ convex cap' },
     ],
     cta: 'Get Notified',
     ctaLink: '/contact',
@@ -223,4 +223,6 @@ export const metallicTransitionOptions = [
   },
 ]
 
-export const getProductBySlug = (slug) => products.find((p) => p.slug === slug)
+// Old links to the retired SEG18 + Riser-EASE™ card open SOG-EASE™.
+const SLUG_ALIASES = { 'seg18-riser-ease': 'sog-ease' }
+export const getProductBySlug = (slug) => products.find((p) => p.slug === (SLUG_ALIASES[slug] ?? slug))
