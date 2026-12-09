@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import PageHero from '../components/PageHero.jsx'
 import Reveal from '../components/Reveal.jsx'
+import SogEaseSpotlight from '../components/SogEaseSpotlight.jsx'
 import BackorderModal from '../components/BackorderModal.jsx'
 import { products, submittals } from '../data/products.js'
 import { getKitSku } from '../data/inventory.js'
@@ -335,8 +336,12 @@ export default function Products() {
             </p>
           </Reveal>
 
+          <div className="mt-10">
+            <SogEaseSpotlight />
+          </div>
+
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {comingSoon.map((p, i) => (
+            {comingSoon.filter((p) => p.slug !== 'sog-ease').map((p, i) => (
               <Reveal key={p.slug} delay={i * 0.08}>
                 <Link to={`/products/${p.slug}`} data-cursor-hover className="group hud-frame flex h-full flex-col border border-steel-line bg-steel-panel/40">
                   <div className="aspect-[4/3] overflow-hidden bg-steel-panel">
