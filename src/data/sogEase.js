@@ -3,7 +3,7 @@
 // projected from the design CAD camera. Update them if the render changes.
 export const sogEase = {
   eyebrow: 'Coming Soon · Set to Elevation',
-  title: 'SOG-EASE™ — set every conduit location to finished slab on slab-on-grade',
+  title: 'SOG-EASE™ — set every conduit location to finished slab',
   lead:
     'Data centers, warehouses and large slab-on-grade pours put hundreds of conduit locations in the ground, and every one has to land at the right height. SOG-EASE™ lets you set each location to finished-slab elevation before the pour — no stub-ups left sticking out of the slab.',
   notReplacement: {
