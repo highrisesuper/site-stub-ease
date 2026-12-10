@@ -335,7 +335,8 @@
     s.setAttribute('aria-label', 'Before and after comparison');
     s.innerHTML = '<div class="cc-head"><p class="cc-kicker">THE DIFFERENCE</p>' +
       '<h2 class="cc-title">The Old Way vs. <span style="white-space:nowrap">Stub-EASE II™</span></h2>' +
-      '<p class="cc-sub">Drag the handle to compare.</p></div><div id="compare-carousel"></div>';
+      '<p class="cc-sub">Drag the handle to compare.</p></div><div id="compare-carousel"></div>' +
+      '<div class="cc-motto-wrap"><p class="cc-motto">Spend your labor hours installing your work; <span class="cc-motto-accent">not fixing it!</span></p></div>';
     hero.insertAdjacentElement('afterend', s);
     buildSlider();
   }
