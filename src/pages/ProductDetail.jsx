@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import Reveal from '../components/Reveal.jsx'
+import SogEaseSpotlight from '../components/SogEaseSpotlight.jsx'
 import BackorderModal from '../components/BackorderModal.jsx'
 import { getProductBySlug, products } from '../data/products.js'
 import { getComponentSkusByFamily } from '../data/inventory.js'
@@ -224,6 +225,12 @@ export default function ProductDetail() {
             commitAddComponent()
           }}
         />
+
+        {product.slug === 'sog-ease' && (
+          <div className="mt-20">
+            <SogEaseSpotlight showCta={false} />
+          </div>
+        )}
 
         {/* Related */}
         <div className="mt-24 border-t border-steel-line pt-16 pb-24">
