@@ -137,7 +137,7 @@ export default function Safety() {
 
           <Reveal delay={0.24} className="mt-8">
             <a
-              href="/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+              href="/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf"
               target="_blank"
               rel="noopener noreferrer"
               data-cursor-hover

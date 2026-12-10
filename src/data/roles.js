@@ -75,7 +75,7 @@ export const roles = [
     ],
     "btn": {
       "label": "Download the Safety Sheet",
-      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf"
     },
     "link2": {
       "label": "Sample subcontract language",
@@ -197,7 +197,7 @@ export const roles = [
     ],
     "btn": {
       "label": "Download the Safety Sheet",
-      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf"
     }
   },
   {
@@ -232,7 +232,7 @@ export const roles = [
     ],
     "btn": {
       "label": "Download the Safety Sheet",
-      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf"
     },
     "link2": {
       "label": "Talk to us about your program",

@@ -36,7 +36,7 @@ export const submittals = [
   {
     title: 'Safety Positioning Sheet',
     description: 'Safety case for Stub-EASE II™ on active working walking surfaces. Formatted for safety managers and GCs.',
-    url: '/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf',
+    url: '/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf',
   },
 ]
 
