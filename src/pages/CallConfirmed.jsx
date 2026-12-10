@@ -49,7 +49,7 @@ export default function CallConfirmed() {
                 data-cursor-hover
                 className="mono-label border border-steel-line px-7 py-4 text-xs text-steel-bright hover:border-signal hover:text-signal"
               >
-                Calculate Your Savings
+                Calculate Your Repair Costs
               </Link>
             </div>
           </Reveal>

@@ -65,7 +65,7 @@ export default function Navbar() {
             data-cursor-hover
             className="mono-label rounded-sm border border-signal bg-void/40 px-4 py-2 text-[11px] text-signal backdrop-blur-sm transition-colors hover:bg-signal hover:text-void"
           >
-            Calculate Savings
+            Calculate Repair Costs
           </Link>
           {CHECKOUT_ENABLED && (
             <button
@@ -145,7 +145,7 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
                 className="mono-label mt-2 rounded-sm border border-signal px-4 py-3 text-center text-xs text-signal"
               >
-                Calculate Savings
+                Calculate Repair Costs
               </Link>
             </div>
           </motion.div>

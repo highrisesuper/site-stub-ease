@@ -23,7 +23,7 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section ref={heroRef} className="relative min-h-[100svh] overflow-hidden md:h-[100svh]">
+      <section ref={heroRef} className="relative min-h-[100svh] overflow-hidden">
         <motion.div style={{ y: heroImgY, scale: heroImgScale }} className="absolute inset-0">
           <img
             src="/images/rebar-deck-hero.jpg"
@@ -40,15 +40,15 @@ export default function Home() {
 
         <motion.div
           style={{ y: heroTextY, opacity: heroTextOpacity }}
-          className="relative flex flex-col px-6 pb-16 pt-28 md:mx-auto md:h-full md:max-w-7xl md:justify-end md:px-10 md:pb-32 md:pt-0"
+          className="relative flex flex-col px-6 pb-16 pt-28 md:mx-auto md:min-h-[100svh] md:max-w-7xl md:justify-end md:px-10 md:pb-32 md:pt-24"
         >
           <div className="mono-label mb-6 flex w-full items-center justify-center gap-2 border border-signal/50 bg-void/70 px-3 py-2 text-center text-[9px] leading-relaxed text-signal backdrop-blur-sm sm:w-fit sm:justify-start sm:py-1.5 sm:text-[10px]">
             <span className="hidden h-1.5 w-1.5 flex-shrink-0 rounded-full bg-signal shadow-signal sm:inline-block" />
             C-UL-US Certified — UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85)
           </div>
 
-          <h1 className="max-w-3xl font-display text-4xl font-semibold leading-[1.05] text-steel-bright drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] md:text-6xl lg:text-7xl">
-            The Total Solution to <span className="text-signal text-glow">Eliminate Conduit Stub-Ups</span>
+          <h1 className="max-w-3xl lg:max-w-5xl font-display text-4xl font-semibold leading-[1.05] text-steel-bright drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] md:text-6xl xl:text-7xl">
+            The Total Solution and Complete System to <span className="text-signal text-glow">Eliminate Conduit Stub-Ups</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-steel-bright/85 drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-lg">
@@ -68,7 +68,7 @@ export default function Home() {
               data-cursor-hover
               className="mono-label border border-steel-bright/40 bg-void/30 px-7 py-4 text-xs text-steel-bright backdrop-blur-sm transition-colors hover:border-signal hover:text-signal"
             >
-              Calculate Your Savings
+              Calculate Your Repair Costs
             </a>
             <button
               data-cursor-hover

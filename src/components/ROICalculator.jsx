@@ -60,12 +60,12 @@ export default function ROICalculator() {
       <div className="bp-grid absolute inset-0 opacity-40" />
       <div className="relative mx-auto max-w-6xl px-6 md:px-10">
         <Reveal>
-          <div className="mono-label text-xs text-signal">ROI Calculator</div>
+          <div className="mono-label text-xs text-signal">Repair Cost Calculator</div>
           <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-5xl">
-            See What Stub-Ups Are Actually Costing You.
+            Spend Your Labor Hours Installing Your Work; Not Fixing It!
           </h2>
           <p className="mt-4 max-w-2xl text-steel-soft">
-            Enter your project specs. See your real exposure — and what Stub-EASE II™ costs to fix it.
+            Every damaged Stub-Up pulls your crew off contract work to fix something that should never have needed fixing. Enter your project specs. See what those repairs would cost you — and what Stub-EASE II™ costs to prevent them.
           </p>
         </Reveal>
 
@@ -164,7 +164,7 @@ export default function ROICalculator() {
                   <motion.div key="locked" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                     <div className="flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
                       <div>
-                        <div className="font-display text-2xl text-steel-bright">Your savings report is ready.</div>
+                        <div className="font-display text-2xl text-steel-bright">Your repair cost report is ready.</div>
                         <p className="mt-1 max-w-sm text-sm text-steel-soft">
                           Enter your contact info and we'll send it straight to your inbox — along with pricing for
                           your project size.
@@ -175,7 +175,7 @@ export default function ROICalculator() {
                         onClick={() => setShowLeadForm(true)}
                         className="mono-label whitespace-nowrap border border-signal px-6 py-3 text-xs text-signal transition-colors hover:bg-signal hover:text-void"
                       >
-                        Show My Savings Report
+                        Show My Repair Cost Report
                       </button>
                     </div>
 
@@ -223,7 +223,7 @@ export default function ROICalculator() {
                             disabled={submitting}
                             className="mono-label col-span-full bg-signal py-3 text-xs text-void transition-opacity hover:opacity-90 disabled:opacity-50"
                           >
-                            {submitting ? 'Submitting…' : 'Show My Savings Report'}
+                            {submitting ? 'Submitting…' : 'Show My Repair Cost Report'}
                           </button>
                           <p className="col-span-full text-xs text-steel-soft">
                             No spam. No sales calls unless you want them. Your data goes to Stub-EASE® at CSUE
@@ -238,12 +238,12 @@ export default function ROICalculator() {
                     <div className="grid gap-6 md:grid-cols-3">
                       <Metric label="Stub-EASE II™ System Cost" value={currency(results.systemCost)} />
                       <Metric
-                        label="Net Project Savings"
+                        label="Repair Spend Avoided"
                         value={currency(results.netSavings)}
                         positive={results.netSavings >= 0}
                       />
                       <Metric
-                        label="Return on Investment"
+                        label="Repair Cost vs. System Cost"
                         value={`${results.roiMultiple.toFixed(1)}x`}
                         accent
                       />

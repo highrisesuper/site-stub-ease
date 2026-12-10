@@ -43,7 +43,7 @@ export default function PrivacyPolicy() {
                 include.
               </li>
               <li>
-                — <strong className="text-steel-bright">Savings calculator</strong> (ROI calculator on the homepage): your name, company, email, optional phone number, and the project figures you enter (floors, Stub-Ups per floor, trade size, estimated damage rate, labor cost) and the figures it calculates for you.
+                — <strong className="text-steel-bright">Repair cost calculator</strong> (on the homepage): your name, company, email, optional phone number, and the project figures you enter (floors, Stub-Ups per floor, trade size, estimated damage rate, labor cost) and the figures it calculates for you.
               </li>
               <li>
                 — <strong className="text-steel-bright">Booking a call</strong> (/contact — "Schedule a Meeting"):
