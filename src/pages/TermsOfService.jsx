@@ -32,9 +32,7 @@ export default function TermsOfService() {
 
           <Section title="1. Use of the Site">
             <p>
-              The Site provides information about, and the ability to purchase, the Stub-EASE II™ conduit
-              stub-up protection system and related products manufactured by CSUE Technologies. You agree to use
-              the Site only for lawful purposes and not to interfere with its operation or security.
+              The Site provides information about, and the ability to purchase, the Stub-EASE II™ conduit Stub-Up protection system and related products manufactured by CSUE Technologies. You agree to use the Site only for lawful purposes and not to interfere with its operation or security.
             </p>
           </Section>
 
@@ -50,11 +48,7 @@ export default function TermsOfService() {
 
           <Section title="3. Intellectual Property">
             <p>
-              Stub-EASE®, Stub-EASE II™, Bend-EASE™, Stand-EASE™, Stub-Down™, and Riser-EASE™ are trademarks of
-              CSUE Technologies, Inc. The Stub-EASE® system is protected by U.S. Patents 10,320,167 B2,
-              10,742,008 B2, and 11,221,090 B2, with an additional patent pending. Site content — text, graphics,
-              photos, and video — is owned by CSUE Technologies or its licensors and may not be copied or reused
-              without permission.
+              Stub-EASE®, Stub-EASE II™, Bend-EASE™, Stand-EASE™, Stub-DOWN™, and Riser-EASE™ are trademarks of CSUE Technologies, Inc. The Stub-EASE® system is protected by U.S. Patents 10,320,167 B2, 10,742,008 B2, and 11,221,090 B2, with an additional patent pending. Site content — text, graphics, photos, and video — is owned by CSUE Technologies or its licensors and may not be copied or reused without permission.
             </p>
           </Section>
 

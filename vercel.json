@@ -5,5 +5,42 @@
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/documents/CSUE_BendEASE_Raceway_Compatibility_RevB.pdf",
+      "destination": "/documents/CSUE_BendEASE_Raceway_Compatibility_RevC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_BendEASE_Submittal_RevC.pdf",
+      "destination": "/documents/CSUE_BendEASE_Submittal_RevD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StandEASE_Submittal_RevC.pdf",
+      "destination": "/documents/CSUE_StandEASE_Submittal_RevD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StubEASE_Install_Guide_RevC.pdf",
+      "destination": "/documents/CSUE_StubEASE_Install_Guide_RevD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StubEASE_Safety_Positioning_RevB.pdf",
+      "destination": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StubEASE_Submittal_RevC.pdf",
+      "destination": "/documents/CSUE_StubEASE_Submittal_RevE.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StubEASE_Submittal_RevD.pdf",
+      "destination": "/documents/CSUE_StubEASE_Submittal_RevE.pdf",
+      "permanent": true
+    }
   ]
 }

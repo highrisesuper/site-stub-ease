@@ -28,16 +28,16 @@ export default function Testimonials() {
 
           <Reveal className="hud-frame mt-10 overflow-hidden border border-steel-line bg-void">
             <video
-              src="https://stubease.pplx.app/videos/SEII-Tassel-Flexing-Video.mp4"
+              src="/videos/SEII-Tassel-Flexing-Video.mp4"
               controls
               muted
               playsInline
               className="w-full"
             />
             <div className="p-6">
-              <div className="mono-label text-[10px] text-signal">On-Site Interview Footage</div>
+              <div className="mono-label text-[10px] text-signal">Field Footage</div>
               <p className="mt-2 text-sm text-steel-soft">
-                Real projects. Real slabs. Zero stub-up hazards above the working walking surface.
+                Real projects. Real slabs. Zero Stub-Up hazards above the working walking surface.
               </p>
             </div>
           </Reveal>

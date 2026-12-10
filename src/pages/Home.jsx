@@ -26,7 +26,7 @@ export default function Home() {
       <section ref={heroRef} className="relative min-h-[100svh] overflow-hidden md:h-[100svh]">
         <motion.div style={{ y: heroImgY, scale: heroImgScale }} className="absolute inset-0">
           <img
-            src="https://stubease.pplx.app/images/rebar-deck-hero.jpg"
+            src="/images/rebar-deck-hero.jpg"
             alt="Stub-EASE II™ systems installed and secured across an active high-rise rebar deck, caps on, ready for concrete pour"
             className="h-full w-full object-cover"
           />
@@ -44,7 +44,7 @@ export default function Home() {
         >
           <div className="mono-label mb-6 flex w-full items-center justify-center gap-2 border border-signal/50 bg-void/70 px-3 py-2 text-center text-[9px] leading-relaxed text-signal backdrop-blur-sm sm:w-fit sm:justify-start sm:py-1.5 sm:text-[10px]">
             <span className="hidden h-1.5 w-1.5 flex-shrink-0 rounded-full bg-signal shadow-signal sm:inline-block" />
-            NEC 300.15(F) / 300.17(F) Compliant — Metallic &amp; PVC
+            C-UL-US Certified — UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85)
           </div>
 
           <h1 className="max-w-3xl font-display text-4xl font-semibold leading-[1.05] text-steel-bright drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] md:text-6xl lg:text-7xl">
@@ -52,9 +52,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-6 max-w-xl text-steel-bright/85 drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-lg">
-            A complete system. Single-step install. Single-step extraction. No projections above the slab —
-            superior concrete finishes, free and clear working walking surfaces, and no remedial work to regain
-            damaged or lost raceways.
+            The complete system designed to eliminate conduit Stub-Ups. Single-step install. Single-step extraction. No projections above the slab — superior concrete finishes, free and clear working walking surfaces, and no remedial work to regain damaged or lost raceways.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -89,7 +87,7 @@ export default function Home() {
           <div className="mt-14 grid grid-cols-2 gap-6 border-t border-steel-bright/20 pt-8 md:grid-cols-4">
             <HeroStat value="$1.3M+" label="Single Settlement" />
             <HeroStat value="40%" label="Conduit Damaged Per Floor" />
-            <HeroStat value="$165K+" label="OSHA Fine (Single Incident)" />
+            <HeroStat value="$10.5B" label="Same-Level Falls / Yr (Liberty Mutual)" />
             <HeroStat value="NEC" label="300.15(F) / 300.17(F)" />
           </div>
         </motion.div>
@@ -105,10 +103,7 @@ export default function Home() {
       {/* COMPLIANCE STRIP */}
       <section className="border-b border-steel-line bg-steel-panel py-6">
         <div className="mx-auto max-w-7xl px-6 text-center text-sm text-steel-soft md:px-10">
-          Designed and tested to meet UL specifications for use as a transition fitting between metallic and PVC
-          conduit systems in concrete construction per NEC 300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC).
-          Compatible with both metallic (EMT/RMC) and PVC below-slab raceways — no additional grounding burden in
-          either configuration.
+          The Bend-EASE™ elbow is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85). Meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC). Compatible with both metallic (EMT/RMC) and PVC below-slab raceways.
         </div>
       </section>
 
@@ -125,12 +120,7 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1} direction="left">
             <p className="text-steel-soft">
-              Every component was designed to integrate together, providing a concrete-tight transition from the
-              in-slab raceway to the weather-tight access point at grade level. After the pour, it protects the
-              raceway from environmental exposure and construction debris until the conduit is extended to the
-              device it serves. The real benefit lies in what it doesn't do — from the inception of this product
-              line, the goal has always been the elimination of the conduit stub-up. Complete elimination, or
-              nothing.
+              Every component was designed to integrate together, providing a concrete-tight transition from the in-slab raceway to the weather-tight access point at grade level. After the pour, it protects the raceway from environmental exposure and construction debris until the conduit is extended to the device it serves. The real benefit lies in what it doesn't do — from the inception of this product line, the goal has always been the elimination of the conduit Stub-Up. Complete elimination, or nothing.
             </p>
           </Reveal>
         </div>
@@ -186,7 +176,7 @@ export default function Home() {
 
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             <StatCounter value={1.3} prefix="$" suffix="M+" decimals={1} label="Single Settlement" />
-            <StatCounter value={165514} prefix="$" label="OSHA Fine — Single Incident" />
+            <StatCounter value={10.5} prefix="$" suffix="B" decimals={1} label="Same-Level Falls — Yearly U.S. Cost" />
             <StatCounter value={40} suffix="%" label="Conduit Damaged Per Floor" />
           </div>
 
@@ -197,14 +187,10 @@ export default function Home() {
               Construction, 2002–2004). That incident launched 20+ years of product development.
             </p>
             <p className="text-sm text-steel-soft md:col-span-1">
-              OSHA fine assessed in a single conduit-related incident. Tripping hazards on working walking
-              surfaces are OSHA 1926.502 violations. The citation is automatic once a worker is injured on an
-              unprotected stub-up.
+              Falls on the same level are the #2 cause of serious U.S. workplace injuries, at $10.5 billion a year in direct costs (Liberty Mutual Workplace Safety Index, 2025). A conduit Stub-Up in the walking path is a trip hazard.
             </p>
             <p className="text-sm text-steel-soft md:col-span-1">
-              Industry-observed rate of conduit damaged, bent, or destroyed by power-trowel operations during slab
-              finishing. On a 200-stub-up floor, that's 60 to 80 conduits that need to be cut, re-worked, and
-              re-pulled by electricians — at your cost.
+              Industry-observed rate of conduit damaged, bent, or destroyed by power-trowel operations during slab finishing. On a 200-stub-up floor, that's 80 conduits that need to be cut, re-worked, and re-pulled by electricians — at your cost.
             </p>
           </div>
 
@@ -238,8 +224,8 @@ export default function Home() {
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             <Reveal className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="https://stubease.pplx.app/images/working-deck-stub-ups-riverview.jpg"
-                alt="Riverview project active deck — hundreds of unprotected conduit stub-ups"
+                src="/images/working-deck-stub-ups-riverview.jpg"
+                alt="Riverview project active deck — hundreds of unprotected conduit Stub-Ups"
                 className="h-72 w-full object-cover md:h-96"
               />
               <div className="p-6">
@@ -253,15 +239,14 @@ export default function Home() {
 
             <Reveal delay={0.1} className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="https://stubease.pplx.app/images/seii-clean-finished-slab-zero-stubs.jpg"
+                src="/images/seii-clean-finished-slab-zero-stubs.jpg"
                 alt="South Boulevard Shores — finished concrete slab, zero protrusions visible"
                 className="h-72 w-full object-cover md:h-96"
               />
               <div className="p-6">
                 <div className="mono-label text-[10px] text-signal">The Result</div>
                 <p className="mt-2 text-sm text-steel-soft">
-                  South Boulevard Shores. 200 stub-up locations. Zero protrusions. The entire floor is a clean,
-                  safe working walking surface.
+                  South Boulevard Shores. 200 Stub-Up locations. Zero protrusions. The entire floor is a clean, safe working walking surface.
                 </p>
               </div>
             </Reveal>
@@ -269,7 +254,7 @@ export default function Home() {
 
           <Reveal delay={0.15} className="hud-frame mt-6 overflow-hidden border border-steel-line bg-void">
             <video
-              src="https://stubease.pplx.app/videos/SEII-Tassel-Flexing-Video.mp4"
+              src="/videos/SEII-Tassel-Flexing-Video.mp4"
               controls
               muted
               playsInline
@@ -287,7 +272,7 @@ export default function Home() {
       </section>
 
       {/* WHO IT'S FOR */}
-      <section className="border-t border-steel-line bg-steel-panel/40 py-24">
+      <section id="trades" style={{ scrollMarginTop: '72px' }} className="border-t border-steel-line bg-steel-panel/40 py-24">
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <Reveal>
             <div className="mono-label text-xs text-signal">Who It's For</div>
@@ -312,7 +297,7 @@ export default function Home() {
               </h2>
             </div>
             <Link to="/testimonials" data-cursor-hover className="mono-label text-xs text-signal hover:underline">
-              Watch On-Site Interviews →
+              Read Testimonials →
             </Link>
           </Reveal>
 
@@ -338,7 +323,7 @@ export default function Home() {
             Ready to Eliminate Stub-Up Risk on Your Next Project?
           </h2>
           <p className="mt-4 text-steel-soft">
-            Order product, request a quote, or reach out directly to Stub-EASE® at CSUE Technologies.
+            Order product, request a quote, or reach out directly to the Founder, CSUE Technologies, Inc.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link to="/products" data-cursor-hover className="mono-label bg-signal px-7 py-4 text-xs text-void">

@@ -21,7 +21,7 @@ export default function About() {
               "I wasn't just a witness to that incident. I was responsible for that job site."
             </p>
             <div className="mono-label mt-4 text-xs text-steel-soft">
-              — Stub-EASE®, CSUE Technologies, Inc.
+              — Founder, CSUE Technologies, Inc.
             </div>
           </Reveal>
         </div>
@@ -36,20 +36,13 @@ export default function About() {
               Twenty Years on the Deck, Not in a Lab
             </h2>
             <p className="mt-4 text-steel-soft">
-              Stub-EASE® was born from a career in high-rise construction as a General Superintendent — managing
-              crews, managing risk, and managing the inevitable chaos of a concrete pour. Between 2002 and 2004, on
-              the University Center of Chicago project with Turner Construction, a worker tripped on an unprotected
-              conduit stub-up. The settlement that followed exceeded <strong className="text-steel-bright">$1.3 million</strong>.
+              Stub-EASE® was born from a career in high-rise construction as a General Superintendent — managing crews, managing risk, and managing the inevitable chaos of a concrete pour. Between 2002 and 2004, on the University Center of Chicago project with Turner Construction, a worker tripped on an unprotected conduit Stub-Up. The settlement that followed exceeded <strong className="text-steel-bright">$1.3 million</strong>.
             </p>
             <p className="mt-4 text-steel-soft">
-              Responsibility for that job site didn't end with the incident. It drove twenty years of product
-              development — not in a lab, but on job sites, with electricians, with concrete finishers, with the
-              people who actually have to deal with stub-ups every single day.
+              Responsibility for that job site didn't end with the incident. It drove twenty years of product development — not in a lab, but on job sites, with electricians, with concrete finishers, with the people who actually have to deal with Stub-Ups every single day.
             </p>
             <p className="mt-4 text-steel-soft">
-              The result is <strong className="text-steel-bright">Stub-EASE II™</strong> — a complete, engineered
-              system that eliminates conduit stub-up hazards before the pour, leaves a protected sleeve above
-              finished slab, and extracts in seconds with a standard impact driver.
+              The result is <strong className="text-steel-bright">Stub-EASE II™</strong> — a complete, engineered system that eliminates conduit Stub-Up hazards before the pour, leaves a protected sleeve above finished slab, and extracts in seconds with a standard impact driver.
             </p>
           </Reveal>
         </div>
@@ -65,13 +58,13 @@ export default function About() {
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="hud-frame mt-8 overflow-hidden border border-steel-line bg-void">
-            <video src="https://stubease.pplx.app/videos/testimonial-jeff-founder.mp4" controls muted playsInline className="w-full">
+            <video src="/videos/testimonial-founder.mp4" controls muted playsInline className="w-full">
               Your browser does not support video playback.
             </video>
             <div className="p-6">
-              <p className="italic text-steel-bright">"If I've done anything, I've gotten rid of the conduit stub-ups."</p>
+              <p className="italic text-steel-bright">"If I've done anything, I've gotten rid of the conduit Stub-Ups."</p>
               <div className="mono-label mt-3 text-xs text-signal">
-                — Stub-EASE®, CSUE Technologies, Inc.
+                — Founder, CSUE Technologies, Inc.
               </div>
             </div>
           </Reveal>
