@@ -223,3 +223,9 @@
 .cc-label-clip { position: absolute; inset: 0; z-index: 8; pointer-events: none; }
 .cc-label-clip--bad  { clip-path: inset(0 58% 0 0); }
 .cc-label-clip--good { clip-path: inset(0 0 0 42%); }
+
+/* Statement directly under the carousel */
+.cc-motto-wrap { max-width: 1200px; margin: 0 auto; padding: 28px 24px 56px; text-align: center; }
+.cc-motto { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(1.5rem, 3.2vw, 2.5rem); line-height: 1.15; color: rgb(233 236 241); margin: 0; }
+.cc-motto-accent { color: rgb(255 90 31); white-space: nowrap; }
+@media (max-width: 600px) { .cc-motto-wrap { padding: 20px 12px 40px; } }

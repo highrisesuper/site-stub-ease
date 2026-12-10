@@ -9,7 +9,7 @@ export default function Footer() {
             STUB-<span className="text-signal">EASE</span> II
           </div>
           <p className="mt-4 max-w-xs text-sm text-steel-soft">
-            The Total Solution to Eliminate Conduit Stub-Ups.
+            The Total Solution and Complete System to Eliminate Conduit Stub-Ups.
           </p>
           <p className="mt-4 text-xs text-steel-soft">
             Patents: US 10,320,167 B2 · US 10,742,008 B2 · US 11,221,090 B2 · Additional patent pending
