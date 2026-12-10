@@ -1,10 +1,19 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Link } from 'react-router-dom'
 import { roles } from '../data/roles.js'
 
+function initialRole() {
+  try {
+    const q = new URLSearchParams(window.location.search).get('trade')
+    if (q && roles.some((r) => r.id === q)) return q
+  } catch {
+    // ignore
+  }
+  return roles[0].id
+}
+
 export default function RoleTabs() {
-  const [active, setActive] = useState(roles[0].id)
+  const [active, setActive] = useState(initialRole)
   const role = roles.find((r) => r.id === active)
 
   return (
@@ -39,13 +48,35 @@ export default function RoleTabs() {
           <div className="lg:col-span-2">
             <h3 className="font-display text-2xl font-semibold text-steel-bright md:text-3xl">{role.heading}</h3>
             <p className="mt-4 text-steel-soft">{role.body}</p>
-            <Link
-              to="/products"
-              data-cursor-hover
-              className="mono-label mt-6 inline-block border border-signal px-5 py-3 text-xs text-signal transition-colors hover:bg-signal hover:text-void"
-            >
-              Shop Now
-            </Link>
+            {role.quote && (
+              <blockquote className="mt-6 pl-4" style={{ borderLeft: '2px solid #FF9900' }}>
+                <p className="font-display text-base text-steel-bright">{'“' + role.quote + '”'}</p>
+                <div className="mono-label mt-2 text-[10px] text-steel-soft">Quotes To Live By — Founder, Stub-EASE®</div>
+              </blockquote>
+            )}
+            {role.note && (
+              <p className="mt-4 text-sm text-steel-soft">
+                {role.note.text}{' '}
+                <a href={role.note.href} data-cursor-hover className="text-signal hover:underline">
+                  {role.note.label + ' →'}
+                </a>
+              </p>
+            )}
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <a
+                href={role.btn.href}
+                {...(/\.pdf$/.test(role.btn.href) ? { target: '_blank', rel: 'noopener' } : {})}
+                data-cursor-hover
+                className="mono-label inline-block border border-signal px-5 py-3 text-xs text-signal transition-colors hover:bg-signal hover:text-void"
+              >
+                {role.btn.label}
+              </a>
+              {role.link2 && (
+                <a href={role.link2.href} data-cursor-hover className="text-sm text-signal hover:underline">
+                  {role.link2.label + ' →'}
+                </a>
+              )}
+            </div>
 
             <div className="mt-10 space-y-4">
               {role.steps.map((step, i) => (
@@ -59,7 +90,7 @@ export default function RoleTabs() {
             </div>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-3" style={{ alignContent: 'start' }}>
             {role.benefits.map((b) => (
               <div key={b.title} className="hud-frame border border-steel-line bg-steel-panel/60 p-6">
                 <div className="font-display text-base font-medium text-steel-bright">{b.title}</div>

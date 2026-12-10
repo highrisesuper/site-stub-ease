@@ -2,7 +2,7 @@ export const milestones = [
   {
     year: '2002–2004',
     title: 'University Center of Chicago',
-    body: 'The incident that started it all: an unprotected conduit stub-up on a Turner Construction job site caused a worker trip-and-fall that settled for over $1.3 million. Stub-EASE® exists because of it.',
+    body: 'The incident that started it all: an unprotected conduit Stub-Up on a Turner Construction job site caused a worker trip-and-fall that settled for over $1.3 million. Stub-EASE® exists because of it.',
   },
   {
     year: '2004 and Beyond',
@@ -27,14 +27,14 @@ export const milestones = [
   {
     year: 'Present',
     title: 'Stub-EASE II™',
-    body: 'The complete engineered system — Bend-EASE™ elbow, Stand-EASE™ support, and Stub-EASE II™ cap — designed and tested to meet UL specifications for use as a transition fitting per NEC 300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC). Compatible with both metallic (EMT/RMC) and PVC below-slab raceways — no added grounding burden in either configuration.',
+    body: 'The complete engineered system — Bend-EASE™ elbow, Stand-EASE™ support, and Stub-EASE II™ cap. The Bend-EASE™ elbow is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85), with the Stand-EASE™ support and Stub-EASE II™ cap included in the same file as accessories. Meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC). Compatible with both metallic (EMT/RMC) and PVC below-slab raceways.',
   },
 ]
 
 export const differentiators = [
   'Designed by a General Superintendent, not a lab engineer — someone who had to answer for the hazard, not just theorize about it.',
   'Every component engineered together as a system — the Bend-EASE™ elbow, Stand-EASE™ support, and Stub-EASE II™ cap are not a collection of unrelated parts.',
-  'NEC 300.15(F) compliance built in from the start — not retrofitted after the fact.',
+  'C-UL-US certification (UL File E503889) built in from the start — not retrofitted after the fact.',
   'The extraction system is patented — spade bit plus impact driver in reverse. Nothing else on the market extracts this way.',
   'Made in USA.',
 ]

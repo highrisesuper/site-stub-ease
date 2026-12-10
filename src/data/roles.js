@@ -1,110 +1,277 @@
 export const roles = [
   {
-    id: 'concrete',
-    label: 'Concrete & Formwork Contractor',
-    heading: 'Stub-ups are your problem even when they\u2019re not your scope.',
-    body: 'You don\u2019t own the conduit. But you catch every back-charge, every FF/FL complaint, and every finisher who has to dance around a field of pipe sticking out of your deck. Stub-EASE II™ kills the protrusion before the pour — and takes the argument with it.',
-    benefits: [
-      { title: 'Protect your FF/FL numbers', body: 'No protrusions through the slab means your finishers can work a clean surface. No obstacles, no workarounds, no complaints to the GC about the EC.' },
-      { title: 'Kill the back-charge argument', body: 'When the stub-up is gone, the argument about who damaged what goes with it. Your crew moves. Your pour goes.' },
-      { title: 'Cleaner working walking surfaces', body: 'Cart traffic, plywood runs, and equipment movement happen around a clean deck — not a minefield of conduit stubs nobody agreed to.' },
-      { title: 'Eliminate trip and impalement hazard', body: 'Your men don\u2019t get to choose which floor they\u2019re on. Removing the protrusion eliminates the risk for every crew member before anyone sets foot on the deck.' },
+    "id": "electrical",
+    "label": "Electrical Contractor",
+    "heading": "“It’s not our problem. The concrete guys knocked it over.” Oh, but it is your problem.",
+    "body": "Every Stub-Up you leave standing on an active deck is your conduit, your repair and your name on the incident report. Carts bend them. Finishers trowel around them. Carpenters hammer them flat to set shoring. When you come back for the run, you’re chipping concrete and splicing pipe. You’re the competent person for your work, and that means seeing the predictable hazard before the pour and fixing it. Stub-EASE II™ is the fix.",
+    "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
+    "benefits": [
+      {
+        "title": "No chipping out, no conduit repair",
+        "body": "A damaged Stub-Up means breaking concrete and splicing in new conduit. Stub-EASE II™ prevents that condition before the pour."
+      },
+      {
+        "title": "Nothing for other trades to hit",
+        "body": "The Convex Cap sits at the top of slab. No pipe sticking up, no back-charge, no argument over who broke it."
+      },
+      {
+        "title": "The hazard leaves with your pipe",
+        "body": "You stop putting a trip and impalement hazard on a deck everyone else has to work on. The GC notices that."
+      },
+      {
+        "title": "Same install every floor",
+        "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the cap comes factory-installed. To open the conduit later, run an impact driver in reverse with a spade bit matched to the trade size."
+      }
     ],
-    steps: [
-      'Spec it in your subcontract — require Stub-EASE II™ in your EC subcontract language before the pour schedule is set.',
-      'EC installs before the pour — the electrical contractor installs the kit on the rebar deck. Cap sits flush.',
-      'Pour and finish clean — riding trowel, hand trowel, power float — the cap stays flat, talons spring back up.',
-      'Access restored on demand — impact driver in reverse extracts the cap. You never touch it. No back-charge trigger.',
+    "steps": [
+      "Set the elevation in the shop. Cut the Stand-EASE™ to height.",
+      "Fasten it to the deck, set the elbow and run your conduit.",
+      "Pour. The cap stays flat and the talons spring back up to mark each location.",
+      "Open each conduit when you’re ready to continue the run. Nothing was ever exposed."
     ],
+    "note": {
+      "text": "Slab-on-grade or below-slab work? The original Stub-EASE® pocket former is made to order.",
+      "label": "See pricing",
+      "href": "/products/stub-ease-original"
+    },
+    "btn": {
+      "label": "See Kit Pricing",
+      "href": "/products"
+    },
+    "link2": {
+      "label": "Run the numbers in the Savings Calculator",
+      "href": "/#roi-calculator"
+    }
   },
   {
-    id: 'electrical',
-    label: 'Electrical Contractor',
-    heading: 'Stop babysitting conduit that shouldn\u2019t be exposed in the first place.',
-    body: 'Every stub-up you leave in an active deck is a bet. Bent by a cart. Buried by concrete overpour. Broken off by a skid steer. When you come back to pick up the run, the access point is gone — and the rework is yours. Stub-EASE II™ protects the path from pour to continuation.',
-    benefits: [
-      { title: 'Protected access point', body: 'The cap stays flush or below slab. No exposed pipe for other trades to hit. You come back to a clean, extractable sleeve — not a broken stub.' },
-      { title: 'Zero re-pull rework', body: 'Conduit damaged during pours means pulling wire a second time through a bent or crushed path. Stub-EASE II™ eliminates that condition before it starts.' },
-      { title: 'Cleaner multi-trade coordination', body: 'On shared decks with multiple scopes running, eliminating your protrusions reduces the friction your rough-in creates for every other trade.' },
-      { title: 'Repeatable across floorplates', body: 'Same install, same extraction, same result — floor after floor. Impact driver in reverse. Spade bit matched to trade size.' },
+    "id": "gc",
+    "label": "General Contractor",
+    "heading": "“But it’s not our problem...” Everything is your problem.",
+    "body": "Your project team says it in every field meeting: the conduit belongs to the electrician, the deck belongs to the concrete contractor. But the jobsite is yours. When you accept your EC’s means and methods, you accept what they leave behind: Stub-Ups and Stub-Downs standing on the deck, and foam wrapped around conduit and left in a fire-rated floor. That foam isn’t part of a tested fire-resistance assembly, so acceptance falls to the authority having jurisdiction. When someone trips or is impaled, the claim names you. As the controlling contractor, your team carries the competent-person duty, and when a remedy exists, the hazard doesn’t have to stay.",
+    "quote": "Everything is your problem. The first rule of thumb regarding a job-site hazard is to eliminate it if possible, and it is now possible to eliminate conduit Stub-Ups completely.",
+    "benefits": [
+      {
+        "title": "OSHA exposure removed at the source",
+        "body": "OSHA's 2014 letter of interpretation names metal conduit as a recognized impalement hazard. Where feasible protection exists, employers must eliminate or materially reduce the hazard. Stub-EASE II™ eliminates it."
+      },
+      {
+        "title": "Don’t inherit the EC’s method",
+        "body": "Field fixes move the hazard rather than remove it. Foam leaves material in the slab. Cutting conduit down to 2 in. leaves a lower trip hazard that’s harder to see. Stub-EASE II™ leaves nothing above the slab."
+      },
+      {
+        "title": "Fewer lawsuits to defend",
+        "body": "Every Stub-Up is a trip, fall or impalement waiting for a plaintiff. Remove the projection and you remove the claim."
+      },
+      {
+        "title": "Put it in the subcontract",
+        "body": "One line in your electrical scope sets the standard on every deck: “Conduit Stub-Ups projecting above the finished slab are not permitted.”"
+      }
     ],
-    steps: [
-      'Assess the condition — below-slab or at-grade? Condition drives the choice.',
-      'Install on the deck before the pour — Stand-EASE™ clips to rebar, Bend-EASE™ elbow sets the path, cap goes on.',
-      'Let the pour happen — the cap stays flat, concrete fills in, talons poke through and mark the location.',
-      'Extract and continue the run — impact driver in reverse, spade bit matched to trade size. Pick up the run. No re-pull.',
+    "steps": [
+      "Raise it at preconstruction: which decks have conduit turning up through the slab?",
+      "Write it into the electrical subcontract and the site safety plan.",
+      "Hold the EC to it at the pre-pour meeting.",
+      "Walk a clean deck after every pour."
     ],
+    "btn": {
+      "label": "Download the Safety Sheet",
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+    },
+    "link2": {
+      "label": "Sample subcontract language",
+      "href": "/contact?interest=subcontract-language"
+    }
   },
   {
-    id: 'gc',
-    label: 'General Contractor',
-    heading: 'You don\u2019t own the conduit. You own the jobsite.',
-    body: 'Stub-ups on your working walking surfaces are your liability whether you installed them or not. They generate back-charges, OSHA citations, and the kind of trade friction that slows down every scope behind it. Stub-EASE II™ removes the condition — and puts the GC on the right side of the safety record.',
-    benefits: [
-      { title: 'Cleaner active working surfaces', body: 'Multiple trades share the deck. When conduit access is flush instead of exposed, movement, circulation, and handoffs improve across every scope.' },
-      { title: 'OSHA exposure reduced', body: 'Protruding conduit on working walking surfaces is a citable 1926.502 condition. Eliminating the protrusion eliminates the citation opportunity.' },
-      { title: 'Fewer back-charge disputes', body: 'When there\u2019s nothing sticking out of the slab, there\u2019s nothing to argue about.' },
-      { title: 'Documentable safety commitment', body: 'Specifying Stub-EASE II™ in your subcontracts or safety plan demonstrates proactive hazard elimination — not just mitigation.' },
+    "id": "concrete",
+    "label": "Concrete & Formwork Contractor",
+    "heading": "“It’s not my conduit.” Oh, but it is your problem.",
+    "body": "You’re probably the largest contract on the job, and you usually own the crane. You have more pull with the GC and the EC than you realize. Once coordination is done, every Stub-Up and Stub-Down left on your deck is yours to live with. Your finishers trowel around them. Your carpenters strip, shore and frame the next level around them. Then the EC comes back and drills through your wood deck or your system forms like a woodpecker, ruining forms you paid for. That happens because nobody called the foul during negotiations or coordination. Your foreman is typically the person your company designates as the OSHA competent person: someone who can identify existing and predictable hazards and is authorized to correct them. That foreman should demand how the stage is set for the crew. Make it your problem, because it affects everything you do.",
+    "quote": "It’s your frame and your slab finish. A simple request in the beginning can save many headaches in the end.",
+    "benefits": [
+      {
+        "title": "A deck your crew can finish",
+        "body": "Screeds, laser screeds, bull floats and power trowels run straight through. You don’t hand-finish around pipe."
+      },
+      {
+        "title": "Protect your forms",
+        "body": "No conduit Stub-Downs drilled through your plywood or system forms after the fact."
+      },
+      {
+        "title": "No back-charge fights",
+        "body": "Nothing sticks up for your crew to knock over, so nobody argues over who pays for it."
+      },
+      {
+        "title": "A safer stage for your crew",
+        "body": "No conduit projections to trip over during placing, finishing, stripping or reshoring."
+      }
     ],
-    steps: [
-      'Review the condition at pre-con — identify which decks have at-grade conduit rough-in.',
-      'EC installs before the pour — stubs are set, kit installed, cap flush with the deck surface.',
-      'Active surface stays clean throughout — no protrusions for other trades to hit.',
-      'Access restored clean at continuation — extraction is the EC\u2019s scope. Nothing left on the deck.',
+    "steps": [
+      "Call the foul at bid time. Put “No conduit Stub-Ups or Stub-Downs on our decks” in your bid qualifications.",
+      "Ask the GC to require Stub-EASE II™ in the electrical subcontract.",
+      "Confirm the EC’s plan at the pre-pour meeting.",
+      "Pour, finish and frame the next deck on a flat surface."
     ],
+    "note": {
+      "text": "Slab-on-grade or below-slab work? The original Stub-EASE® pocket former is made to order.",
+      "label": "See pricing",
+      "href": "/products/stub-ease-original"
+    },
+    "btn": {
+      "label": "See Original Stub-EASE® Pricing",
+      "href": "/products/stub-ease-original"
+    },
+    "link2": {
+      "label": "Ask for Stub-EASE II™ by name",
+      "href": "/how-it-works"
+    }
   },
   {
-    id: 'engineer',
-    label: 'Engineer / Specifier',
-    heading: 'Condition-based selection. Field-aware design.',
-    body: 'Traditional stub-up methods preserve conduit access — but introduce active-surface clutter, trade coordination friction, and documented safety risk that downstream teams are left managing. Stub-EASE II™ provides a specification-ready alternative with a clear selection framework based on installation condition, not convention.',
-    benefits: [
-      { title: 'Two-system clarity', body: 'Stub-EASE™ addresses below-slab below-grade conditions. Stub-EASE II™ addresses at-grade and surface-mount conditions.' },
-      { title: 'Constructability alignment', body: 'The product family bridges design intent and jobsite reality — reducing the gap between what the drawing shows and what the field actually builds.' },
-      { title: 'NEC 300.15(F) / 300.17(F) compliant', body: 'Designed and tested to meet UL specifications for use as a transition fitting between metallic and PVC conduit in concrete construction.' },
-      { title: 'Specification-ready documentation', body: 'Engineering submittals, materials compliance statements, and installation guides are available for project documentation packages.' },
+    "id": "engineer",
+    "label": "Engineer / Specifier",
+    "heading": "“Means and methods aren’t our problem.” The drawing sets the standard.",
+    "body": "Contractors are left to pick the means and methods, and that’s how a slab ends up full of conduit Stub-Ups. The drawing and the spec are where that stops. One line in Division 26 sets the condition before anyone bids it: no conduit projecting above the finished slab. Stub-EASE II™ gives you a product, catalog numbers and submittal data to hold that line.",
+    "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
+    "benefits": [
+      {
+        "title": "C-UL-US certified, UL File E503889",
+        "body": "The Bend-EASE™ elbow (3/4 in. SRB075 and 1 in. SRB100) is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85). The Stand-EASE™ support stand and the Stub-EASE II™ Convex Cap are included in the same file as accessories. Meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC)."
+      },
+      {
+        "title": "Where it goes",
+        "body": "Division 26 05 33, Raceway and Boxes for Electrical Systems. Catalog numbers: SRB075 and SRB100 (elbow with factory-installed cap), and SE8 and SE12 (stand)."
+      },
+      {
+        "title": "Two products, two conditions",
+        "body": "Stub-EASE II™ is for elevated concrete decks. The original Stub-EASE® pocket former is for below-slab conditions. The original is a temporary construction aid and is not UL certified, so it doesn’t belong in Part 2 as a listed product."
+      },
+      {
+        "title": "Submittals ready to attach",
+        "body": "Bend-EASE™ submittal, Stand-EASE™ submittal, installation guide and raceway compatibility sheet."
+      }
     ],
-    steps: [
-      'Review the installation condition — below-slab or at-grade / surface-mount.',
-      'Specify the appropriate system — Stub-EASE™ for below-grade, Stub-EASE II™ for at-grade.',
-      'Preserve access without exposed stub-ups — the conduit path is maintained at or below the slab surface.',
-      'Improve design-to-field continuity — cleaner physical condition supports better alignment between intent and build.',
+    "steps": [
+      "Identify which slabs have conduit turning up through them.",
+      "Specify Stub-EASE II™ in Part 2 by catalog number.",
+      "Add the drawing note: “No conduit Stub-Ups above slab.”",
+      "Review the submittal against the attached data."
     ],
+    "btn": {
+      "label": "Download Submittals",
+      "href": "/products#submittals"
+    },
+    "link2": {
+      "label": "Request the guide spec text",
+      "href": "/contact?interest=guide-spec"
+    }
   },
   {
-    id: 'safety',
-    label: 'Safety Manager',
-    heading: 'Stop managing the condition. Eliminate it.',
-    body: 'Protruding conduit stub-ups on working walking surfaces can be capped, painted, and flagged — but the physical hazard remains. Capping is mitigation. Stub-EASE II™ is elimination. The distinction matters when the incident happens anyway.',
-    benefits: [
-      { title: 'Hazard elimination, not marking', body: 'Stub-EASE II™ removes the protrusion before the pour so there is nothing to mark, flag, or navigate around.' },
-      { title: 'Cleaner paths of travel', body: 'Active slabs and decks are shared by multiple trades. Removing protrusions means cleaner movement for every crew member.' },
-      { title: 'OSHA 1926.502 exposure reduced', body: 'OSHA inspection data shows 456 instances across a single project. Stub-EASE II™ eliminates the condition at the source.' },
-      { title: 'Stronger field discipline', body: 'When the condition is controlled at the source, safety oversight shifts from workaround management to overall site discipline.' },
+    "id": "safety",
+    "label": "Safety Manager",
+    "heading": "“It’s not our trade’s pipe.” Hazards don’t check whose pipe it is.",
+    "body": "You’re the competent person on paper and in practice: capable of identifying existing and predictable hazards and authorized to take prompt corrective measures to eliminate them. Capping, painting and flagging a Stub-Up still leaves the hazard on the deck, and so does cutting it down. Elimination is the first rule of hazard control. Stub-EASE II™ eliminates the Stub-Up.",
+    "quote": "Risk management first. Arm yourself with knowledge, eliminate the risk of trips, falls and potential impalements from conduit Stub-Ups, and request Stub-EASE II™ by name.",
+    "benefits": [
+      {
+        "title": "Hazard elimination, not marking",
+        "body": "Stub-EASE II™ removes the protrusion before the pour, so there’s nothing to mark, flag or walk around."
+      },
+      {
+        "title": "Cleaner paths of travel",
+        "body": "Active decks are shared by multiple trades. With no protrusions, every crew moves more cleanly."
+      },
+      {
+        "title": "Impalement and trip hazards eliminated",
+        "body": "Nothing projects above the slab, so there’s nothing to impale on or trip over."
+      },
+      {
+        "title": "Backed by OSHA’s own words",
+        "body": "OSHA’s 2014 letter names metal conduit as a recognized impalement hazard. Where feasible protection exists, employers must eliminate or materially reduce the hazard."
+      }
     ],
-    steps: [
-      'Identify the active-surface condition — review whether access is being preserved below-slab or at-grade.',
-      'Match the system to the installation — Stub-EASE™ or Stub-EASE II™ based on how the condition needs to be built.',
-      'Improve the work area while preserving access — the protrusion is gone, the surface is cleaner and safer.',
-      'Support safer ongoing operations — safety oversight shifts to maintaining overall site discipline.',
+    "steps": [
+      "Walk the deck before the pour and count the conduit turn-ups.",
+      "Write “no conduit Stub-Ups or Stub-Downs” into the site safety plan.",
+      "Hold the EC to it at the pre-pour meeting.",
+      "Verify after the pour: nothing above the slab."
     ],
+    "btn": {
+      "label": "Download the Safety Sheet",
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+    }
   },
   {
-    id: 'distributor',
-    label: 'Distributor / Rep',
-    heading: 'A product story your reps can tell in 30 seconds.',
-    body: 'The problem is visible on every commercial job in America. Conduit sticking out of a slab is something every contractor has tripped over, backed a charge for, or filed an OSHA near-miss about. Stub-EASE II™ solves that condition with a two-system family that\u2019s easy to position, easy to train on, and easy to stock.',
-    benefits: [
-      { title: 'A visible problem, a clear solution', body: 'Your reps don\u2019t need to educate the customer on the problem — they already know it.' },
-      { title: 'Two-system selection logic', body: 'Stub-EASE™ for below-slab conditions, Stub-EASE II™ for at-grade — a clean conversation framework.' },
-      { title: 'Strong pull-through positioning', body: 'Safety, rework reduction, FF/FL quality, and back-charge elimination — contractor pain points across multiple trade audiences.' },
-      { title: 'Patent-protected differentiation', body: 'Three issued US patents and a pending application mean you\u2019re selling a protected product — not a commodity.' },
+    "id": "insurer",
+    "label": "Insurer / Risk Control",
+    "heading": "“It’s the contractor’s problem.” Until the claim lands on your book.",
+    "body": "Trip, fall and impalement claims on concrete decks get paid by somebody, and in wrap-up programs that’s you. Conduit Stub-Ups are a predictable hazard that shows up on every elevated deck pour. Your risk-control consultants walk these sites. When a remedy exists, recommending it is part of the job.",
+    "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
+    "benefits": [
+      {
+        "title": "A predictable hazard with a clear remedy",
+        "body": "Stub-EASE II™ removes the conduit projection before the pour, rather than marking it."
+      },
+      {
+        "title": "Easy to verify in the field",
+        "body": "A consultant can see it on a site walk: caps at the top of slab, nothing above it."
+      },
+      {
+        "title": "Easy to write as a recommendation",
+        "body": "“Conduit Stub-Ups projecting above the finished slab are not permitted” fits in a site safety plan or a wrap-up safety manual."
+      },
+      {
+        "title": "OSHA’s position",
+        "body": "OSHA’s 2014 letter names metal conduit as a recognized impalement hazard."
+      }
     ],
-    steps: [
-      'Identify the customer\u2019s field condition — below-slab access or at-grade / surface-mount?',
-      'Match the right system — Stub-EASE™ or Stub-EASE II™. No guesswork, no overselling.',
-      'Position the field value — cleaner surfaces, protected access, fewer back-charges, reduced OSHA exposure.',
-      'Support ongoing pull-through — a two-system structure keeps rep training and customer conversations consistent.',
+    "steps": [
+      "Flag conduit Stub-Ups on your site walks.",
+      "Recommend elimination, not cut-down, caps or foam.",
+      "Add the line to your wrap-up safety manual.",
+      "Verify on the next walk."
     ],
+    "btn": {
+      "label": "Download the Safety Sheet",
+      "href": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf"
+    },
+    "link2": {
+      "label": "Talk to us about your program",
+      "href": "/contact?interest=risk-control"
+    }
   },
+  {
+    "id": "distributor",
+    "label": "Distributor / Rep",
+    "heading": "Every contractor has said “it’s not our problem.” Your reps sell the answer.",
+    "body": "The problem is on every commercial concrete job in North America. Every contractor has tripped over a conduit Stub-Up, paid a back-charge over one, or reported a near-miss on one. Stub-EASE II™ removes the condition. It’s easy to position, easy to train on and easy to stock.",
+    "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
+    "benefits": [
+      {
+        "title": "The customer already knows the problem",
+        "body": "Your reps don’t have to explain it, only the fix."
+      },
+      {
+        "title": "Two products, simple selection",
+        "body": "Stub-EASE II™ for elevated decks, and the original Stub-EASE® pocket former (made to order) for below-slab work."
+      },
+      {
+        "title": "Pull-through on every trade",
+        "body": "GCs, concrete contractors and safety managers all have a reason to ask the EC for it by name."
+      },
+      {
+        "title": "Patent-protected",
+        "body": "Three issued U.S. patents, and Stub-EASE II™ is patent pending. You’re not selling a commodity."
+      }
+    ],
+    "steps": [
+      "Ask the customer about the field condition: elevated deck or below-slab?",
+      "Match the product.",
+      "Lead with the hazard and back-charge story.",
+      "Restock the same catalog numbers job after job."
+    ],
+    "btn": {
+      "label": "Request Distributor Pricing",
+      "href": "/contact?interest=distributor"
+    }
+  }
 ]

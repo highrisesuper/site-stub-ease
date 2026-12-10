@@ -56,6 +56,9 @@ export default function Contact() {
               <a href="mailto:info@stubease.com" data-cursor-hover className="mt-4 block font-mono text-sm text-signal hover:underline">
                 info@stubease.com
               </a>
+              <a href="tel:+18723353370" data-cursor-hover className="mt-2 block font-mono text-sm text-signal hover:underline">
+                (872) 335-3370
+              </a>
 
               <div className="mono-label mt-6 text-[10px] text-steel-soft">Hours</div>
               <p className="mt-1 text-sm text-steel-bright">Mon–Fri, 8:00 AM – 5:00 PM CT</p>

@@ -249,10 +249,7 @@ export default function ROICalculator() {
                       />
                     </div>
                     <p className="mt-6 text-xs leading-relaxed text-steel-soft">
-                      * Stub-EASE II™ system cost is calculated at current MSRP per unit for a 25-pack order. Repair
-                      exposure is based on your inputs: total stub-ups × estimated damage rate × labor cost to repair
-                      each damaged stub-up. Actual costs will vary by project conditions, trade size, and contract
-                      terms.
+                      * Stub-EASE II™ system cost is calculated at current MSRP per unit for a 25-pack order. Repair exposure is based on your inputs: total Stub-Ups × estimated damage rate × labor cost to repair each damaged Stub-Up. Actual costs will vary by project conditions, trade size, and contract terms.
                     </p>
                     <div className="mt-8 flex flex-col items-start gap-4 border-t border-steel-line pt-6 md:flex-row md:items-center md:justify-between">
                       <p className="max-w-sm text-sm text-steel-soft">

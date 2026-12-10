@@ -2,25 +2,25 @@ export const settlements = [
   {
     amount: '$2,000,000',
     note: '+ $330,000 WC lien waiver',
-    body: 'Construction worker tripped over a conduit stub-up at a New York City Board of Education school kitchen renovation. Defense argued the stub-up was "integral to construction." Court denied summary judgment. Parties settled.',
-    tag: 'New York · Trip/fall, conduit stub-up',
+    body: 'Construction worker tripped over a conduit Stub-Up at a New York City Board of Education school kitchen renovation. Defense argued the Stub-Up was "integral to construction." Court denied summary judgment. Parties settled.',
+    tag: 'New York · Trip/fall, conduit Stub-Up',
   },
   {
     amount: '$2,000,000',
     note: null,
-    body: 'Electrician, age 42, tripped and fell on stub-ups at the base of a stairway on a New York construction project. Injuries: shoulder surgery and herniated disc at L4-5. Stairway location made the "integral to work" defense difficult to sustain.',
+    body: 'Electrician, age 42, tripped and fell on Stub-Ups at the base of a stairway on a New York construction project. Injuries: shoulder surgery and herniated disc at L4-5. Stairway location made the "integral to work" defense difficult to sustain.',
     tag: 'New York · Shoulder surgery, herniated disc L4-5',
   },
   {
     amount: '$1,300,000',
     note: null,
-    body: 'High-rise CCIP project. A colleague injured on a conduit stub-up required multiple surgeries and was permanently unable to return to work. This incident is the direct origin of the Stub-EASE® product line.',
+    body: 'High-rise CCIP project. A colleague injured on a conduit Stub-Up required multiple surgeries and was permanently unable to return to work. This incident is the direct origin of the Stub-EASE® product line.',
     tag: 'Illinois · CCIP high-rise project',
   },
   {
     amount: '$1,100,000',
     note: null,
-    body: 'Tradesman tripped and fell over an electrical conduit stub-up during construction of a high-rise building. An unusual density of mechanical stub-ups on the floor was established. Injuries: broken toe and herniated disc, lower back.',
+    body: 'Tradesman tripped and fell over an electrical conduit Stub-Up during construction of a high-rise building. An unusual density of mechanical Stub-Ups on the floor was established. Injuries: broken toe and herniated disc, lower back.',
     tag: 'High-rise construction · Back and foot injury',
   },
   {
@@ -37,17 +37,6 @@ export const settlements = [
   },
 ]
 
-export const oshaRecord = {
-  violationType: 'Serious',
-  standard: 'OSH Act §5(a)(1)',
-  instances: 456,
-  workersExposed: 50,
-  initialPenalty: '$4,000',
-  settledPenalty: '$2,400',
-  industry: 'Electrical Contractor · Chicago High-Rise',
-  source: 'U.S. Department of Labor, OSHA Inspection Record No. 1087741.015, Calumet City Office, August 2015. Public record. Company name withheld.',
-}
-
 export const materials = [
   {
     name: 'Stub-EASE II™ Cap',
@@ -55,7 +44,7 @@ export const materials = [
   },
   {
     name: 'Bend-EASE™ Elbow',
-    specs: ['Westlake PVC UV-6676 rigid PVC', 'UV-stabilized for exterior exposure before the pour', 'Designed and tested to meet UL specifications per NEC 300.15(F) / 300.17(F)'],
+    specs: ['Schedule 40 PVC, short-radius', 'UV-stabilized for exterior exposure before the pour', 'C-UL-US Certified — UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85)'],
   },
   {
     name: 'Stand-EASE™ Support',

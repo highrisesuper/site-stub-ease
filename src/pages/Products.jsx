@@ -92,7 +92,7 @@ export default function Products() {
       <PageHero
         eyebrow="Products & Pricing"
         title="The Complete Stub-EASE II™ System — Every Trade Size, Every Height."
-        subtitle="NEC 300.15(F) / 300.17(F) compliant. Configure your kit below, or order individual components from current stock."
+        subtitle="Bend-EASE™ elbow UL certified for the United States and Canada (C-UL-US) under UL File E503889. Configure your kit below, or order individual components from current stock."
       />
 
       {checkoutNotice && (
@@ -223,7 +223,7 @@ export default function Products() {
             <p className="mt-4 text-sm text-steel-soft">
               {kitMatchesFilter
                 ? 'The Stub-EASE II™ kit above is available in this configuration.'
-                : 'This exact configuration isn\u2019t available — try a different combination or contact us for a custom spec.'}
+                : 'This exact configuration isn’t available — try a different combination or contact us for a custom spec.'}
             </p>
           )}
         </div>
@@ -238,16 +238,14 @@ export default function Products() {
               Inside the Convex Cap
             </h2>
             <p className="mt-4 max-w-2xl text-steel-soft">
-              The Stub-EASE II™ (Convex Cap) is a precision-molded assembly. The depressed guide strip centers the
-              extraction bit. Four talons project off the top surface, flex flat during the pour, and spring back
-              to mark the stub-up location above finished grade.
+              The Stub-EASE II™ (Convex Cap) is a precision-molded assembly. The depressed guide strip centers the extraction bit. Four talons project off the top surface, flex flat during the pour, and spring back to mark the Stub-Up location above finished grade.
             </p>
           </Reveal>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <Reveal className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="https://stubease.pplx.app/images/products/cap-cad-section-copper.jpg"
+                src="/images/products/cap-cad-section-copper.jpg"
                 alt="Stub-EASE II™ cap CAD cross-section — internal rib structure"
                 className="w-full object-cover"
               />
@@ -255,7 +253,7 @@ export default function Products() {
             </Reveal>
             <Reveal delay={0.08} className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="https://stubease.pplx.app/images/products/cap-cad-section-silver.jpg"
+                src="/images/products/cap-cad-section-silver.jpg"
                 alt="Stub-EASE II™ cap CAD cross-section — talon geometry"
                 className="w-full object-cover"
               />
@@ -264,14 +262,14 @@ export default function Products() {
           </div>
 
           <Reveal delay={0.1} className="hud-frame mt-6 overflow-hidden border border-steel-line bg-void">
-            <video src="https://stubease.pplx.app/videos/seii-extraction-field.mp4" controls muted playsInline className="w-full" />
+            <video src="/videos/seii-extraction-field.mp4" controls muted playsInline className="w-full" />
             <p className="p-4 text-xs text-steel-soft">
-              Impact driver in reverse. Matched spade bit. NEC 300.15(F) / 300.17(F) compliant transition.
+              Impact driver in reverse. Matched spade bit. Cap threads counterclockwise out of the elbow. C-UL-US certified Bend-EASE™ transition (UL File E503889).
             </p>
           </Reveal>
 
           <Reveal delay={0.15} className="mt-8 flex flex-wrap gap-2">
-            {['EMT Compatible', 'RMC Compatible', 'PVC Compatible', 'NEC 300.15(F) / 300.17(F)'].map((tag) => (
+            {['EMT Compatible', 'RMC Compatible', 'PVC Compatible', 'The Bend-EASE™ elbow meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC).'].map((tag) => (
               <span key={tag} className="mono-label border border-steel-line px-3 py-1.5 text-[10px] text-steel-soft">
                 {tag}
               </span>
@@ -330,12 +328,10 @@ export default function Products() {
           <Reveal>
             <div className="mono-label text-xs text-signal">Expanding the System</div>
             <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-4xl">
-              Coming Soon & Special Order
+              Made to Order & Coming Soon
             </h2>
             <p className="mt-4 max-w-2xl text-steel-soft">
-              Metallic Bend-EASE™ and metallic Stand-EASE™ variants have been discontinued. Per NEC 300.15(F) /
-              300.17(F), the PVC Bend-EASE™ elbow is the code-compliant path for both metallic and PVC below-slab
-              raceways — no metallic elbow required.
+              The metallic Bend-EASE™ elbow has been discontinued. The C-UL-US certified PVC Bend-EASE™ elbow (UL File E503889) serves both metallic and PVC below-slab raceways — no metallic elbow required — on the same galvanized steel Stand-EASE™ support.
             </p>
           </Reveal>
 

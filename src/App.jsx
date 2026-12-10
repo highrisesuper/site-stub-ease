@@ -50,10 +50,25 @@ function PageviewTracker() {
 export default function App() {
   const [loading, setLoading] = useState(true)
 
+  const handleLoadDone = () => {
+    setLoading(false)
+    setTimeout(() => {
+      try {
+        const h = window.location.hash
+        if (h && h.length > 1) {
+          const el = document.querySelector(h)
+          el && el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        }
+      } catch {
+        // ignore
+      }
+    }, 150)
+  }
+
   return (
     <InventoryProvider>
       <CartProvider>
-        {loading && <LoadScreen onDone={() => setLoading(false)} />}
+        {loading && <LoadScreen onDone={handleLoadDone} />}
         <div className="relative min-h-screen bg-void">
           <CustomCursor />
           <Navbar />

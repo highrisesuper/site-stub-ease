@@ -17,11 +17,11 @@ const faqs = [
   },
   {
     q: 'How fast is extraction?',
-    a: 'Under 60 seconds per stub-up with a standard impact driver. Insert the spade bit tip into the cap, run the driver in reverse, and the cap threads out.',
+    a: 'Under 60 seconds per Stub-Up with a standard impact driver. Insert the spade bit tip into the cap, run the driver in reverse, and the cap threads out.',
   },
   {
     q: 'Can I use it on a slab-on-grade?',
-    a: 'Yes, wherever conduit exits a concrete slab and creates a stub-up hazard on a working walking surface.',
+    a: 'Yes, wherever conduit exits a concrete slab and creates a Stub-Up hazard on a working walking surface.',
   },
 ]
 
@@ -43,7 +43,7 @@ export default function InstallSE2() {
               The Full Installation, Start to Finish
             </h2>
             <p className="mt-4 max-w-2xl text-steel-soft">
-              One continuous walkthrough — prefab, deck placement, and the finished result. No cuts, no staging.
+              Narrated, step by step: cut to elevation, shop pre-fab, deck placement, the pour, finishing and extraction. Real shop and field footage, with labeled CAD animation where the parts are hidden and one labeled AI scene of the pour.
             </p>
           </Reveal>
           <Reveal delay={0.1} className="hud-frame mt-8 overflow-hidden border border-signal/30 bg-black shadow-signal">
@@ -67,9 +67,7 @@ export default function InstallSE2() {
               Prefab Before Delivery. One Field Step. Done.
             </h2>
             <p className="mt-4 text-steel-soft">
-              The Stub-EASE II™ system was engineered so all assembly happens before the kit reaches the deck — the
-              field crew has one step. No special tools. No complex assembly on the deck. Align, screw down, walk
-              away.
+              The Stub-EASE II™ system was engineered so all assembly happens before the kit reaches the deck — the field crew has one step. No special tools. No complex assembly on the deck. Align, screw down, then monitor the deck pour as typical.
             </p>
           </Reveal>
 
@@ -86,20 +84,13 @@ export default function InstallSE2() {
                 where time is critical and no assembly work belongs.
               </p>
               <p className="mt-4 text-steel-soft">
-                Kits must be pre-ordered with either an 8" or 12" Stand-EASE™ support. If the installed elevation
-                varies from these two set points, measure the exact variance from deck height and cut the
-                Stand-EASE™ support from the top down by that amount. In this way, the click-lock always aligns with
-                the top detent on the Stand-EASE™. Once cut to the correct elevation, insert the Bend-EASE™ elbow
-                into the Stand-EASE™ support and click it into the detent. The assembly is now set to your exact
-                slab depth and ready to secure.
+                Kits must be pre-ordered with either an 8" or 12" Stand-EASE™ support. If the installed elevation varies from these two set points, measure the exact variance from deck height and cut the Stand-EASE™ support from the top down by that amount. The Bend-EASE™ elbow always goes into the first (top) detent on the Stand-EASE™, cut or no cut. Insert the elbow into the top detent. The assembly is now set to your exact slab depth and ready to secure.
               </p>
               <p className="mt-4 text-steel-soft">
-                Using your choice of doubled tie wire or stainless steel straps, bond the Bend-EASE™ to the
-                Stand-EASE™ support at this time. Stainless steel straps are an alternate means and methods. Once
-                secured, the kit is ready to ship to the deck.
+                Tie the Bend-EASE™ to the Stand-EASE™ support at the collar flange with a zip tie or doubled-up tie wire. Once secured, the kit is ready to ship to the deck.
               </p>
               <img
-                src="https://stubease.pplx.app/images/hiw-rebar-deck-mid.jpg"
+                src="/images/hiw-rebar-deck-mid.jpg"
                 alt="Stub-EASE II™ system secured to rebar with Stand-EASE™ support visible among rebar grid"
                 className="mt-6 w-full rounded-sm border border-steel-line object-cover"
               />
@@ -108,7 +99,7 @@ export default function InstallSE2() {
             <Reveal delay={0.08} className="hud-frame border border-steel-line bg-steel-panel/40 p-8 md:p-10">
               <div className="mono-label text-[10px] text-signal">Step 2 — Field, One Step</div>
               <h3 className="mt-2 font-display text-2xl font-semibold text-steel-bright">
-                Align the Layout Targets. Screw It Down. Walk Away.
+                Align the Layout Targets. Screw It Down. Monitor the Pour.
               </h3>
               <p className="mt-4 text-steel-soft">
                 Once deck layout is done, the field crew aligns the trade-size markings molded into the Stand-EASE™
@@ -117,7 +108,7 @@ export default function InstallSE2() {
                 needed.
               </p>
               <p className="mt-4 text-steel-soft">
-                That is the installation. One step. Walk away and come back when you are framing the walls.
+                That is the installation. One step. Then monitor the deck pour as typical.
               </p>
               <ul className="mt-4 space-y-2 text-sm text-steel-soft">
                 <li>— Pedestal alignment targets are molded in for 3/4" and 1" trade sizes</li>
@@ -125,7 +116,7 @@ export default function InstallSE2() {
                 <li>— No special tools — only what is already on the truck</li>
               </ul>
               <img
-                src="https://stubease.pplx.app/images/hiw-rebar-deck-wide.jpg"
+                src="/images/hiw-rebar-deck-wide.jpg"
                 alt="Multiple Stub-EASE II™ units installed across a high-rise rebar deck prior to concrete pour"
                 className="mt-6 w-full rounded-sm border border-steel-line object-cover"
               />
@@ -143,11 +134,10 @@ export default function InstallSE2() {
                 seconds.
               </p>
               <p className="mt-4 text-steel-soft">
-                What is left behind is a conduit interior that is completely clean and ready for wire pull — on
-                every stub-up, every floor. No prying, no cutting, no chipping, no rework.
+                What is left behind is a conduit interior that is completely clean and ready for wire pull — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
               </p>
               <img
-                src="https://stubease.pplx.app/images/seii-talons-finished-slab.jpg"
+                src="/images/seii-talons-finished-slab.jpg"
                 alt="Finished concrete slab close-up — orange Stub-EASE II™ talons visible above the surface"
                 className="mt-6 w-full rounded-sm border border-steel-line object-cover"
               />
@@ -172,7 +162,7 @@ export default function InstallSE2() {
           </Reveal>
           <Reveal delay={0.08} className="hud-frame mt-8 overflow-hidden border border-steel-line bg-steel-panel">
             <img
-              src="https://stubease.pplx.app/images/stub-ease-install-chart.jpg"
+              src="/images/stub-ease-install-chart.jpg"
               alt="Stub-EASE® system cross-section diagram"
               className="w-full object-contain p-4"
             />
@@ -195,7 +185,7 @@ export default function InstallSE2() {
               </p>
             </div>
             <a
-              href="https://stubease.pplx.app/documents/CSUE_StubEASE_Install_Guide.pdf"
+              href="/documents/CSUE_StubEASE_Install_Guide_RevD.pdf"
               target="_blank"
               rel="noreferrer"
               data-cursor-hover

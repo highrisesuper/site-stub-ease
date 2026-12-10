@@ -54,9 +54,7 @@ export default function Footer() {
           </Link>
         </div>
         <p className="mt-4">
-          © 2026 CSUE Technologies, Inc. All rights reserved. The Bend-EASE™ elbow was designed and tested to meet
-          UL specifications for use as a transition fitting between metallic and PVC conduit systems in concrete
-          construction per NEC 300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC).
+          © 2026 CSUE Technologies, Inc. All rights reserved. The Bend-EASE™ elbow (3/4" SRB075 and 1" SRB100) is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85). The Stand-EASE™ support stand and the Stub-EASE II™ Convex Cap are included in the same file as accessories. Meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC).
         </p>
       </div>
     </footer>

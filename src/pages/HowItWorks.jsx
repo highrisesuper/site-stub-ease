@@ -6,8 +6,35 @@ import { metallicTransitionOptions } from '../data/products.js'
 
 const faqs = [
   {
+    q: (
+      <span className="inline-flex items-center gap-3">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 9600 4800"
+          width={36}
+          height={18}
+          role="img"
+          aria-label="Flag of Canada"
+          className="flex-shrink-0 rounded-[2px] ring-1 ring-steel-line"
+        >
+          <path fill="#d52b1e" d="m0 0h2400l99 99h4602l99-99h2400v4800h-2400l-99-99h-4602l-99 99H0z" />
+          <path
+            fill="#fff"
+            d="m2400 0h4800v4800h-4800zm2490 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"
+          />
+        </svg>
+        Is Stub-EASE II™ certified for use in Canada?
+      </span>
+    ),
+    a: 'Yes. The Bend-EASE™ elbow (3/4" SRB075 and 1" SRB100) is UL certified for the United States and Canada (C-UL-US) under UL File E503889. Canadian standards: CSA C22.2 No. 18.3 (Conduit, Tubing, and Cable Fittings) and CSA C22.2 No. 85 (Rigid PVC Boxes and Fittings). U.S. standards: UL 651 and UL 514B. The Stand-EASE™ support stand and the Stub-EASE II™ Convex Cap are included in the same file as accessories. Acceptance on a specific project rests with the local electrical inspection authority.',
+  },
+  {
+    q: 'Is the original Stub-EASE® UL certified?',
+    a: 'No. The original Stub-EASE® is considered a temporary construction aid, and in turn UL does not warrant a certification.',
+  },
+  {
     q: 'Does it work with metallic conduit?',
-    a: 'Yes. The type of conduit run in the slab determines the adapter requirement. If the below-slab run is metallic (EMT or RMC), PVC-to-EMT adapters are placed on the horizontal or in-slab portion of the conduit where it connects to the Bend-EASE™ elbow. If the below-slab run is PVC, no adapters are needed below the slab — the elbow glues directly. Above the slab, the contractor continues with either metallic or PVC as the job dictates. NEC 300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC) specifically permits the metallic-to-PVC transition when an approved fitting is used — the Bend-EASE™ elbow was designed and tested to meet UL specifications for this transition in concrete construction.',
+    a: 'Yes. The type of conduit run in the slab determines the adapter requirement. If the below-slab run is metallic (EMT or RMC), PVC-to-EMT adapters are placed on the horizontal or in-slab portion of the conduit where it connects to the Bend-EASE™ elbow. If the below-slab run is PVC, no adapters are needed below the slab — the elbow glues directly. Above the slab, the contractor continues with either metallic or PVC as the job dictates. The Bend-EASE™ elbow meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC) and is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85).',
   },
   {
     q: 'What happens during power-trowel finishing?',
@@ -15,7 +42,7 @@ const faqs = [
   },
   {
     q: 'How fast is extraction?',
-    a: 'Under 60 seconds per stub-up with a standard impact driver. Insert the spade bit tip into the cap, run the driver in reverse, and the cap threads out.',
+    a: 'Under 60 seconds per Stub-Up with a standard impact driver. Insert the spade bit tip into the cap, run the driver in reverse, and the cap threads out.',
   },
   {
     q: 'What trade sizes are available?',
@@ -27,16 +54,16 @@ const faqs = [
   },
   {
     q: 'Can I use it on a slab-on-grade?',
-    a: 'Yes, wherever conduit exits a concrete slab and creates a stub-up hazard on a working walking surface.',
+    a: 'Yes, wherever conduit exits a concrete slab and creates a Stub-Up hazard on a working walking surface.',
   },
 ]
 
 const extractionVideos = [
-  { src: 'https://stubease.pplx.app/videos/seii-extraction-plexiglass.mov', label: 'Extraction demo — impact driver in reverse, spade bit matched to trade size. The full assembly pulls clean in seconds.' },
-  { src: 'https://stubease.pplx.app/videos/SEII-Tassel-Flexing-Video.mp4', label: 'Cap flexes under trowel — talons spring back' },
-  { src: 'https://stubease.pplx.app/videos/seii-walkaround-trowel.mp4', label: 'Walk-behind trowel pass — cap survives' },
-  { src: 'https://stubease.pplx.app/videos/seii-hand-trowel.mp4', label: 'Hand trowel pass — talons visible after finish' },
-  { src: 'https://stubease.pplx.app/videos/seii-powertrowel-schaumburg.mp4', label: 'Riding trowel — Schaumburg jobsite' },
+  { src: '/videos/seii-extraction-plexiglass.mov', label: 'Extraction demo — impact driver in reverse, spade bit matched to trade size. The full assembly pulls clean in seconds.' },
+  { src: '/videos/SEII-Tassel-Flexing-Video.mp4', label: 'Cap flexes under trowel — talons spring back' },
+  { src: '/videos/seii-walkaround-trowel.mp4', label: 'Walk-behind trowel pass — cap survives' },
+  { src: '/videos/seii-hand-trowel.mp4', label: 'Hand trowel pass — talons visible after finish' },
+  { src: '/videos/seii-powertrowel-schaumburg.mp4', label: 'Riding trowel — Schaumburg jobsite' },
 ]
 
 export default function HowItWorks() {
@@ -57,7 +84,7 @@ export default function HowItWorks() {
               The Full Installation, Start to Finish
             </h2>
             <p className="mt-4 max-w-2xl text-steel-soft">
-              One continuous walkthrough — prefab, deck placement, and the finished result. No cuts, no staging.
+              Narrated, step by step: cut to elevation, shop pre-fab, deck placement, the pour, finishing and extraction. Real shop and field footage, with labeled CAD animation where the parts are hidden and one labeled AI scene of the pour.
             </p>
           </Reveal>
           <Reveal delay={0.1} className="hud-frame mt-8 overflow-hidden border border-signal/30 bg-black shadow-signal">
@@ -76,9 +103,9 @@ export default function HowItWorks() {
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-6 md:px-10">
           <Reveal className="grid gap-4 sm:grid-cols-3">
-            <img src="https://stubease.pplx.app/images/hiw-rebar-deck-wide.jpg" alt="Multiple Stub-EASE II™ units installed across a high-rise rebar deck prior to concrete pour" className="hud-frame h-64 w-full border border-steel-line object-cover" />
-            <img src="https://stubease.pplx.app/images/hiw-rebar-deck-mid.jpg" alt="Stub-EASE II™ system secured to rebar with Stand-EASE™ support visible among rebar grid" className="hud-frame h-64 w-full border border-steel-line object-cover" />
-            <img src="https://stubease.pplx.app/images/hiw-rebar-deck-close.jpg" alt="Close view of Stub-EASE II™ cap and Bend-EASE™ elbow installed between rebar on active deck" className="hud-frame h-64 w-full border border-steel-line object-cover" />
+            <img src="/images/hiw-rebar-deck-wide.jpg" alt="Multiple Stub-EASE II™ units installed across a high-rise rebar deck prior to concrete pour" className="hud-frame h-64 w-full border border-steel-line object-cover" />
+            <img src="/images/hiw-rebar-deck-mid.jpg" alt="Stub-EASE II™ system secured to rebar with Stand-EASE™ support visible among rebar grid" className="hud-frame h-64 w-full border border-steel-line object-cover" />
+            <img src="/images/hiw-rebar-deck-close.jpg" alt="Close view of Stub-EASE II™ cap and Bend-EASE™ elbow installed between rebar on active deck" className="hud-frame h-64 w-full border border-steel-line object-cover" />
           </Reveal>
           <p className="mt-4 text-center text-sm text-steel-soft">
             Stub-EASE II™ installed on an active high-rise deck — systems secured, caps on, ready for pour.
@@ -95,9 +122,7 @@ export default function HowItWorks() {
               Prefab Before Delivery. One Field Step. Done.
             </h2>
             <p className="mt-4 text-steel-soft">
-              The Stub-EASE II™ system was engineered so all assembly happens before the kit reaches the deck — the
-              field crew has one step. No special tools. No complex assembly on the deck. Align, screw down, walk
-              away.
+              The Stub-EASE II™ system was engineered so all assembly happens before the kit reaches the deck — the field crew has one step. No special tools. No complex assembly on the deck. Align, screw down, then monitor the deck pour as typical.
             </p>
           </Reveal>
 
@@ -114,34 +139,25 @@ export default function HowItWorks() {
                 the kit reaches the deck — where time is critical and no assembly work belongs.
               </p>
               <p className="mt-4 text-steel-soft">
-                Kits must be pre-ordered with either an 8" or 12" Stand-EASE™ support. If the installed elevation
-                varies from these two set points, measure the exact variance from deck height and cut the
-                Stand-EASE™ support from the top down by that amount. In this way, the click-lock always aligns
-                with the top detent on the Stand-EASE™. Once cut to the correct elevation, insert the Bend-EASE™
-                elbow into the Stand-EASE™ support and click it into the detent. The assembly is now set to your
-                exact slab depth and ready to secure.
+                Kits must be pre-ordered with either an 8" or 12" Stand-EASE™ support. If the installed elevation varies from these two set points, measure the exact variance from deck height and cut the Stand-EASE™ support from the top down by that amount. The Bend-EASE™ elbow always goes into the first (top) detent on the Stand-EASE™, cut or no cut. Insert the elbow into the top detent. The assembly is now set to your exact slab depth and ready to secure.
               </p>
               <p className="mt-4 text-steel-soft">
-                Using your choice of doubled tie wire or stainless steel straps, bond the Bend-EASE™ to the
-                Stand-EASE™ support at this time. The photo below shows tie wire as a reference for method — this
-                is the standard practice used throughout the rebar deck. Stainless steel straps are an alternate
-                means and methods. Once secured, the kit is ready to ship to the deck.
+                Tie the Bend-EASE™ to the Stand-EASE™ support at the collar flange with a zip tie or doubled-up tie wire. Once secured, the kit is ready to ship to the deck.
               </p>
               <img
-                src="https://www.stubease.com/images/prefab-tie-wire-deck.jpg"
-                alt="Stub-EASE II™ with tie wire wrapped at collar flanges on active rebar deck"
+                src="/images/hiw-rebar-deck-close.jpg"
+                alt="Stub-EASE II™ kits installed on an active rebar deck"
                 className="mt-6 w-full rounded-sm border border-steel-line object-cover"
               />
               <p className="mt-2 text-xs italic text-steel-soft">
-                Standard tie wire method shown. Stainless steel straps are an alternate means and methods.
-                (Suggested alternate securing method: personal research recommended.)
+                Elbow tied to the stand at the collar flange with a zip tie or doubled-up tie wire.
               </p>
             </Reveal>
 
             <Reveal delay={0.08} className="hud-frame border border-steel-line bg-steel-panel/40 p-8 md:p-10">
               <div className="mono-label text-[10px] text-signal">Field — One Step</div>
               <h3 className="mt-2 font-display text-2xl font-semibold text-steel-bright">
-                Align the Layout Targets. Screw It Down. Walk Away.
+                Align the Layout Targets. Screw It Down. Monitor the Pour.
               </h3>
               <p className="mt-4 text-steel-soft">
                 Once deck layout is done, the field crew aligns the trade-size markings molded into the Stand-EASE™
@@ -150,7 +166,7 @@ export default function HowItWorks() {
                 needed.
               </p>
               <p className="mt-4 text-steel-soft">
-                That is the installation. One step. Walk away and come back when you are framing the walls.
+                That is the installation. One step. Then monitor the deck pour as typical.
               </p>
               <ul className="mt-4 space-y-2 text-sm text-steel-soft">
                 <li>— Pedestal alignment targets are molded in for 3/4" and 1" trade sizes</li>
@@ -174,8 +190,7 @@ export default function HowItWorks() {
                 in seconds.
               </p>
               <p className="mt-4 text-steel-soft">
-                What is left behind is a conduit interior that is completely clean and ready for wire pull — on
-                every stub-up, every floor. No prying, no cutting, no chipping, no rework.
+                What is left behind is a conduit interior that is completely clean and ready for wire pull — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
               </p>
               <div className="mono-label mt-4 text-[10px] text-signal">Under 60 Seconds Per Stub-Up</div>
             </Reveal>
@@ -187,37 +202,24 @@ export default function HowItWorks() {
       <section className="border-t border-steel-line bg-steel-panel/40 py-20">
         <div className="mx-auto max-w-5xl px-6 md:px-10">
           <Reveal>
-            <div className="mono-label text-xs text-signal">Code Compliance</div>
+            <div className="mono-label text-xs text-signal">UL Certification & Code</div>
             <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-4xl">
-              Why NEC 300.15(F) / 300.17(F) Matters Here
+              UL Certification and Code
             </h2>
             <p className="mt-4 text-steel-soft">
-              <strong className="text-steel-bright">NEC 300.15(F) / 300.17(F)</strong> requires that a fitting or
-              connector be used wherever a conductor or cable exits a raceway. In concrete construction, that
-              requirement becomes critical at exactly the point where horizontal conduit turns vertical and stubs
-              up through the slab.
+              <strong className="text-steel-bright">The Bend-EASE™ elbow meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC).</strong> 
             </p>
             <p className="mt-4 text-steel-soft">
-              This is also the point where jobs frequently need to transition from metallic conduit embedded in the
-              structure to PVC conduit above it. NEC 300.15(F) permits that metallic-to-PVC transition when an
-              approved fitting is used. The Bend-EASE™ elbow was designed and tested to meet UL specifications for
-              use as a transition fitting between metallic and PVC conduit systems in concrete construction per NEC
-              300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC). That means the transition point in the Stub-EASE II™
-              system is not an afterthought — it is the reason the elbow exists.
+              The Bend-EASE™ elbow is UL certified for the United States and Canada (C-UL-US) under UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85).
             </p>
           </Reveal>
 
           <Reveal delay={0.08} className="hud-frame mt-8 border border-steel-line bg-void p-8">
             <h3 className="font-display text-lg font-semibold text-steel-bright">
-              Code-Compliant with Both Metallic and PVC Raceways
+              C-UL-US Certified — UL File E503889 (UL 651 / UL 514B; CSA C22.2 No. 18.3 / No. 85). Works with Metallic and PVC Raceways
             </h3>
             <p className="mt-3 text-sm text-steel-soft">
-              Whether the below-slab conduit run is metallic (EMT or RMC) or PVC, the Bend-EASE™ elbow is the
-              approved transition fitting under NEC 300.15(F) / 300.17(F) for either path. In a metallic run, the
-              conduit itself is the equipment grounding conductor — the Bend-EASE™ elbow embedded in concrete adds
-              no grounding obligation. In a PVC run, an equipment grounding conductor inside the conduit was
-              already required before the elbow is even in the picture. Either way, the Bend-EASE™ elbow adds zero
-              grounding burden. One product. Any raceway. No exceptions, no workarounds.
+              Whether the below-slab conduit run is metallic (EMT or RMC) or PVC, the C-UL-US certified Bend-EASE™ elbow (UL File E503889) is the transition fitting for either path. Meets NEC 300.15(F) / 300.17(F). One product. Any raceway.
             </p>
           </Reveal>
 
@@ -226,13 +228,7 @@ export default function HowItWorks() {
               Raceway in the Slab Determines the Adapter Requirement
             </h3>
             <p className="mt-3 text-sm text-steel-soft">
-              The type of conduit run <em>in the slab</em> — not what continues above it — drives whether
-              transition adapters are needed. If the below-slab run is metallic (EMT or RMC), PVC-to-EMT adapters
-              are placed on the horizontal or in-slab portion of the conduit where it connects to the Bend-EASE™
-              elbow. If the below-slab run is PVC, no adapters are needed below the slab — the elbow glues
-              directly. Above the slab, the contractor continues with either metallic or PVC as the job dictates.
-              Two field-proven methods are available when continuing metallic above the slab, both compliant with
-              NEC 300.15(F) (2023 NEC) / NEC 300.17(F) (2026 NEC):
+              The type of conduit run <em>in the slab</em> — not what continues above it — drives whether transition adapters are needed. If the below-slab run is metallic (EMT or RMC), PVC-to-EMT adapters are placed on the horizontal or in-slab portion of the conduit where it connects to the Bend-EASE™ elbow. If the below-slab run is PVC, no adapters are needed below the slab — the elbow glues directly. Above the slab, the contractor continues with either metallic or PVC as the job dictates. Two field-proven methods are available when continuing metallic above the slab, both starting from the C-UL-US certified Bend-EASE™ elbow (UL File E503889):
             </p>
 
             <div className="mt-6 grid gap-4 md:grid-cols-2">
@@ -246,16 +242,14 @@ export default function HowItWorks() {
               ))}
             </div>
             <p className="mt-4 text-xs text-steel-soft">
-              Both methods meet NEC requirements provided no conductors are spliced or terminated inside the
-              fitting.
+              Meets NEC 300.15(F) / 300.17(F).
             </p>
           </Reveal>
 
           <Reveal delay={0.24} className="hud-frame mt-8 border border-signal/40 bg-void p-6">
-            <div className="mono-label text-[10px] text-signal">NEC 300.15(F) / 300.17(F)</div>
+            <div className="mono-label text-[10px] text-signal">The Bend-EASE™ elbow meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC).</div>
             <p className="mt-2 text-sm italic text-steel-bright">
-              "A fitting or connector shall be used wherever a conductor or cable exits a raceway..." — applied at
-              the metallic-to-PVC transition point in concrete construction.
+              The Bend-EASE™ elbow meets NEC 300.15(F) (2023 NEC) / 300.17(F) (2026 NEC).
             </p>
           </Reveal>
         </div>
@@ -274,9 +268,7 @@ export default function HowItWorks() {
             <Reveal className="hud-frame border border-steel-line bg-steel-panel/40 p-8">
               <h3 className="font-display text-lg font-semibold text-steel-bright">Power Trowel Damage</h3>
               <p className="mt-3 text-sm text-steel-soft">
-                Unprotected stub-ups sit directly in the path of power-trowel blades during slab finishing.
-                Industry data shows 30–40% of exposed conduit is bent, crushed, or destroyed during this single
-                finishing pass — conduit that then has to be cut out, re-run, and re-pulled.
+                Unprotected Stub-Ups sit directly in the path of power-trowel blades during slab finishing. Industry data shows 40% of exposed conduit is bent, crushed, or destroyed during this single finishing pass — conduit that then has to be cut out, re-run, and re-pulled.
               </p>
             </Reveal>
             <Reveal delay={0.08} className="hud-frame border border-steel-line bg-steel-panel/40 p-8">
@@ -284,9 +276,7 @@ export default function HowItWorks() {
                 Trip Hazards on Working Walking Surfaces
               </h3>
               <p className="mt-3 text-sm text-steel-soft">
-                Every open stub-up left standing on working walking surfaces is a trip hazard for every trade that
-                crosses that floor afterward — framers, mechanical, drywall crews, inspectors. It only takes one
-                fall to turn a punch-list item into a lawsuit.
+                Every open Stub-Up left standing on working walking surfaces is a trip hazard for every trade that crosses that floor afterward — framers, mechanical, drywall crews, inspectors. It only takes one fall to turn a punch-list item into a lawsuit.
               </p>
             </Reveal>
           </div>
@@ -318,7 +308,7 @@ export default function HowItWorks() {
 
           <Reveal delay={0.1} className="hud-frame mt-6 overflow-hidden border border-steel-line">
             <img
-              src="https://stubease.pplx.app/images/seii-talons-finished-slab.jpg"
+              src="/images/seii-talons-finished-slab.jpg"
               alt="Finished concrete slab close-up — orange Stub-EASE II™ talons visible above the surface"
               className="w-full object-cover"
             />
@@ -347,14 +337,13 @@ export default function HowItWorks() {
           </Reveal>
           <Reveal delay={0.08} className="hud-frame mt-8 overflow-hidden border border-steel-line bg-steel-panel">
             <img
-              src="https://stubease.pplx.app/images/stub-ease-install-chart.jpg"
+              src="/images/stub-ease-install-chart.jpg"
               alt="Stub-EASE® system cross-section diagram"
               className="w-full object-contain p-4"
             />
           </Reveal>
           <p className="mt-4 text-xs text-steel-soft">
-            All threads NPT type. Extraction uses a standard spade bit matched to trade size — 3/4" pipe uses 3/4"
-            bit, 1" pipe uses 1" bit. Impact driver in reverse.
+            Extraction uses a standard spade bit matched to trade size — 3/4" pipe uses 3/4" bit, 1" pipe uses 1" bit. Impact driver in reverse.
           </p>
         </div>
       </section>
@@ -380,7 +369,7 @@ export default function HowItWorks() {
           <h2 className="font-display text-3xl font-semibold text-steel-bright md:text-4xl">
             Ready to Put This System on Your Next Pour?
           </h2>
-          <p className="mt-4 text-steel-soft">Order product, or reach out directly to Stub-EASE® at CSUE Technologies.</p>
+          <p className="mt-4 text-steel-soft">Order product, or reach out directly to the Founder, CSUE Technologies, Inc.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link to="/products" data-cursor-hover className="mono-label bg-signal px-7 py-4 text-xs text-void">
               Shop Products

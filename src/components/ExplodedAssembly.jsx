@@ -81,7 +81,7 @@ export default function ExplodedAssembly() {
           />
 
           <AssemblyPiece
-            image="https://stubease.pplx.app/images/products/seii-cap-photo.png"
+            image="/images/products/seii-cap-photo.png"
             alt="Stub-EASE II™ convex cap"
             label="01 — Stub-EASE II™ Cap"
             style={{ y: capY, rotateZ: capRotZ, rotateX: capRotX, opacity: capOpacity }}
@@ -90,7 +90,7 @@ export default function ExplodedAssembly() {
           />
 
           <AssemblyPiece
-            image="https://stubease.pplx.app/images/products/bend-ease-flat-main.png"
+            image="/images/products/bend-ease-flat-main.png"
             alt="Bend-EASE™ PVC sweep elbow"
             label="02 — Bend-EASE™"
             imgFit="object-contain p-4"
@@ -98,7 +98,7 @@ export default function ExplodedAssembly() {
           />
 
           <AssemblyPiece
-            image="https://stubease.pplx.app/images/products/stand-ease-upright-new.png"
+            image="/images/products/stand-ease-upright-new.png"
             alt="Stand-EASE™ galvanized support stand"
             label="03 — Stand-EASE™"
             style={{ x: standX, rotateZ: standRotZ, rotateY: standRotY, opacity: standOpacity }}
