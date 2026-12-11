@@ -82,6 +82,13 @@ export default function Home() {
               </span>
               Watch Installation Video
             </button>
+            <Link
+              to="/reviews"
+              data-cursor-hover
+              className="mono-label border border-steel-bright/40 bg-void/30 px-7 py-4 text-xs text-steel-bright backdrop-blur-sm transition-colors hover:border-signal hover:text-signal"
+            >
+              Read Reviews
+            </Link>
           </div>
 
           <div className="mt-14 grid grid-cols-2 gap-6 border-t border-steel-bright/20 pt-8 md:grid-cols-4">
