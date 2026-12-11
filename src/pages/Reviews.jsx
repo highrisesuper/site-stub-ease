@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import PageHero from '../components/PageHero.jsx'
 import Reveal from '../components/Reveal.jsx'
@@ -9,6 +9,179 @@ const copy = reviewsPage
 const inputClass =
   'w-full border border-steel-line bg-steel-panel px-4 py-3 text-sm text-steel-bright outline-none focus:border-signal'
 const EMPTY_FORM = { rating: 0, name: '', title: '', company: '', location: '', body: '', email: '', consent: false }
+
+const PHOTO_TYPES = ['image/jpeg', 'image/png', 'image/webp']
+const VIDEO_TYPES = ['video/mp4', 'video/quicktime', 'video/webm']
+const EXT_TYPES = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm' }
+const MB = 1024 * 1024
+
+function fileType(file) {
+  const t = (file.type || '').toLowerCase()
+  if (PHOTO_TYPES.includes(t) || VIDEO_TYPES.includes(t)) return t
+  return EXT_TYPES[(file.name.split('.').pop() || '').toLowerCase()] || ''
+}
+
+function putFile(url, file, type, apiKey, onProgress) {
+  return new Promise((resolve, reject) => {
+    const xhr = new XMLHttpRequest()
+    xhr.open('PUT', url)
+    xhr.setRequestHeader('content-type', type)
+    xhr.setRequestHeader('cache-control', 'max-age=3600')
+    xhr.setRequestHeader('x-upsert', 'false')
+    if (apiKey) xhr.setRequestHeader('apikey', apiKey)
+    xhr.upload.onprogress = (e) => e.lengthComputable && onProgress(e.loaded / e.total)
+    xhr.onload = () => (xhr.status >= 200 && xhr.status < 300 ? resolve() : reject(new Error(`HTTP ${xhr.status}`)))
+    xhr.onerror = () => reject(new Error('network'))
+    xhr.send(file)
+  })
+}
+
+function ReviewMedia({ review }) {
+  const [open, setOpen] = useState(null)
+  const media = Array.isArray(review.media) ? review.media : []
+  if (media.length === 0) return null
+  const photos = media.filter((m) => m.kind === 'photo')
+  const videos = media.filter((m) => m.kind === 'video')
+  return (
+    <div className="mt-6 space-y-3">
+      {photos.length > 0 && (
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {photos.map((m, i) => (
+            <button
+              key={m.url}
+              type="button"
+              data-cursor-hover
+              onClick={() => setOpen(m.url)}
+              className="aspect-square overflow-hidden border border-steel-line bg-void"
+            >
+              <img src={m.url} alt={`${copy.list.photoAlt} ${review.name} (${i + 1})`} loading="lazy" className="h-full w-full object-cover" />
+            </button>
+          ))}
+        </div>
+      )}
+      {videos.map((m) => (
+        <video
+          key={m.url}
+          src={m.url}
+          controls
+          preload="metadata"
+          playsInline
+          aria-label={`${copy.list.videoLabel} ${review.name}`}
+          className="w-full border border-steel-line bg-black"
+        />
+      ))}
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            role="dialog"
+            aria-modal="true"
+            onClick={() => setOpen(null)}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4"
+          >
+            <img src={open} alt={`${copy.list.photoAlt} ${review.name}`} className="max-h-full max-w-full object-contain" />
+            <button
+              type="button"
+              data-cursor-hover
+              onClick={() => setOpen(null)}
+              className="mono-label absolute right-4 top-4 border border-steel-line bg-void px-4 py-2 text-xs text-steel-bright"
+            >
+              {copy.list.close}
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  )
+}
+
+function MediaPicker({ items, setItems, setError, disabled }) {
+  const inputRef = useRef(null)
+  const m = copy.form.media
+
+  const add = (fileList) => {
+    setError('')
+    const next = [...items]
+    for (const file of Array.from(fileList || [])) {
+      const type = fileType(file)
+      const isPhoto = PHOTO_TYPES.includes(type)
+      const isVideo = VIDEO_TYPES.includes(type)
+      if (!isPhoto && !isVideo) return setError(m.badType)
+      if (isPhoto && next.filter((x) => x.kind === 'photo').length >= 4) return setError(m.tooManyPhotos)
+      if (isVideo && next.filter((x) => x.kind === 'video').length >= 1) return setError(m.tooManyVideos)
+      if (isPhoto && file.size > 10 * MB) return setError(m.photoTooBig)
+      if (isVideo && file.size > 50 * MB) return setError(m.videoTooBig)
+      next.push({ id: `${file.name}-${file.size}-${Math.random()}`, file, type, kind: isPhoto ? 'photo' : 'video', preview: URL.createObjectURL(file), progress: 0 })
+      setItems([...next])
+    }
+  }
+
+  const remove = (id) => {
+    const item = items.find((x) => x.id === id)
+    if (item) URL.revokeObjectURL(item.preview)
+    setItems(items.filter((x) => x.id !== id))
+  }
+
+  return (
+    <div className="col-span-full">
+      <span className="mono-label mb-2 block text-[11px] text-steel-soft">{m.label}</span>
+      <input
+        ref={inputRef}
+        type="file"
+        multiple
+        accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime,video/webm,.mov"
+        className="sr-only"
+        onChange={(e) => {
+          add(e.target.files)
+          e.target.value = ''
+        }}
+      />
+      <button
+        type="button"
+        data-cursor-hover
+        disabled={disabled || items.length >= 5}
+        onClick={() => inputRef.current?.click()}
+        className="mono-label w-full border border-dashed border-steel-line px-4 py-5 text-xs text-steel-bright transition-colors hover:border-signal hover:text-signal disabled:opacity-50"
+      >
+        + {m.add}
+      </button>
+      <div className="mono-label mt-1 text-[10px] text-steel-soft">{m.hint}</div>
+      {items.length > 0 && (
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-5">
+          {items.map((it) => (
+            <div key={it.id} className="relative aspect-square overflow-hidden border border-steel-line bg-void">
+              {it.kind === 'photo' ? (
+                <img src={it.preview} alt={it.file.name} className="h-full w-full object-cover" />
+              ) : (
+                <video src={it.preview} muted playsInline preload="metadata" className="h-full w-full object-cover" />
+              )}
+              {it.kind === 'video' && (
+                <span className="mono-label absolute left-1 top-1 bg-void/80 px-1.5 py-0.5 text-[9px] text-signal">Video</span>
+              )}
+              {disabled ? (
+                <div className="absolute inset-x-0 bottom-0 h-1.5 bg-void/80">
+                  <div className="h-full bg-signal transition-all" style={{ width: `${Math.round(it.progress * 100)}%` }} />
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  data-cursor-hover
+                  onClick={() => remove(it.id)}
+                  aria-label={`${m.remove} ${it.file.name}`}
+                  className="mono-label absolute right-1 top-1 bg-void/85 px-2 py-1 text-[9px] text-steel-bright hover:text-signal"
+                >
+                  {m.remove}
+                </button>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
 
 function monthYear(value) {
   if (!value) return ''
@@ -44,6 +217,7 @@ function ReviewCard({ review, index }) {
       <div className="mono-label mt-6 text-xs text-signal">{review.name}</div>
       {byline && <div className="mt-1 text-xs text-steel-soft">{byline}</div>}
       {review.location && <div className="mt-1 text-xs text-steel-soft">{review.location}</div>}
+      <ReviewMedia review={review} />
     </Reveal>
   )
 }
@@ -97,6 +271,7 @@ function ReviewForm() {
   const [hp, setHp] = useState('')
   const [status, setStatus] = useState('idle') // idle | submitting | done
   const [error, setError] = useState('')
+  const [media, setMedia] = useState([])
   const f = copy.form
   const set = (key) => (e) => setForm({ ...form, [key]: e.target.value })
 
@@ -108,10 +283,38 @@ function ReviewForm() {
     if (!form.consent) return setError(f.errors.consent)
     setStatus('submitting')
     try {
+      let paths = []
+      if (media.length > 0 && !hp) {
+        const t = await fetch('/api/reviews?action=upload-url', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ files: media.map((x) => ({ contentType: x.type, size: x.file.size })) }),
+        })
+        const tickets = await t.json().catch(() => ({}))
+        if (!t.ok || !Array.isArray(tickets?.uploads) || tickets.uploads.length !== media.length) {
+          setError(tickets?.message || f.media.uploadFailed)
+          setStatus('idle')
+          return
+        }
+        try {
+          await Promise.all(
+            media.map((x, i) =>
+              putFile(tickets.uploads[i].signedUrl, x.file, x.type, tickets.apiKey, (p) =>
+                setMedia((cur) => cur.map((c) => (c.id === x.id ? { ...c, progress: p } : c))),
+              ),
+            ),
+          )
+        } catch {
+          setError(f.media.uploadFailed)
+          setStatus('idle')
+          return
+        }
+        paths = tickets.uploads.map((u) => u.path)
+      }
       const res = await fetch('/api/reviews', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, hp }),
+        body: JSON.stringify({ ...form, hp, media: paths }),
       })
       const data = await res.json().catch(() => ({}))
       if (res.ok && data?.ok !== false) {
@@ -199,6 +402,8 @@ function ReviewForm() {
         className={`${inputClass} col-span-full`}
       />
 
+      <MediaPicker items={media} setItems={setMedia} setError={setError} disabled={status === 'submitting'} />
+
       <label className="col-span-full flex items-start gap-3 text-sm text-steel-soft" data-cursor-hover>
         <input
           type="checkbox"
@@ -230,7 +435,7 @@ function ReviewForm() {
         disabled={status === 'submitting'}
         className="mono-label col-span-full bg-signal py-4 text-xs text-void transition-opacity hover:opacity-90 disabled:opacity-50"
       >
-        {status === 'submitting' ? f.submitting : f.submit}
+        {status === 'submitting' ? (media.length ? `${f.media.uploading}…` : f.submitting) : f.submit}
       </button>
     </form>
   )

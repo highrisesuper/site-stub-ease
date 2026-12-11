@@ -11,6 +11,13 @@
 //   CRM_REVIEWS_URL    — optional override of the CRM reviews base URL. Default:
 //                        https://crm-stub-ease.vercel.app/api/site?resource=reviews
 //                        (this function appends &action=public / &action=submit).
+// POST ?action=upload-url → upload tickets for review photos/videos. Body
+//        {files:[{contentType,size}]} (≤ 4 photos JPG/PNG/WebP ≤ 10 MB, 1 video
+//        MP4/MOV/WebM ≤ 50 MB). Forwarded to the CRM (&action=upload-url); the browser
+//        then PUTs each file straight to the CRM's private storage and lists the
+//        returned paths in `media` on submit. Media is only shown once the review is
+//        approved, via short-lived signed links.
+//
 //   CUSTOM_CRM_API_KEY — optional shared key sent as `Authorization: Bearer …` on
 //                        submit; must equal the CRM's SITE_API_KEY when that is set.
 
@@ -42,7 +49,61 @@ function publicReview(r) {
     rating: Math.min(5, Math.max(1, Math.round(Number(r.rating) || 0))),
     body: str(r.body),
     approvedAt: typeof r.approvedAt === 'string' ? r.approvedAt : null,
+    media: (Array.isArray(r.media) ? r.media : [])
+      .filter((m) => m && (m.kind === 'photo' || m.kind === 'video') && /^https:\/\//.test(String(m.url || '')))
+      .slice(0, 5)
+      .map((m) => ({ kind: m.kind, url: String(m.url) })),
   }
+}
+
+const MEDIA_PATH_RE = /^pending\/\d{8}\/[0-9a-f]{32}\.(jpg|png|webp|mp4|mov|webm)$/
+
+function crmHeaders(req) {
+  const ip = clientIp(req)
+  const key = process.env.CUSTOM_CRM_API_KEY
+  return {
+    'Content-Type': 'application/json',
+    accept: 'application/json',
+    ...(ip && { 'x-visitor-ip': ip }),
+    ...(key && { Authorization: `Bearer ${key}` }),
+  }
+}
+
+const UNREACHABLE = "We couldn't reach our review system just now. Please try again in a few minutes, or email info@stubease.com."
+
+async function uploadTickets(req, res) {
+  const files = Array.isArray(req.body?.files) ? req.body.files : null
+  if (!files || files.length < 1 || files.length > 5) {
+    return res.status(400).json({ ok: false, message: 'Attach up to 4 photos and 1 video.' })
+  }
+  const clean = files.map((f) => ({ contentType: str(f?.contentType).toLowerCase(), size: Math.round(Number(f?.size) || 0) }))
+  let r
+  try {
+    r = await fetch(crmUrl('upload-url'), {
+      method: 'POST',
+      headers: crmHeaders(req),
+      body: JSON.stringify({ files: clean }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    })
+  } catch (err) {
+    console.error('Review upload-url failed (CRM unreachable):', err?.message || err)
+    return res.status(502).json({ ok: false, message: UNREACHABLE })
+  }
+  const data = await r.json().catch(() => ({}))
+  if (r.status >= 500 || r.status === 401 || r.status === 403 || r.status === 404) {
+    console.error('Review upload-url rejected by CRM:', r.status, data?.message || data?.error || '')
+    return res.status(502).json({ ok: false, message: UNREACHABLE })
+  }
+  if (!r.ok || !Array.isArray(data?.uploads)) {
+    const message = (typeof data?.message === 'string' && data.message) || (typeof data?.error === 'string' && data.error) || 'Those files could not be attached.'
+    return res.status(r.ok ? 502 : r.status).json({ ok: false, message })
+  }
+  res.setHeader('Cache-Control', 'no-store')
+  return res.status(200).json({
+    ok: true,
+    uploads: data.uploads.map((u) => ({ path: u.path, signedUrl: u.signedUrl, kind: u.kind })),
+    apiKey: typeof data.apiKey === 'string' ? data.apiKey : '',
+  })
 }
 
 async function listReviews(res) {
@@ -102,20 +163,14 @@ async function submitReview(req, res) {
     body: str(b.body),
     email: str(b.email),
     consent: true,
+    media: (Array.isArray(b.media) ? b.media : []).map(str).filter((p) => MEDIA_PATH_RE.test(p)).slice(0, 5),
   }
-  const ip = clientIp(req)
-  const key = process.env.CUSTOM_CRM_API_KEY
 
   let r
   try {
     r = await fetch(crmUrl('submit'), {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        accept: 'application/json',
-        ...(ip && { 'x-visitor-ip': ip }),
-        ...(key && { Authorization: `Bearer ${key}` }),
-      },
+      headers: crmHeaders(req),
       body: JSON.stringify(review),
       signal: AbortSignal.timeout(TIMEOUT_MS),
     })
@@ -147,6 +202,7 @@ async function submitReview(req, res) {
 
 export default async function handler(req, res) {
   if (req.method === 'GET') return listReviews(res)
+  if (req.method === 'POST' && req.query?.action === 'upload-url') return uploadTickets(req, res)
   if (req.method === 'POST') return submitReview(req, res)
   res.setHeader('Allow', 'GET, POST')
   return res.status(405).json({ ok: false, message: 'Method not allowed' })

@@ -106,6 +106,13 @@ founder; NEC 300.15(F) / 300.17(F) and "working walking surface" language throug
   CRM's status and message as-is, or 502 with a plain message if the CRM is unreachable.
   Reviews appear on `/reviews` only after Jeff or a Stub-EASE admin approves them in the CRM's
   Reviews page; the reviewer's email is never returned publicly.
+  Photos/videos (Dec 2026): each review item also carries `media: [{kind:'photo'|'video', url}]`
+  (https signed links from the CRM, ~6 h). `POST /api/reviews?action=upload-url`
+  `{files:[{contentType,size}]}` (≤4 photos JPG/PNG/WebP ≤10 MB, 1 video MP4/MOV/WebM ≤50 MB)
+  forwards to the CRM's `&action=upload-url` and returns `{uploads:[{path,signedUrl,kind}], apiKey}`;
+  the browser PUTs each file to its signedUrl (headers content-type, cache-control, x-upsert:false,
+  apikey), then submits the review with `media: [path…]`. Files sit in the CRM's private
+  `review-media` bucket and are only shown once the review is approved.
 - **Booking:** `/contact?tab=meeting` shows a custom-built, on-brand calendar
   (`src/components/BookingCalendar.jsx`) — no GHL iframe. It calls `/api/booking`
   (`action=slots`/`action=create`), which proxies to the CRM's `resource=booking` route
