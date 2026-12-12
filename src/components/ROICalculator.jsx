@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import Reveal from './Reveal.jsx'
+import LaborLine from './LaborLine.jsx'
 import Honeypot from './Honeypot.jsx'
 import { submitLead } from '../lib/integrations.js'
 import { roiRepresentativeMsrp } from '../data/inventory.js'
@@ -68,7 +69,7 @@ export default function ROICalculator() {
         <Reveal>
           <div className="mono-label text-xs text-signal">Repair Labor Calculator</div>
           <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-5xl">
-            Spend Your Labor Hours Installing Your Work; Not Fixing It!
+            <LaborLine text="Spend Your Labor Hours Installing Your Work; Not Fixing It!" />
           </h2>
           <p className="mt-4 max-w-2xl text-steel-soft">
             Repair work for damaged Stub-Ups is rarely in the budget, but if you want the raceway back in working order, someone on your crew is going to spend the labor hours fixing it. Enter your project specs and see how many hours that is — and what Stub-EASE II™ costs to keep those hours on your contract work.
@@ -269,7 +270,7 @@ export default function ROICalculator() {
                         Repair labor runs <span className="text-signal text-glow">{results.roiMultiple.toFixed(1)}x</span> the cost of the system.
                       </div>
                       <div className="mt-1 text-sm font-semibold text-signal">
-                        Spend your labor hours installing your work; not fixing it!
+                        <LaborLine />
                       </div>
                     </div>
                     <p className="mt-6 text-xs leading-relaxed text-steel-soft">
