@@ -333,6 +333,14 @@ function ReviewForm() {
       <div className="hud-frame mt-10 border border-signal/50 bg-void p-10 text-center" role="status">
         <div className="font-display text-2xl text-steel-bright">{f.successTitle}</div>
         <p className="mt-2 text-steel-soft">{f.success}</p>
+        <button
+          data-cursor-hover
+          type="button"
+          onClick={() => document.getElementById('read-reviews')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+          className="mono-label mt-8 inline-block bg-signal px-8 py-4 text-xs text-void transition-opacity hover:opacity-90"
+        >
+          {f.seeOthers}
+        </button>
       </div>
     )
   }
@@ -457,7 +465,7 @@ export default function Reviews() {
         </div>
       </section>
 
-      <section className="border-t border-steel-line py-20">
+      <section id="read-reviews" className="border-t border-steel-line py-20">
         <div className="mx-auto max-w-4xl px-6 md:px-10">
           <Reveal>
             <div className="mono-label text-xs text-signal">{copy.list.eyebrow}</div>
