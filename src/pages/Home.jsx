@@ -236,7 +236,7 @@ export default function Home() {
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             <Reveal className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="/images/working-deck-stub-ups-riverview.jpg"
+                src="/images/working-deck-stub-ups-riverview-cropped.jpg"
                 alt="Riverview project active deck — hundreds of unprotected conduit Stub-Ups"
                 className="h-72 w-full object-cover md:h-96"
               />
