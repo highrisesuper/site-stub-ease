@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { roles } from '../data/roles.js'
+import LaborLine from './LaborLine.jsx'
 
 function initialRole() {
   try {
@@ -46,7 +47,7 @@ export default function RoleTabs() {
           className="mt-10 grid gap-10 lg:grid-cols-5"
         >
           <div className="lg:col-span-2">
-            <h3 className="font-display text-2xl font-semibold text-steel-bright md:text-3xl">{role.heading}</h3>
+            <h3 className="font-display text-2xl font-semibold text-steel-bright md:text-3xl">{/labor hours installing/i.test(role.heading) ? <LaborLine text={role.heading} /> : role.heading}</h3>
             <p className="mt-4 text-steel-soft">{role.body}</p>
             {role.quote && (
               <blockquote className="mt-6 pl-4" style={{ borderLeft: '2px solid #FF9900' }}>

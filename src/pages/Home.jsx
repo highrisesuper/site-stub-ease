@@ -1,4 +1,4 @@
-import { LABOR_LINE } from '../data/laborLine.js'
+import LaborLine from '../components/LaborLine.jsx'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef, useState } from 'react'
@@ -53,7 +53,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-5 max-w-3xl border-l-2 border-signal pl-4 font-display text-xl font-semibold text-signal drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-2xl">
-            {LABOR_LINE}
+            <LaborLine />
           </p>
 
           <p className="mt-6 max-w-xl text-steel-bright/85 drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-lg">

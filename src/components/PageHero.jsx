@@ -1,5 +1,5 @@
 import Reveal from './Reveal.jsx'
-import { LABOR_LINE } from '../data/laborLine.js'
+import LaborLine from './LaborLine.jsx'
 
 export default function PageHero({ eyebrow, title, subtitle, laborLine = false }) {
   return (
@@ -14,7 +14,7 @@ export default function PageHero({ eyebrow, title, subtitle, laborLine = false }
           {subtitle && <p className="mt-6 max-w-2xl text-lg text-steel-soft">{subtitle}</p>}
           {laborLine && (
             <p className="mt-6 border-l-2 border-signal pl-4 font-display text-lg font-semibold text-signal md:text-xl">
-              {LABOR_LINE}
+              <LaborLine />
             </p>
           )}
         </Reveal>

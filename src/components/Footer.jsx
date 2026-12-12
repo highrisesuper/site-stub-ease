@@ -1,4 +1,4 @@
-import { LABOR_LINE } from '../data/laborLine.js'
+import LaborLine from './LaborLine.jsx'
 import { Link } from 'react-router-dom'
 
 export default function Footer() {
@@ -12,7 +12,7 @@ export default function Footer() {
           <p className="mt-4 max-w-xs text-sm text-steel-soft">
             The Total Solution and Complete System to Eliminate Conduit Stub-Ups.
           </p>
-          <p className="mt-3 max-w-xs text-sm font-semibold text-signal">{LABOR_LINE}</p>
+          <p className="mt-3 max-w-xs text-sm font-semibold text-signal"><LaborLine /></p>
           <p className="mt-4 text-xs text-steel-soft">
             Patents: US 10,320,167 B2 · US 10,742,008 B2 · US 11,221,090 B2 · Additional patent pending
           </p>
