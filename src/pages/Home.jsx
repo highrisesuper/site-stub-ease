@@ -1,3 +1,4 @@
+import { LABOR_LINE } from '../data/laborLine.js'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef, useState } from 'react'
@@ -51,6 +52,10 @@ export default function Home() {
             The Total Solution and Complete System to <span className="text-signal text-glow">Eliminate Conduit Stub-Ups</span>
           </h1>
 
+          <p className="mt-5 max-w-3xl border-l-2 border-signal pl-4 font-display text-xl font-semibold text-signal drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-2xl">
+            {LABOR_LINE}
+          </p>
+
           <p className="mt-6 max-w-xl text-steel-bright/85 drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] md:text-lg">
             The complete system designed to eliminate conduit Stub-Ups. Single-step install. Single-step extraction. No projections above the slab — superior concrete finishes, free and clear working walking surfaces, and no remedial work to regain damaged or lost raceways.
           </p>
@@ -68,7 +73,7 @@ export default function Home() {
               data-cursor-hover
               className="mono-label border border-steel-bright/40 bg-void/30 px-7 py-4 text-xs text-steel-bright backdrop-blur-sm transition-colors hover:border-signal hover:text-signal"
             >
-              Calculate Your Repair Costs
+              Calculate Your Repair Labor Hours
             </a>
             <button
               data-cursor-hover

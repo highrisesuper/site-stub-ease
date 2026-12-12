@@ -10,6 +10,7 @@ export default function About() {
         eyebrow="About CSUE Technologies"
         title="Built From the Ground Up — By Someone Who Was There"
         subtitle="Stub-EASE II™ was not designed in a lab. It was designed by a General Superintendent who was responsible for a job site the day a $1.3 million incident happened — and who spent the next twenty years making sure it could not happen again."
+        laborLine
       />
 
       {/* IN HIS OWN WORDS */}

@@ -94,6 +94,7 @@ export default function Products() {
         eyebrow="Products & Pricing"
         title="The Complete Stub-EASE II™ System — Every Trade Size, Every Height."
         subtitle="Bend-EASE™ elbow UL certified for the United States and Canada (C-UL-US) under UL File E503889. Configure your kit below, or order individual components from current stock."
+        laborLine
       />
 
       {checkoutNotice && (

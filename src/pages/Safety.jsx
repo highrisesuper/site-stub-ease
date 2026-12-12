@@ -12,6 +12,7 @@ export default function Safety() {
         eyebrow="Studies & Safety"
         title="The Data Behind the Danger"
         subtitle="This page documents the real-world hazard data that drove more than 20 years of product development — the settlement, the fines, the damage rates, and the code language that shaped Stub-EASE II™."
+        laborLine
       />
 
       <section className="py-16">
