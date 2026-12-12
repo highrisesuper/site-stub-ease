@@ -43,6 +43,7 @@ export default function Contact() {
         eyebrow="CSUE Technologies"
         title="Let's Talk"
         subtitle="Questions about the system, distributor pricing, or a project application — reach out directly. Submittal packages and spec sheets are available for immediate download on the Products page."
+        laborLine
       />
 
       <section className="py-20">

@@ -19,7 +19,8 @@ export default function ROICalculator() {
   const [stubUpsPerFloor, setStubUpsPerFloor] = useState(100)
   const [tradeSize, setTradeSize] = useState('3/4')
   const [damageRate, setDamageRate] = useState(35)
-  const [laborCost, setLaborCost] = useState(185)
+  const [hoursPerRepair, setHoursPerRepair] = useState(1.5)
+  const [laborRate, setLaborRate] = useState(125)
 
   const [showLeadForm, setShowLeadForm] = useState(false)
   const [unlocked, setUnlocked] = useState(false)
@@ -30,12 +31,15 @@ export default function ROICalculator() {
   const results = useMemo(() => {
     const totalStubUps = Math.max(0, Math.round(floors * stubUpsPerFloor))
     const damaged = Math.round(totalStubUps * (damageRate / 100))
-    const repairExposure = damaged * laborCost
+    const repairHours = Math.round(damaged * hoursPerRepair)
+    const crewDays = Math.round((repairHours / 8) * 10) / 10
+    const repairLabor = Math.round(repairHours * laborRate)
     const systemCost = Math.round(totalStubUps * UNIT_PRICE[tradeSize])
-    const netSavings = repairExposure - systemCost
-    const roiMultiple = systemCost > 0 ? repairExposure / systemCost : 0
-    return { totalStubUps, damaged, repairExposure, systemCost, netSavings, roiMultiple }
-  }, [floors, stubUpsPerFloor, tradeSize, damageRate, laborCost])
+    const laborBack = repairLabor - systemCost
+    const roiMultiple = systemCost > 0 ? repairLabor / systemCost : 0
+    // repairExposure kept for the CRM lead record
+    return { totalStubUps, damaged, repairHours, crewDays, repairLabor, repairExposure: repairLabor, systemCost, laborBack, roiMultiple }
+  }, [floors, stubUpsPerFloor, tradeSize, damageRate, hoursPerRepair, laborRate])
 
   const handleLeadSubmit = async (e) => {
     e.preventDefault()
@@ -47,7 +51,9 @@ export default function ROICalculator() {
       floors,
       stubUpsPerFloor,
       damageRate,
-      laborCost,
+      hoursPerRepair,
+      laborRate,
+      laborCost: Math.round(hoursPerRepair * laborRate),
       hp,
       source: 'roi-calculator',
     })
@@ -60,12 +66,12 @@ export default function ROICalculator() {
       <div className="bp-grid absolute inset-0 opacity-40" />
       <div className="relative mx-auto max-w-6xl px-6 md:px-10">
         <Reveal>
-          <div className="mono-label text-xs text-signal">Repair Cost Calculator</div>
+          <div className="mono-label text-xs text-signal">Repair Labor Calculator</div>
           <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-5xl">
             Spend Your Labor Hours Installing Your Work; Not Fixing It!
           </h2>
           <p className="mt-4 max-w-2xl text-steel-soft">
-            Every damaged Stub-Up pulls your crew off contract work to fix something that should never have needed fixing. Enter your project specs. See what those repairs would cost you — and what Stub-EASE II™ costs to prevent them.
+            Repair work for damaged Stub-Ups is rarely in the budget, but if you want the raceway back in working order, someone on your crew is going to spend the labor hours fixing it. Enter your project specs and see how many hours that is — and what Stub-EASE II™ costs to keep those hours on your contract work.
           </p>
         </Reveal>
 
@@ -132,15 +138,29 @@ export default function ROICalculator() {
               />
             </label>
 
-            <label className="block">
+            <label className="mb-5 block">
               <span className="mono-label mb-2 block text-[11px] text-steel-soft">
-                Labor Cost to Repair Each Stub-Up ($)
+                Crew Hours to Fix Each Damaged Stub-Up
               </span>
               <input
                 type="number"
                 min="0"
-                value={laborCost}
-                onChange={(e) => setLaborCost(Number(e.target.value) || 0)}
+                step="0.25"
+                value={hoursPerRepair}
+                onChange={(e) => setHoursPerRepair(Number(e.target.value) || 0)}
+                className="w-full border border-steel-line bg-void px-4 py-3 font-mono text-steel-bright outline-none focus:border-signal"
+              />
+            </label>
+
+            <label className="block">
+              <span className="mono-label mb-2 block text-[11px] text-steel-soft">
+                Loaded Labor Rate ($ per Hour)
+              </span>
+              <input
+                type="number"
+                min="0"
+                value={laborRate}
+                onChange={(e) => setLaborRate(Number(e.target.value) || 0)}
                 className="w-full border border-steel-line bg-void px-4 py-3 font-mono text-steel-bright outline-none focus:border-signal"
               />
             </label>
@@ -149,12 +169,12 @@ export default function ROICalculator() {
           {/* Results */}
           <Reveal direction="left" delay={0.1} className="lg:col-span-3">
             <div className="hud-frame relative h-full border border-signal/40 bg-void p-8 shadow-signal">
-              <div className="mono-label mb-6 text-xs text-signal">Your Exposure Report</div>
+              <div className="mono-label mb-6 text-xs text-signal">Your Repair Labor Report (Modeled)</div>
 
               <div className="grid grid-cols-2 gap-6 md:grid-cols-3">
-                <Metric label="Total Stub-Ups" value={results.totalStubUps.toLocaleString()} />
-                <Metric label="Projected Damaged" value={results.damaged.toLocaleString()} />
-                <Metric label="Repair Exposure" value={currency(results.repairExposure)} />
+                <Metric label={`Damaged Stub-Ups (of ${results.totalStubUps.toLocaleString()})`} value={results.damaged.toLocaleString()} />
+                <Metric label="Labor Hours Spent Fixing" value={results.repairHours.toLocaleString()} accent />
+                <Metric label="Labor Dollars Spent Fixing" value={currency(results.repairLabor)} />
               </div>
 
               <div className="my-8 h-px w-full bg-steel-line" />
@@ -164,7 +184,7 @@ export default function ROICalculator() {
                   <motion.div key="locked" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                     <div className="flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
                       <div>
-                        <div className="font-display text-2xl text-steel-bright">Your repair cost report is ready.</div>
+                        <div className="font-display text-2xl text-steel-bright">Your repair labor report is ready.</div>
                         <p className="mt-1 max-w-sm text-sm text-steel-soft">
                           Enter your contact info and we'll send it straight to your inbox — along with pricing for
                           your project size.
@@ -175,7 +195,7 @@ export default function ROICalculator() {
                         onClick={() => setShowLeadForm(true)}
                         className="mono-label whitespace-nowrap border border-signal px-6 py-3 text-xs text-signal transition-colors hover:bg-signal hover:text-void"
                       >
-                        Show My Repair Cost Report
+                        Show My Repair Labor Report
                       </button>
                     </div>
 
@@ -223,7 +243,7 @@ export default function ROICalculator() {
                             disabled={submitting}
                             className="mono-label col-span-full bg-signal py-3 text-xs text-void transition-opacity hover:opacity-90 disabled:opacity-50"
                           >
-                            {submitting ? 'Submitting…' : 'Show My Repair Cost Report'}
+                            {submitting ? 'Submitting…' : 'Show My Repair Labor Report'}
                           </button>
                           <p className="col-span-full text-xs text-steel-soft">
                             No spam. No sales calls unless you want them. Your data goes to Stub-EASE® at CSUE
@@ -236,20 +256,24 @@ export default function ROICalculator() {
                 ) : (
                   <motion.div key="unlocked" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                     <div className="grid gap-6 md:grid-cols-3">
+                      <Metric label="Crew-Days Spent Fixing (8-Hour Days)" value={results.crewDays.toLocaleString()} />
                       <Metric label="Stub-EASE II™ System Cost" value={currency(results.systemCost)} />
                       <Metric
-                        label="Repair Spend Avoided"
-                        value={currency(results.netSavings)}
-                        positive={results.netSavings >= 0}
-                      />
-                      <Metric
-                        label="Repair Cost vs. System Cost"
-                        value={`${results.roiMultiple.toFixed(1)}x`}
-                        accent
+                        label="Repair Labor Left Over After System Cost"
+                        value={currency(results.laborBack)}
+                        positive={results.laborBack >= 0}
                       />
                     </div>
+                    <div className="mt-6 border-l-2 border-signal pl-4">
+                      <div className="font-display text-xl font-semibold text-steel-bright">
+                        Repair labor runs <span className="text-signal text-glow">{results.roiMultiple.toFixed(1)}x</span> the cost of the system.
+                      </div>
+                      <div className="mt-1 text-sm font-semibold text-signal">
+                        Spend your labor hours installing your work; not fixing it!
+                      </div>
+                    </div>
                     <p className="mt-6 text-xs leading-relaxed text-steel-soft">
-                      * Stub-EASE II™ system cost is calculated at current MSRP per unit for a 25-pack order. Repair exposure is based on your inputs: total Stub-Ups × estimated damage rate × labor cost to repair each damaged Stub-Up. Actual costs will vary by project conditions, trade size, and contract terms.
+                      * MODELED. All results are estimates from the numbers you enter, not measured project data. Labor hours spent fixing = total Stub-Ups × estimated damage rate × crew hours to fix each damaged Stub-Up. Labor dollars = labor hours × loaded labor rate. Stub-EASE II™ system cost is calculated at current MSRP per unit for a 25-pack order. Actual hours and costs will vary by project conditions, trade size and contract terms.
                     </p>
                     <div className="mt-8 flex flex-col items-start gap-4 border-t border-steel-line pt-6 md:flex-row md:items-center md:justify-between">
                       <p className="max-w-sm text-sm text-steel-soft">

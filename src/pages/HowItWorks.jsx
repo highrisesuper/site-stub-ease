@@ -73,6 +73,7 @@ export default function HowItWorks() {
         eyebrow="Installation & Process"
         title="One Step in the Field. Zero Stub-Up Hazards."
         subtitle="Every Stub-EASE II™ kit ships from the manufacturer with the cap already threaded on. The only prefabrication required is setting the assembly to your exact slab elevation before it reaches the deck. Once it arrives, the field crew aligns the layout targets, screws it down in three locations, and walks away."
+        laborLine
       />
 
       {/* FEATURED FULL INSTALLATION VIDEO */}

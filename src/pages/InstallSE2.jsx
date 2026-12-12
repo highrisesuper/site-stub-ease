@@ -32,6 +32,7 @@ export default function InstallSE2() {
         eyebrow="Your Order Has Arrived"
         title="Thank You — Here's How to Install Your Stub-EASE II™ System"
         subtitle="You're looking at the exact system in the box your crew just opened. Watch the full walkthrough below, then follow the same three-step guide — prefab, deck, and extraction — with photos at every stage."
+        laborLine
       />
 
       {/* FEATURED FULL INSTALLATION VIDEO */}
