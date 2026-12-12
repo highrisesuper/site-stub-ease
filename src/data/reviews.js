@@ -52,6 +52,7 @@ export const reviewsPage = {
     submit: 'Submit Review',
     submitting: 'Submitting…',
     successTitle: 'Review Received',
+    seeOthers: 'See what others had to say about Stub-EASE II™',
     success: 'Thanks — your review will appear here once it’s approved.',
     errors: {
       rating: 'Pick a rating from 1 to 5.',
