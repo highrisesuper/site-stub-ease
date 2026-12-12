@@ -446,17 +446,7 @@ export default function Reviews() {
     <>
       <PageHero eyebrow={copy.hero.eyebrow} title={copy.hero.title} subtitle={copy.hero.subtitle} />
 
-      <section className="py-20">
-        <div className="mx-auto max-w-4xl px-6 md:px-10">
-          <Reveal>
-            <div className="mono-label text-xs text-signal">{copy.list.eyebrow}</div>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-4xl">{copy.list.title}</h2>
-          </Reveal>
-          <ReviewList />
-        </div>
-      </section>
-
-      <section id="write-a-review" className="border-t border-steel-line bg-steel-panel/40 py-20">
+      <section id="write-a-review" className="bg-steel-panel/40 py-20">
         <div className="mx-auto max-w-4xl px-6 md:px-10">
           <Reveal>
             <div className="mono-label text-xs text-signal">{copy.form.eyebrow}</div>
@@ -464,6 +454,16 @@ export default function Reviews() {
             <p className="mt-4 max-w-2xl text-steel-soft">{copy.form.lead}</p>
           </Reveal>
           <ReviewForm />
+        </div>
+      </section>
+
+      <section className="border-t border-steel-line py-20">
+        <div className="mx-auto max-w-4xl px-6 md:px-10">
+          <Reveal>
+            <div className="mono-label text-xs text-signal">{copy.list.eyebrow}</div>
+            <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-4xl">{copy.list.title}</h2>
+          </Reveal>
+          <ReviewList />
         </div>
       </section>
     </>
