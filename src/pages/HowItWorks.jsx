@@ -269,7 +269,7 @@ export default function HowItWorks() {
             <Reveal className="hud-frame border border-steel-line bg-steel-panel/40 p-8">
               <h3 className="font-display text-lg font-semibold text-steel-bright">Power Trowel Damage</h3>
               <p className="mt-3 text-sm text-steel-soft">
-                Unprotected Stub-Ups sit directly in the path of power-trowel blades during slab finishing. Industry data shows 40% of exposed conduit is bent, crushed, or destroyed during this single finishing pass — conduit that then has to be cut out, re-run, and re-pulled.
+                Unprotected Stub-Ups sit directly in the path of power-trowel blades during slab finishing. By field estimate, about 40% of exposed conduit is bent, crushed, or destroyed during this single finishing pass — raceway that then has to be chipped out, de-burred and spliced.
               </p>
             </Reveal>
             <Reveal delay={0.08} className="hud-frame border border-steel-line bg-steel-panel/40 p-8">

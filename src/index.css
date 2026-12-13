@@ -4,7 +4,7 @@
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #ff5a1f33 transparent;
+  scrollbar-color: #FF990033 transparent;
 }
 
 html {
@@ -31,7 +31,7 @@ body {
   background: #0a0c0f;
 }
 ::-webkit-scrollbar-thumb {
-  background: #ff5a1f55;
+  background: #FF990055;
   border-radius: 4px;
 }
 
@@ -48,8 +48,8 @@ body {
 
 /* Blueprint grid background */
 .bp-grid {
-  background-image: linear-gradient(rgba(255, 90, 31, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 90, 31, 0.07) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(255, 153, 0, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 153, 0, 0.07) 1px, transparent 1px);
   background-size: 44px 44px;
 }
 
@@ -69,7 +69,7 @@ body {
   position: absolute;
   width: 18px;
   height: 18px;
-  border-color: #ff5a1f;
+  border-color: #FF9900;
   opacity: 0.7;
   transition: all 0.3s ease;
 }
@@ -93,7 +93,7 @@ body {
 }
 
 .text-glow {
-  text-shadow: 0 0 30px rgba(255, 90, 31, 0.35);
+  text-shadow: 0 0 30px rgba(255, 153, 0, 0.35);
 }
 
 .perspective-container {

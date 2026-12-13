@@ -56,8 +56,8 @@
       goodLabel:  'ROUGH-IN DAY',
       goodCaption: 'Spade bit in the guide strip, impact driver in reverse, and the Convex Cap comes out. The raceway is clean and open, ready to extend up the wall. No chipping, no de-burring, no splicing.',
       goodType: 'video',
-      goodSrc:  '/videos/seii-extraction-field.mp4',
-      goodPoster: '/images/seii-extraction-field-poster.jpg',
+      goodSrc:  '/videos/seii-extraction-mockup.mp4',
+      goodPoster: '/images/seii-extraction-mockup-poster.jpg',
     },
   ];
 
