@@ -7,20 +7,20 @@ export const roles = [
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
-        "title": "No chipping out, no conduit repair",
-        "body": "A damaged Stub-Up means breaking concrete and splicing in new conduit. Stub-EASE II™ prevents that condition before the pour."
+        "title": "No chipping, de-burring or splicing",
+        "body": "A damaged Stub-Up means chipping concrete, de-burring and splicing the raceway to save it when you come back to rough-in the walls. Stub-EASE II™ prevents that before the pour."
       },
       {
-        "title": "Nothing for other trades to hit",
-        "body": "The Convex Cap sits at the top of slab. No pipe sticking up, no back-charge, no argument over who broke it."
+        "title": "Nothing for the other trades to destroy",
+        "body": "Material handlers (carts) roll over it, finishers work right across it, carpenters set shoring towers and laborers wreck form work around it. The Convex Cap sits at the top of slab: no raceway left standing, no back-charge, no argument over who broke it."
       },
       {
-        "title": "The hazard leaves with your pipe",
-        "body": "You stop putting a trip and impalement hazard on a deck everyone else has to work on. The GC notices that."
+        "title": "Your liability leaves the deck",
+        "body": "You stop leaving a trip and impalement hazard on a deck that every other tradesman has to work on. The GC notices that."
       },
       {
         "title": "Same install every floor",
-        "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the cap comes factory-installed. To open the conduit later, run an impact driver in reverse with a spade bit matched to the trade size."
+        "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the cap comes factory-installed. To open the raceway when you rough-in the walls, run an impact driver in reverse with a spade bit matched to the trade size."
       },
       {
         "title": "Your EMR decides whether you get to bid",
@@ -29,9 +29,9 @@ export const roles = [
     ],
     "steps": [
       "Set the elevation in the shop. Cut the Stand-EASE™ to height.",
-      "Fasten it to the deck, set the elbow and run your conduit.",
-      "Pour. The cap stays flat and the talons spring back up to mark each location.",
-      "Open each conduit when you’re ready to continue the run. Nothing was ever exposed."
+      "Fasten it to the deck, set the elbow and run your raceway.",
+      "Pour. The cap stays flat and the antennas spring back up to mark each location.",
+      "Open each raceway when you’re ready to rough-in the walls. Nothing was ever left standing on the deck."
     ],
     "note": {
       "text": "Slab-on-grade or below-slab work? The original Stub-EASE® pocket former is made to order.",
