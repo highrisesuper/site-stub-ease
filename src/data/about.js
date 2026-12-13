@@ -2,7 +2,7 @@ export const milestones = [
   {
     year: '2002–2004',
     title: 'University Center of Chicago',
-    body: 'The incident that started it all: an unprotected conduit Stub-Up on a Turner Construction job site caused a worker trip-and-fall that settled for over $1.3 million. Stub-EASE® exists because of it.',
+    body: 'The incident that started it all: an unprotected conduit Stub-Up on a job site run by what is today the No. 1 contractor in the U.S. caused a worker trip-and-fall that settled for over $1.3 million. Stub-EASE® exists because of it.',
   },
   {
     year: '2004 and Beyond',
