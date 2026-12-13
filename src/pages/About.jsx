@@ -37,7 +37,7 @@ export default function About() {
               Twenty Years on the Deck, Not in a Lab
             </h2>
             <p className="mt-4 text-steel-soft">
-              Stub-EASE® was born from a career in high-rise construction as a General Superintendent — managing crews, managing risk, and managing the inevitable chaos of a concrete pour. Between 2002 and 2004, on the University Center of Chicago project with Turner Construction, a worker tripped on an unprotected conduit Stub-Up. The settlement that followed exceeded <strong className="text-steel-bright">$1.3 million</strong>.
+              Stub-EASE® was born from a career in high-rise construction as a General Superintendent — managing crews, managing risk, and managing the inevitable chaos of a concrete pour. Between 2002 and 2004, on the University Center of Chicago project, built by what is today the No. 1 contractor in the U.S., a worker tripped on an unprotected conduit Stub-Up. The settlement that followed exceeded <strong className="text-steel-bright">$1.3 million</strong>.
             </p>
             <p className="mt-4 text-steel-soft">
               Responsibility for that job site didn't end with the incident. It drove twenty years of product development — not in a lab, but on job sites, with electricians, with concrete finishers, with the people who actually have to deal with Stub-Ups every single day.

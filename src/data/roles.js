@@ -21,6 +21,10 @@ export const roles = [
       {
         "title": "Same install every floor",
         "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the cap comes factory-installed. To open the conduit later, run an impact driver in reverse with a spade bit matched to the trade size."
+      },
+      {
+        "title": "Your EMR decides whether you get to bid",
+        "body": "Every injury that becomes a workers’ comp claim counts against your EMR, and every recordable counts against your TRIR. GCs and owners look at both before you get to bid. Two of the largest GCs I worked for would not let a subcontractor on site with an EMR over 1.0 without a pre-job meeting to explain it."
       }
     ],
     "steps": [
@@ -65,6 +69,10 @@ export const roles = [
       {
         "title": "Put it in the subcontract",
         "body": "One line in your electrical scope sets the standard on every deck: “Conduit Stub-Ups projecting above the finished slab are not permitted.”"
+      },
+      {
+        "title": "Your subs’ numbers are your numbers",
+        "body": "Your subs’ EMR and your own TRIR are on every owner’s prequalification form. Every injury that becomes a workers’ comp claim counts against your EMR, and every recordable counts against your TRIR. GCs and owners look at both before you get to bid. Take one of the most common trip hazards off your decks."
       }
     ],
     "steps": [
@@ -124,6 +132,45 @@ export const roles = [
     "link2": {
       "label": "Ask for Stub-EASE II™ by name",
       "href": "/how-it-works"
+    }
+  },
+  {
+    "id": "owner",
+    "label": "Owner / Developer",
+    "heading": "It starts at the bottom of the ladder and ends up in your budget.",
+    "body": "Conduit Stub-Ups are trip hazards on every deck of your building. Every injury on your job feeds your contractors’ EMR and insurance costs, and those costs come back to you in their bids. On an owner-controlled insurance program, they come straight to you. Add rework, change orders and claims that name the owner, and a small problem at the bottom of the ladder gets expensive at the top. Specify Stub-EASE II™ and take the hazard off your site.",
+    "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
+    "benefits": [
+      {
+        "title": "Insurance costs flow uphill",
+        "body": "Injuries on your job drive the insurance costs built into every bid, and on an OCIP or other wrap-up you carry them directly. Fewer hazards on the deck means fewer chances for a claim."
+      },
+      {
+        "title": "Worth raising with your insurer",
+        "body": "Taking a known trip hazard off every deck is worth raising with your insurer or broker when you set coverage for the job. Tell them the hazard is designed out, not just marked."
+      },
+      {
+        "title": "Claims can name the owner",
+        "body": "A trip-and-fall on your site can put your name on the lawsuit, no matter whose conduit it was."
+      },
+      {
+        "title": "No rework, no change orders",
+        "body": "Damaged raceway turns into repair work, change orders and schedule time. Stub-EASE II™ leaves nothing above the slab to damage."
+      }
+    ],
+    "steps": [
+      "Ask your GC to specify Stub-EASE II™ for every elevated deck.",
+      "The electrical contractor buys and installs it with their conduit.",
+      "Every deck pours with no conduit Stub-Ups in the walking path.",
+      "Bring it up with your insurer or broker when you set coverage for the job."
+    ],
+    "btn": {
+      "label": "Talk to Us About Your Project",
+      "href": "/contact"
+    },
+    "link2": {
+      "label": "Run the numbers in the Repair Cost Calculator",
+      "href": "/#roi-calculator"
     }
   },
   {

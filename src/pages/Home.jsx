@@ -7,6 +7,7 @@ import StatCounter from '../components/StatCounter.jsx'
 import ExplodedAssembly from '../components/ExplodedAssembly.jsx'
 import ROICalculator from '../components/ROICalculator.jsx'
 import RoleTabs from '../components/RoleTabs.jsx'
+import WhyItMatters from '../components/WhyItMatters.jsx'
 import VideoModal from '../components/VideoModal.jsx'
 import { products } from '../data/products.js'
 import { testimonials, founderQuote } from '../data/testimonials.js'
@@ -112,6 +113,9 @@ export default function Home() {
         title="Stub-EASE II™ — Full Installation"
       />
 
+      {/* WHY IT MATTERS (the before/after carousel mounts above this, right after the hero) */}
+      <WhyItMatters />
+
       {/* COMPLIANCE STRIP */}
       <section className="border-b border-steel-line bg-steel-panel py-6">
         <div className="mx-auto max-w-7xl px-6 text-center text-sm text-steel-soft md:px-10">
@@ -195,8 +199,9 @@ export default function Home() {
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             <p className="text-sm text-steel-soft md:col-span-1">
               Single settlement from a conduit trip-and-fall on a high-rise construction site — witnessed firsthand
-              by Stub-EASE®'s founder, then General Superintendent, at University Center of Chicago (Turner
-              Construction, 2002–2004). That incident launched 20+ years of product development.
+              by Stub-EASE®'s founder, then General Superintendent, at University Center of Chicago (2002–2004), a high-rise built by what is today the No. 1
+              contractor in the U.S. (ENR Top 400, 2026), part of the world's largest international contractor
+              group (ENR Top 250 International, 2026). That incident launched 20+ years of product development.
             </p>
             <p className="text-sm text-steel-soft md:col-span-1">
               Falls on the same level are the #2 cause of serious U.S. workplace injuries, at $10.5 billion a year in direct costs (Liberty Mutual Workplace Safety Index, 2025). A conduit Stub-Up in the walking path is a trip hazard.

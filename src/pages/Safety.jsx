@@ -40,10 +40,10 @@ export default function Safety() {
           <Reveal delay={0.08} className="hud-frame mt-8 border border-signal/40 bg-steel-panel/40 p-8 md:p-10">
             <div className="font-display text-4xl font-semibold text-signal">$1.3M+</div>
             <div className="mono-label mt-2 text-[10px] text-steel-soft">
-              Litigation Settlement — University Center of Chicago, Turner Construction, 2002–2004
+              Litigation Settlement — University Center of Chicago, 2002–2004
             </div>
             <p className="mt-6 italic text-steel-bright">
-              "I was General Superintendent on the University Center of Chicago project for Turner Construction, between 2002 and 2004. A worker tripped on an unprotected conduit Stub-Up on the slab. It should never have happened, and I was responsible for that job site when it did."
+              "I was General Superintendent on the University Center of Chicago project, between 2002 and 2004, for the general contractor that is today the No. 1 contractor in the U.S. A worker tripped on an unprotected conduit Stub-Up on the slab. It should never have happened, and I was responsible for that job site when it did."
             </p>
             <p className="mt-4 italic text-steel-bright">
               "The litigation that followed settled for over $1.3 million. That incident is the genesis of

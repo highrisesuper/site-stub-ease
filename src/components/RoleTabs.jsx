@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { roles } from '../data/roles.js'
 import LaborLine from './LaborLine.jsx'
@@ -16,6 +16,14 @@ function initialRole() {
 export default function RoleTabs() {
   const [active, setActive] = useState(initialRole)
   const role = roles.find((r) => r.id === active)
+
+  useEffect(() => {
+    const onSelect = (e) => {
+      if (roles.some((r) => r.id === e.detail)) setActive(e.detail)
+    }
+    window.addEventListener('select-trade', onSelect)
+    return () => window.removeEventListener('select-trade', onSelect)
+  }, [])
 
   return (
     <div>
