@@ -39,7 +39,7 @@ export const settlements = [
 
 export const materials = [
   {
-    name: 'Stub-EASE II™ Cap',
+    name: 'Stub-EASE II™ Convex Cap',
     specs: ['Aixing TPR, Shore A 45', 'Flexible, non-sparking, non-conductive', 'Pantone 021C orange for high visibility on the job site'],
   },
   {

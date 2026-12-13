@@ -13,7 +13,7 @@ export const sogEase = {
   },
   image: '/images/products/sog-ease-hero.jpg',
   imageAlt:
-    'SOG-EASE™ fitting seated in its galvanized steel stake, with the Stub-EASE II™ convex cap and Schedule 40 PVC conduit',
+    'SOG-EASE™ fitting seated in its galvanized steel stake, with the Stub-EASE II™ Convex Cap and Schedule 40 PVC conduit',
   caption: 'Rendering from the design CAD (1" shown). Production details may change.',
   features: [
     {
@@ -47,7 +47,7 @@ export const sogEase = {
     {
       n: 5,
       title: 'Stub-EASE II™ cap at finished slab',
-      body: 'The convex cap closes the raceway through the pour and finishes flush, leaving a working walking surface.',
+      body: 'The Convex Cap closes the raceway through the pour and finishes flush, leaving a working walking surface.',
       x: 53.5,
       y: 10.9,
     },

@@ -131,15 +131,15 @@ export default function InstallSE2() {
               <p className="mt-4 text-steel-soft">
                 After the concrete has cured: match the spade bit to your trade size — 3/4" pipe takes a 3/4" spade
                 bit, 1" pipe takes a 1" spade bit. Insert the tip into the engineered guide strip depressed into the
-                center of the convex cap. Run the impact driver in reverse. The cap threads itself out cleanly in
+                center of the Convex Cap. Run the impact driver in reverse. The cap threads itself out cleanly in
                 seconds.
               </p>
               <p className="mt-4 text-steel-soft">
-                What is left behind is a conduit interior that is completely clean and ready for wire pull — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
+                What is left behind is a raceway that is completely clean and ready to extend when you rough-in the walls — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
               </p>
               <img
                 src="/images/seii-talons-finished-slab.jpg"
-                alt="Finished concrete slab close-up — orange Stub-EASE II™ talons visible above the surface"
+                alt="Finished concrete slab close-up — orange Stub-EASE II™ antennas visible above the surface"
                 className="mt-6 w-full rounded-sm border border-steel-line object-cover"
               />
               <div className="mono-label mt-4 text-[10px] text-signal">Under 60 Seconds Per Stub-Up</div>
@@ -157,8 +157,8 @@ export default function InstallSE2() {
               System Cross-Section Reference
             </h2>
             <p className="mt-4 text-steel-soft">
-              Full system assembly illustrated in cross-section — from horizontal conduit run through the deck to
-              wire-pull-ready sleeve above slab.
+              Full system assembly illustrated in cross-section — from the horizontal raceway in the deck to
+              the vertical access point at the top of slab.
             </p>
           </Reveal>
           <Reveal delay={0.08} className="hud-frame mt-8 overflow-hidden border border-steel-line bg-steel-panel">

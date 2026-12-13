@@ -60,9 +60,9 @@ const faqs = [
 
 const extractionVideos = [
   { src: '/videos/seii-extraction-plexiglass.mov', label: 'Extraction demo — impact driver in reverse, spade bit matched to trade size. The full assembly pulls clean in seconds.' },
-  { src: '/videos/SEII-Tassel-Flexing-Video.mp4', label: 'Cap flexes under trowel — talons spring back' },
+  { src: '/videos/SEII-Tassel-Flexing-Video.mp4', label: 'Convex Cap flexes under the trowel — antennas spring back' },
   { src: '/videos/seii-walkaround-trowel.mp4', label: 'Walk-behind trowel pass — cap survives' },
-  { src: '/videos/seii-hand-trowel.mp4', label: 'Hand trowel pass — talons visible after finish' },
+  { src: '/videos/seii-hand-trowel.mp4', label: 'Hand trowel pass — antennas visible after finish' },
   { src: '/videos/seii-powertrowel-schaumburg.mp4', label: 'Riding trowel — Schaumburg jobsite' },
 ]
 
@@ -134,7 +134,7 @@ export default function HowItWorks() {
                 One Prefab Step. Kit Arrives Ready to Screw Down.
               </h3>
               <p className="mt-4 text-steel-soft">
-                Every Stub-EASE II™ (convex cap with talons) kit ships from the manufacturer with the Stub-EASE II™
+                Every Stub-EASE II™ (Convex Cap with antennas) kit ships from the manufacturer with the Stub-EASE II™
                 cap already threaded onto the Bend-EASE™ elbow. The only prefabrication required before delivery to
                 the deck is setting the assembly to the exact slab elevation. That step must be completed before
                 the kit reaches the deck — where time is critical and no assembly work belongs.
@@ -175,7 +175,7 @@ export default function HowItWorks() {
                 <li>— No special tools — only what is already on the truck</li>
               </ul>
               <div className="mono-label mt-4 text-[10px] text-steel-soft">
-                One Step. Done. · Installation video in production — available soon.
+                One Step. Done.
               </div>
             </Reveal>
 
@@ -187,11 +187,11 @@ export default function HowItWorks() {
               <p className="mt-4 text-steel-soft">
                 After the concrete has cured: match the spade bit to your trade size — 3/4" pipe takes a 3/4" spade
                 bit, 1" pipe takes a 1" spade bit. Insert the tip into the engineered guide strip depressed into
-                the center of the convex cap. Run the impact driver in reverse. The cap threads itself out cleanly
+                the center of the Convex Cap. Run the impact driver in reverse. The cap threads itself out cleanly
                 in seconds.
               </p>
               <p className="mt-4 text-steel-soft">
-                What is left behind is a conduit interior that is completely clean and ready for wire pull — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
+                What is left behind is a raceway that is completely clean and ready to extend when you rough-in the walls — on every Stub-Up, every floor. No prying, no cutting, no chipping, no rework.
               </p>
               <div className="mono-label mt-4 text-[10px] text-signal">Under 60 Seconds Per Stub-Up</div>
             </Reveal>
@@ -310,10 +310,10 @@ export default function HowItWorks() {
           <Reveal delay={0.1} className="hud-frame mt-6 overflow-hidden border border-steel-line">
             <img
               src="/images/seii-talons-finished-slab.jpg"
-              alt="Finished concrete slab close-up — orange Stub-EASE II™ talons visible above the surface"
+              alt="Finished concrete slab close-up — orange Stub-EASE II™ antennas visible above the surface"
               className="w-full object-cover"
             />
-            <p className="p-4 text-sm text-steel-soft">Orange talons visible at grade — post-trowel finish</p>
+            <p className="p-4 text-sm text-steel-soft">Orange antennas visible at grade — post-trowel finish</p>
           </Reveal>
 
           <p className="mono-label mt-6 text-center text-[11px] text-steel-soft">
@@ -332,8 +332,8 @@ export default function HowItWorks() {
               System Cross-Section Reference
             </h2>
             <p className="mt-4 text-steel-soft">
-              Full system assembly illustrated in cross-section — from horizontal conduit run through the deck to
-              wire-pull-ready sleeve above slab.
+              Full system assembly illustrated in cross-section — from the horizontal raceway in the deck to
+              the vertical access point at the top of slab.
             </p>
           </Reveal>
           <Reveal delay={0.08} className="hud-frame mt-8 overflow-hidden border border-steel-line bg-steel-panel">

@@ -82,8 +82,8 @@ export default function ExplodedAssembly() {
 
           <AssemblyPiece
             image="/images/products/seii-cap-photo.png"
-            alt="Stub-EASE II™ convex cap"
-            label="01 — Stub-EASE II™ Cap"
+            alt="Stub-EASE II™ Convex Cap"
+            label="01 — Stub-EASE II™ Convex Cap"
             style={{ y: capY, rotateZ: capRotZ, rotateX: capRotX, opacity: capOpacity }}
             accent
             assembledPulse={assembledOpacity}

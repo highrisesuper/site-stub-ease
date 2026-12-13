@@ -5,7 +5,7 @@
 
 export const submittals = [
   {
-    title: 'Stub-EASE® Pocket Former Submittal — Rev E',
+    title: 'Stub-EASE® Pocket Former Submittal',
     description:
       'Submittal for the original Stub-EASE® pocket former: bill of materials, resin, colorant and foam data, and certification block.',
     url: '/documents/CSUE_StubEASE_Submittal_RevE.pdf',
@@ -16,13 +16,13 @@ export const submittals = [
     url: '/documents/CSUE_StubEASE_Install_Guide_RevD.pdf',
   },
   {
-    title: 'Stand-EASE™ Submittal — Rev D',
+    title: 'Stand-EASE™ Submittal',
     description:
       'Submittal package for the stamped galvanized steel support stand. Includes product photos, dimensions, materials, and height specifications (SE8 and SE12).',
     url: '/documents/CSUE_StandEASE_Submittal_RevD.pdf',
   },
   {
-    title: 'Bend-EASE™ Submittal — Rev D',
+    title: 'Bend-EASE™ Submittal',
     description:
       'Submittal package for the transition elbow. Includes product photos, UL File E503889 certification and NEC 300.15(F) / 300.17(F) reference language, and material notes.',
     url: '/documents/CSUE_BendEASE_Submittal_RevD.pdf',
@@ -50,8 +50,8 @@ export const products = [
     image: '/images/products/system-assembled-kit-photo.png',
     gallery: [
       '/images/products/system-assembled-kit-photo.png',
-      '/images/products/system-assembled-complete.jpg',
-      '/images/products/cap-collar-section-cut.jpg',
+      '/images/products/system-assembled-complete-trim.jpg',
+      '/images/products/cap-collar-section-cut-trim.jpg',
     ],
     description:
       'The complete conduit protection system — Stand-EASE™ galvanized support, Bend-EASE™ elbow, and Stub-EASE II™ cap, assembled and ready for install. Every kit ships from the manufacturer with the cap already threaded onto the elbow. Every trade size, every height. Bend-EASE™ elbow UL certified for the United States and Canada (C-UL-US) under UL File E503889.',
@@ -72,21 +72,21 @@ export const products = [
     slug: 'seii-cap',
     status: 'component',
     statusLabel: 'Included in Kit Only',
-    name: 'Stub-EASE II™ Cap',
-    tagline: 'A convex cap with a depressed guide strip and four spring-back talons.',
+    name: 'Stub-EASE II™ Convex Cap',
+    tagline: 'A Convex Cap with a depressed guide strip and four spring-back antennas.',
     image: '/images/products/seii-cap-photo.png',
     gallery: [
       '/images/products/seii-cap-photo.png',
-      '/images/products/cap-cad-section-copper.jpg',
-      '/images/products/cap-cad-section-silver.jpg',
+      '/images/products/cap-cad-section-copper-trim.jpg',
+      '/images/products/cap-cad-section-silver-trim.jpg',
     ],
     description:
-      'A convex cap with a depressed guide strip to position the extraction spade bit and four talons that project off the top surface. Flexes flat under a power-trowel blade, self-rights in two seconds. Spade bit seats in the guide strip, impact driver reverses, cap threads counterclockwise out of the PVC elbow. Ships pre-assembled in every Stub-EASE II™ kit — not currently sold as a standalone item.',
+      'A Convex Cap with a depressed guide strip to position the extraction spade bit and four antennas that project off the top surface. Flexes flat under a power-trowel blade, self-rights in two seconds. Spade bit seats in the guide strip, impact driver reverses, cap threads counterclockwise out of the PVC elbow. Ships pre-assembled in every Stub-EASE II™ kit — not currently sold as a standalone item.',
     specs: [
       { label: 'SKUs', value: 'CAP-34 (3/4") · CAP-1 (1")' },
       { label: 'Material', value: 'Aixing TPR, Shore A 45 — flexible, non-sparking, non-conductive' },
       { label: 'Color', value: 'Pantone 021C orange — for high visibility on the job site' },
-      { label: 'Features', value: 'Four spring-back talons · depressed guide strip aligns spade bit for extraction' },
+      { label: 'Features', value: 'Four spring-back antennas · depressed guide strip aligns spade bit for extraction' },
       { label: 'Threading', value: 'Threads into Bend-EASE™ elbow receiver' },
     ],
     cta: 'Contact for Pricing',
@@ -157,7 +157,7 @@ export const products = [
       { label: 'Grade check', value: 'Tab flush with finished slab, for your grade rod' },
       { label: 'Elevation marks', value: '1" to 7" below finished slab, every 1/2"' },
       { label: 'Conduit', value: 'Schedule 40 PVC socket' },
-      { label: 'Cap', value: 'Stub-EASE II™ convex cap' },
+      { label: 'Cap', value: 'Stub-EASE II™ Convex Cap' },
     ],
     cta: 'Get Notified',
     ctaLink: '/contact',
@@ -169,10 +169,10 @@ export const products = [
     statusLabel: 'Coming Soon',
     name: 'Stub-DOWN™',
     tagline: 'A ceiling-mount solution for overhead conduit stub-down.',
-    image: '/images/products/stubdown-001.jpg',
+    image: '/images/products/stubdown-001-trim.jpg',
     gallery: [
-      '/images/products/stubdown-001.jpg',
-      '/images/products/stubdown-002.jpg',
+      '/images/products/stubdown-001-trim.jpg',
+      '/images/products/stubdown-002-trim.jpg',
     ],
     description:
       'A ceiling-mount solution for overhead conduit stub-down locations. Protects conduit endpoints dropping from above — same proven cap, inverted application.',
