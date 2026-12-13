@@ -3,7 +3,7 @@ export const roles = [
     "id": "electrical",
     "label": "Electrical Contractor",
     "heading": "Spend your labor hours installing your work; not fixing it!",
-    "body": "Every Stub-Up you leave standing on an active deck is your conduit, your repair and your name on the incident report. Carts bend them. Finishers trowel around them. Carpenters hammer them flat to set shoring. When you come back for the run, you’re chipping concrete and splicing pipe. You’re the competent person for your work, and that means seeing the predictable hazard before the pour and fixing it. Stub-EASE II™ is the fix.",
+    "body": "Every Stub-Up you leave standing on an active deck is your liability, your repair and your name on the incident report. Material handlers (carts) roll over them, Finishers use them to get off their knees, Carpenters hammer them flat to set the shoring towers for the next deck, Laborers trash them when wrecking the form work. When you come back to rough-in the walls, you're chipping concrete, de-burring and splicing the raceways trying to save them. You're the competent person for your work, and that means seeing the predictable hazard before the pour and fixing it. Stub-EASE II™ is yours and every other tradesman that works that floor’s fix!",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
