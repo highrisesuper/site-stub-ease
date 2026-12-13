@@ -247,7 +247,7 @@ export default function Products() {
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <Reveal className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="/images/products/cap-cad-section-copper.jpg"
+                src="/images/products/cap-cad-section-copper-trim.jpg"
                 alt="Stub-EASE II™ cap CAD cross-section — internal rib structure"
                 className="w-full object-cover"
               />
@@ -255,11 +255,11 @@ export default function Products() {
             </Reveal>
             <Reveal delay={0.08} className="hud-frame overflow-hidden border border-steel-line">
               <img
-                src="/images/products/cap-cad-section-silver.jpg"
-                alt="Stub-EASE II™ cap CAD cross-section — talon geometry"
+                src="/images/products/cap-cad-section-silver-trim.jpg"
+                alt="Stub-EASE II™ Convex Cap CAD cross-section — antenna geometry"
                 className="w-full object-cover"
               />
-              <p className="p-4 text-xs text-steel-soft">Talon geometry and convex dome profile — section cut view</p>
+              <p className="p-4 text-xs text-steel-soft">Antenna geometry and convex dome profile — section cut view</p>
             </Reveal>
           </div>
 

@@ -35,8 +35,7 @@ export const differentiators = [
   'Designed by a General Superintendent, not a lab engineer — someone who had to answer for the hazard, not just theorize about it.',
   'Every component engineered together as a system — the Bend-EASE™ elbow, Stand-EASE™ support, and Stub-EASE II™ cap are not a collection of unrelated parts.',
   'C-UL-US certification (UL File E503889) built in from the start — not retrofitted after the fact.',
-  'The extraction system is patented — spade bit plus impact driver in reverse. Nothing else on the market extracts this way.',
-  'Made in USA.',
+  'One-step extraction — spade bit plus impact driver in reverse. Stub-EASE II™ is patent pending.',
 ]
 
 export const values = [

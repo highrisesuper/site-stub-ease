@@ -207,9 +207,13 @@ export default function Home() {
               Falls on the same level are the #2 cause of serious U.S. workplace injuries, at $10.5 billion a year in direct costs (Liberty Mutual Workplace Safety Index, 2025). A conduit Stub-Up in the walking path is a trip hazard.
             </p>
             <p className="text-sm text-steel-soft md:col-span-1">
-              Industry-observed rate of conduit damaged, bent, or destroyed by power-trowel operations during slab finishing. On a 200-stub-up floor, that's 80 conduits that need to be cut, re-worked, and re-pulled by electricians — at your cost.
+              Industry-observed rate of conduit damaged, bent, or destroyed by power-trowel operations during slab finishing. On a 200-Stub-Up floor, that's 80 raceways the electricians have to chip out, de-burr and splice — at your cost.
             </p>
           </div>
+
+          <p className="mt-8 max-w-4xl border-l-2 border-signal pl-4 text-sm text-steel-soft">
+            Your EMR decides whether you get to bid. Every injury that becomes a workers’ comp claim counts against a contractor’s EMR for three years, and every recordable counts against TRIR. Many GCs and owners screen out contractors with an EMR over 1.0 at prequalification. A trip hazard you take off the deck before the pour is one less way to end up on that record.
+          </p>
 
           <Reveal className="hud-frame mt-14 border border-steel-line bg-steel-panel/60 p-8 md:p-10">
             <p className="font-display text-xl italic text-steel-bright md:text-2xl">"{founderQuote.quote}"</p>
@@ -232,9 +236,9 @@ export default function Home() {
               Nothing Can Keep a Stub-EASE II™ Down.
             </h2>
             <p className="mt-4 max-w-2xl text-steel-soft">
-              The power trowel rolls over. The Stub-EASE II™ convex cap — molded with a depressed guide strip to
-              position the extraction spade bit and four talons that project off the top surface — lays flat into
-              the slurry. Two seconds later the talons spring right back up.
+              The power trowel rolls over. The Stub-EASE II™ Convex Cap — molded with a depressed guide strip to
+              position the extraction spade bit and four antennas that project off the top surface — lays flat into
+              the slurry. Two seconds later the antennas spring right back up.
             </p>
           </Reveal>
 

@@ -20,7 +20,7 @@ export const roles = [
       },
       {
         "title": "Same install every floor",
-        "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the cap comes factory-installed. To open the raceway when you rough-in the walls, run an impact driver in reverse with a spade bit matched to the trade size."
+        "body": "The Stand-EASE™ fastens to the deck in three places, the Bend-EASE™ elbow sets the path, and the Convex Cap comes factory-installed. To open the raceway when you rough-in the walls, run an impact driver in reverse with a spade bit matched to the trade size."
       },
       {
         "title": "Your EMR decides whether you get to bid",
@@ -55,7 +55,7 @@ export const roles = [
     "quote": "Everything is your problem. The first rule of thumb regarding a job-site hazard is to eliminate it if possible, and it is now possible to eliminate conduit Stub-Ups completely.",
     "benefits": [
       {
-        "title": "OSHA exposure removed at the source",
+        "title": "The hazard removed at the source",
         "body": "OSHA's 2014 letter of interpretation names metal conduit as a recognized impalement hazard. Where feasible protection exists, employers must eliminate or materially reduce the hazard. Stub-EASE II™ eliminates it."
       },
       {
@@ -64,7 +64,7 @@ export const roles = [
       },
       {
         "title": "Fewer lawsuits to defend",
-        "body": "Every Stub-Up is a trip, fall or impalement waiting for a plaintiff. Remove the projection and you remove the claim."
+        "body": "Every Stub-Up is a trip, fall or impalement waiting for a plaintiff. Remove the projection and you take that hazard off the deck."
       },
       {
         "title": "Put it in the subcontract",
@@ -99,7 +99,7 @@ export const roles = [
     "benefits": [
       {
         "title": "A deck your crew can finish",
-        "body": "Screeds, laser screeds, bull floats and power trowels run straight through. You don’t hand-finish around pipe."
+        "body": "Screeds, laser screeds, bull floats and power trowels run straight through. You don’t hand-finish around Stub-Ups."
       },
       {
         "title": "Protect your forms",
@@ -260,7 +260,7 @@ export const roles = [
       },
       {
         "title": "Easy to verify in the field",
-        "body": "A consultant can see it on a site walk: caps at the top of slab, nothing above it."
+        "body": "A consultant can see it on a site walk: Convex Caps at the top of slab, nothing above it."
       },
       {
         "title": "Easy to write as a recommendation",
