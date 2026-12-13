@@ -40,8 +40,8 @@ export const kitSkus = [
 // Not sold on their own on this site ("Included in Kit Only" in products.js) — kept
 // so a Stripe Price or a future component page has a correct MSRP to fall back on.
 export const componentSkus = [
-  { sku: 'CAP-34', name: 'Stub-EASE II™ Cap (3/4")', tradeSize: '3/4', unitsOnHand: 100, msrpPerUnit: 3.75 },
-  { sku: 'CAP-1', name: 'Stub-EASE II™ Cap (1")', tradeSize: '1', unitsOnHand: 100, msrpPerUnit: 4.25 },
+  { sku: 'CAP-34', name: 'Stub-EASE II™ Convex Cap (3/4")', tradeSize: '3/4', unitsOnHand: 100, msrpPerUnit: 3.75 },
+  { sku: 'CAP-1', name: 'Stub-EASE II™ Convex Cap (1")', tradeSize: '1', unitsOnHand: 100, msrpPerUnit: 4.25 },
   { sku: 'SES-34', name: 'Stand-EASE™ Support (3/4")', tradeSize: '3/4', unitsOnHand: 100, msrpPerUnit: 6.25 },
   { sku: 'SES-1', name: 'Stand-EASE™ Support (1")', tradeSize: '1', unitsOnHand: 100, msrpPerUnit: 7.25 },
 ]

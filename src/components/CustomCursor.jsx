@@ -58,7 +58,7 @@ export default function CustomCursor() {
           width: hovering ? 140 : 90,
           height: hovering ? 140 : 90,
           background:
-            'radial-gradient(circle, rgba(255,90,31,0.35) 0%, rgba(255,90,31,0.12) 45%, rgba(255,90,31,0) 72%)',
+            'radial-gradient(circle, rgba(255, 153, 0,0.35) 0%, rgba(255, 153, 0,0.12) 45%, rgba(255, 153, 0,0) 72%)',
           transition: 'width 0.35s cubic-bezier(.2,.8,.2,1), height 0.35s cubic-bezier(.2,.8,.2,1)',
           filter: 'blur(2px)',
         }}
@@ -69,7 +69,7 @@ export default function CustomCursor() {
         style={{
           width: hovering ? 10 : 7,
           height: hovering ? 10 : 7,
-          boxShadow: '0 0 12px 2px rgba(255,90,31,0.8)',
+          boxShadow: '0 0 12px 2px rgba(255, 153, 0,0.8)',
           transition: 'width 0.2s ease, height 0.2s ease',
         }}
       />

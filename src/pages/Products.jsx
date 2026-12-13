@@ -264,7 +264,7 @@ export default function Products() {
           </div>
 
           <Reveal delay={0.1} className="hud-frame mt-6 overflow-hidden border border-steel-line bg-void">
-            <video src="/videos/seii-extraction-field.mp4" controls muted playsInline className="w-full" />
+            <video src="/videos/seii-extraction-mockup.mp4" poster="/images/seii-extraction-mockup-poster.jpg" controls muted playsInline className="w-full" />
             <p className="p-4 text-xs text-steel-soft">
               Impact driver in reverse. Matched spade bit. Cap threads counterclockwise out of the elbow. C-UL-US certified Bend-EASE™ transition (UL File E503889).
             </p>

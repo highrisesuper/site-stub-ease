@@ -99,7 +99,7 @@ export default function Home() {
 
           <div className="mt-14 grid grid-cols-2 gap-6 border-t border-steel-bright/20 pt-8 md:grid-cols-4">
             <HeroStat value="$1.3M+" label="Single Settlement" />
-            <HeroStat value="40%" label="Conduit Damaged Per Floor" />
+            <HeroStat value="40%" label="Conduit Damaged Per Floor (Field Estimate)" />
             <HeroStat value="$10.5B" label="Same-Level Falls / Yr (Liberty Mutual)" />
             <HeroStat value="NEC" label="300.15(F) / 300.17(F)" />
           </div>
@@ -193,7 +193,7 @@ export default function Home() {
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             <StatCounter value={1.3} prefix="$" suffix="M+" decimals={1} label="Single Settlement" />
             <StatCounter value={10.5} prefix="$" suffix="B" decimals={1} label="Same-Level Falls — Yearly U.S. Cost" />
-            <StatCounter value={40} suffix="%" label="Conduit Damaged Per Floor" />
+            <StatCounter value={40} suffix="%" label="Conduit Damaged Per Floor — Field Estimate" />
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -207,7 +207,7 @@ export default function Home() {
               Falls on the same level are the #2 cause of serious U.S. workplace injuries, at $10.5 billion a year in direct costs (Liberty Mutual Workplace Safety Index, 2025). A conduit Stub-Up in the walking path is a trip hazard.
             </p>
             <p className="text-sm text-steel-soft md:col-span-1">
-              Industry-observed rate of conduit damaged, bent, or destroyed by power-trowel operations during slab finishing. On a 200-Stub-Up floor, that's 80 raceways the electricians have to chip out, de-burr and splice — at your cost.
+              Field estimate, not a published study: the share of conduit damaged, bent, or destroyed by power-trowel operations during slab finishing. On a 200-Stub-Up floor, that's 80 raceways the electricians have to chip out, de-burr and splice — at your cost.
             </p>
           </div>
 

@@ -136,7 +136,7 @@ function AssemblyPiece({ image, alt, label, imgFit = 'object-cover', style, acce
           className="absolute -inset-5 rounded-full blur-2xl"
           style={{
             background:
-              'radial-gradient(circle, rgba(255,90,31,0.45) 0%, rgba(255,90,31,0.16) 55%, rgba(255,90,31,0) 75%)',
+              'radial-gradient(circle, rgba(255, 153, 0,0.45) 0%, rgba(255, 153, 0,0.16) 55%, rgba(255, 153, 0,0) 75%)',
           }}
         />
         {assembledPulse && (
