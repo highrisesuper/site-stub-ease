@@ -53,7 +53,7 @@
       badCaption: 'Stub-EASE II™ set to slab elevation and fastened to the deck, Convex Cap threaded on at the factory. One step and it is ready for concrete.',
       badType:  'img',
       badSrc:   '/images/hiw-rebar-deck-close-carousel.jpg',
-      goodLabel:  'ROUGH-IN DAY',
+      goodLabel:  'EXTRACTION',
       goodCaption: 'Spade bit in the guide strip, impact driver in reverse, and the Convex Cap comes out. The raceway is clean and open, ready to extend up the wall. No chipping, no de-burring, no splicing.',
       goodType: 'video',
       goodSrc:  '/videos/seii-extraction-mockup.mp4',
