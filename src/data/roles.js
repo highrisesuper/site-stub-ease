@@ -59,12 +59,12 @@ export const roles = [
         "body": "OSHA's 2014 letter of interpretation names metal conduit as a recognized impalement hazard. Where feasible protection exists, employers must eliminate or materially reduce the hazard. Stub-EASE II™ eliminates it."
       },
       {
-        "title": "Don’t inherit the EC’s method",
-        "body": "Field fixes move the hazard rather than remove it. Foam leaves material in the slab. Cutting conduit down to 2 in. leaves a lower trip hazard that’s harder to see. Stub-EASE II™ leaves nothing above the slab."
+        "title": "Plan the work and work the plan",
+        "body": "Planning in advance with the Stub-EASE® product line gives you the edge to solve conduit Stub-Ups before they become a problem. Instead of foam in the slab or conduit cut down to 2 in., Stub-EASE II™ leaves nothing above the slab."
       },
       {
-        "title": "Fewer lawsuits to defend",
-        "body": "Every Stub-Up is a trip, fall or impalement waiting for a plaintiff. Remove the projection and you take that hazard off the deck."
+        "title": "A clear deck for every trade",
+        "body": "Every Stub-Up you take off the deck is one less trip, fall or impalement hazard for every crew that crosses it."
       },
       {
         "title": "Put it in the subcontract",
@@ -78,7 +78,7 @@ export const roles = [
     "steps": [
       "Raise it at preconstruction: which decks have conduit turning up through the slab?",
       "Write it into the electrical subcontract and the site safety plan.",
-      "Hold the EC to it at the pre-pour meeting.",
+      "Work the plan at the pre-pour meeting: confirm Stub-EASE II™ with the EC before the first Stub-Up is set.",
       "Walk a clean deck after every pour."
     ],
     "btn": {
@@ -239,7 +239,7 @@ export const roles = [
     "steps": [
       "Walk the deck before the pour and count the conduit turn-ups.",
       "Write “no conduit Stub-Ups or Stub-Downs” into the site safety plan.",
-      "Hold the EC to it at the pre-pour meeting.",
+      "Review the plan with the EC at the pre-pour meeting.",
       "Verify after the pour: nothing above the slab."
     ],
     "btn": {
