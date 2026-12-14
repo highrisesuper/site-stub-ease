@@ -7,7 +7,7 @@ export const submittals = [
   {
     title: 'Stub-EASE® Pocket Former Submittal',
     description:
-      'Submittal for the original Stub-EASE® pocket former: bill of materials, resin, colorant and foam data, and certification block.',
+      'Submittal for the original Stub-EASE® pocket former for slab-on-grade and large pours: trade sizes 1/2" to 1-1/2", bill of materials, resin, colorant and foam data, and certification block.',
     url: '/documents/CSUE_StubEASE_Submittal_RevE.pdf',
   },
   {
@@ -18,7 +18,7 @@ export const submittals = [
   {
     title: 'Stand-EASE™ Submittal',
     description:
-      'Submittal package for the stamped galvanized steel support stand. Includes product photos, dimensions, materials, and height specifications (SE8 and SE12).',
+      'Submittal package for the stamped galvanized steel support stand. Includes product photos, materials, and height specifications (SE8 and SE12).',
     url: '/documents/CSUE_StandEASE_Submittal_RevD.pdf',
   },
   {
