@@ -12,7 +12,7 @@ export const roles = [
       },
       {
         "title": "A clear floor for every trade",
-        "body": "Material handlers (carts) roll over it, finishers work right across it, carpenters set shoring towers and laborers strip form work around it. The Convex Cap sits at the top of slab, so every trade keeps working and every raceway stays intact."
+        "body": "Material handlers (carts) roll over it, finishers work right across it, carpenters set shoring towers and laborers wreck form work around it. The Convex Cap sits at the top of slab, so every trade keeps working and every raceway stays intact."
       },
       {
         "title": "A clean deck the GC notices",
