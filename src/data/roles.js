@@ -3,20 +3,20 @@ export const roles = [
     "id": "electrical",
     "label": "Electrical Contractor",
     "heading": "Spend your labor hours installing your work; not fixing it!",
-    "body": "Every Stub-Up you leave standing on an active deck is your liability, your repair and your name on the incident report. Material handlers (carts) roll over them, Finishers use them to get off their knees, Carpenters hammer them flat to set the shoring towers for the next deck, Laborers trash them when wrecking the form work. When you come back to rough-in the walls, you're chipping concrete, de-burring and splicing the raceways trying to save them. You're the competent person for your work, and that means seeing the predictable hazard before the pour and fixing it. Stub-EASE II™ is yours and every other tradesman that works that floor’s fix!",
+    "body": "Every Stub-Up you take off an active deck is one less repair for your crew and one less hazard for every trade on the floor. Material handlers (carts) roll over them, Finishers use them to get off their knees, Carpenters hammer them flat to set the shoring towers for the next deck, Laborers trash them when wrecking the form work. With Stub-EASE II™, you come back to rough-in the walls with every raceway intact: no chipping concrete, de-burring or splicing. You're the competent person for your work, and knowing there is a product that eliminates this hazard gives you the power to solve it before the pour. Stub-EASE II™ is the fix for you and every other tradesman who works that floor!",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
         "title": "No chipping, de-burring or splicing",
-        "body": "A damaged Stub-Up means chipping concrete, de-burring and splicing the raceway to save it when you come back to rough-in the walls. Stub-EASE II™ prevents that before the pour."
+        "body": "Your raceway is protected below the Convex Cap, so it's intact and ready when you come back to rough-in the walls."
       },
       {
-        "title": "Nothing for the other trades to destroy",
-        "body": "Material handlers (carts) roll over it, finishers work right across it, carpenters set shoring towers and laborers wreck form work around it. The Convex Cap sits at the top of slab: no raceway left standing, no back-charge, no argument over who broke it."
+        "title": "A clear floor for every trade",
+        "body": "Material handlers (carts) roll over it, finishers work right across it, carpenters set shoring towers and laborers strip form work around it. The Convex Cap sits at the top of slab, so every trade keeps working and every raceway stays intact."
       },
       {
-        "title": "Your liability leaves the deck",
-        "body": "You stop leaving a trip and impalement hazard on a deck that every other tradesman has to work on. The GC notices that."
+        "title": "A clean deck the GC notices",
+        "body": "You hand every other tradesman a deck free of trip and impalement hazards from conduit. The GC notices that."
       },
       {
         "title": "Same install every floor",
@@ -51,7 +51,7 @@ export const roles = [
     "id": "gc",
     "label": "General Contractor",
     "heading": "When you’re the controlling contractor, everything falls in your court.",
-    "body": "That includes your subcontractors’ means and methods. On most jobs, conduit Stub-Ups aren’t part of the conversation until after the contract is let, and then your team is left managing them on every deck after the fact: Stub-Ups and Stub-Downs standing on the deck, and foam wrapped around conduit and left in a fire-rated floor. That foam isn’t part of a tested fire-resistance assembly, so acceptance falls to the authority having jurisdiction. Knowledge is power. Knowing there is a product that eliminates conduit Stub-Ups gives you the power to settle them in the scope, before the first pour: a safer deck for every trade, a better finished product for your owner, change orders stopped before they are created and arguments prevented before they start.",
+    "body": "That includes your subcontractors’ means and methods, and it gives you the opportunity to set the standard. Bringing conduit Stub-Ups into the conversation before the contract is let keeps every deck clear: no Stub-Ups or Stub-Downs standing on the deck, and no foam wrapped around conduit in a fire-rated floor (foam isn’t part of a tested fire-resistance assembly, so acceptance would fall to the authority having jurisdiction). Knowledge is power. Knowing there is a product that eliminates conduit Stub-Ups gives you the power to settle them in the scope, before the first pour: a safer deck for every trade, a better finished product for your owner, change orders stopped before they are created and arguments prevented before they start.",
     "quote": "Knowledge is power. The first rule of thumb regarding a job-site hazard is to eliminate it if possible, and it is now possible to eliminate conduit Stub-Ups completely.",
     "benefits": [
       {
@@ -137,25 +137,25 @@ export const roles = [
   {
     "id": "owner",
     "label": "Owner / Developer",
-    "heading": "It starts at the bottom of the ladder and ends up in your budget.",
-    "body": "Conduit Stub-Ups are trip hazards on every deck of your building. Every injury on your job feeds your contractors’ EMR and insurance costs, and those costs come back to you in their bids. On an owner-controlled insurance program, they come straight to you. Add rework, change orders and claims that name the owner, and a small problem at the bottom of the ladder gets expensive at the top. Specify Stub-EASE II™ and take the hazard off your site.",
+    "heading": "A safer deck at the bottom of the ladder pays off at the top.",
+    "body": "Every deck of your building can pour with no conduit Stub-Ups to trip over. A safer job helps your contractors’ EMR and insurance costs, and those costs are built into their bids. On an owner-controlled insurance program, the benefit comes straight to you. Add less rework and fewer change orders, and a simple decision at the bottom of the ladder pays off at the top. Specify Stub-EASE II™ and take the hazard off your site.",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
-        "title": "Insurance costs flow uphill",
-        "body": "Injuries on your job drive the insurance costs built into every bid, and on an OCIP or other wrap-up you carry them directly. Fewer hazards on the deck means fewer chances for a claim."
+        "title": "Safety flows uphill",
+        "body": "Fewer hazards on the deck means fewer chances for a claim. That matters to the insurance costs built into every bid, and on an OCIP or other wrap-up you see it directly."
       },
       {
         "title": "Worth raising with your insurer",
         "body": "Taking a known trip hazard off every deck is worth raising with your insurer or broker when you set coverage for the job. Tell them the hazard is designed out, not just marked."
       },
       {
-        "title": "Claims can name the owner",
-        "body": "A trip-and-fall on your site can put your name on the lawsuit, no matter whose conduit it was."
+        "title": "Protect your project’s good name",
+        "body": "A deck free of conduit Stub-Ups takes a common trip-and-fall hazard off your site for every trade, whoever’s conduit it is."
       },
       {
-        "title": "No rework, no change orders",
-        "body": "Damaged raceway turns into repair work, change orders and schedule time. Stub-EASE II™ leaves nothing above the slab to damage."
+        "title": "Schedule and budget stay on track",
+        "body": "Stub-EASE II™ leaves nothing above the slab, so raceways stay intact and your schedule stays free of repair work and change orders."
       }
     ],
     "steps": [
@@ -177,7 +177,7 @@ export const roles = [
     "id": "engineer",
     "label": "Engineer / Specifier",
     "heading": "Knowledge is power. The drawing sets the standard.",
-    "body": "Contractors pick the means and methods, and without direction a slab ends up full of conduit Stub-Ups. Knowing there is a product that eliminates them gives you the power to set the condition on the drawing and in the spec. One line in Division 26 sets the condition before anyone bids it: no conduit projecting above the finished slab. Stub-EASE II™ gives you a product, catalog numbers and submittal data to hold that line.",
+    "body": "Contractors pick the means and methods, and your direction on the drawing gives them a clean slab to build to. Knowing there is a product that eliminates them gives you the power to set the condition on the drawing and in the spec. One line in Division 26 sets the condition before anyone bids it: no conduit projecting above the finished slab. Stub-EASE II™ gives you a product, catalog numbers and submittal data to hold that line.",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
@@ -251,7 +251,7 @@ export const roles = [
     "id": "insurer",
     "label": "Insurer / Risk Control",
     "heading": "Knowledge is power. Recommend the remedy before the claim.",
-    "body": "Trip, fall and impalement claims on concrete decks get paid by somebody, and in wrap-up programs that’s you. Conduit Stub-Ups are a predictable hazard that shows up on every elevated deck pour. Your risk-control consultants walk these sites. When a remedy exists, recommending it is part of the job.",
+    "body": "Conduit Stub-Ups are a predictable hazard on every elevated deck pour, and now there is a clear remedy. Your risk-control consultants walk these sites, and in wrap-up programs every claim avoided benefits your program directly. Knowing the remedy exists gives your consultants a simple, positive recommendation to make.",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
@@ -290,7 +290,7 @@ export const roles = [
     "id": "distributor",
     "label": "Distributor / Rep",
     "heading": "Every contractor knows conduit Stub-Ups. Your reps sell the answer.",
-    "body": "The problem is on every commercial concrete job in North America. Every contractor has tripped over a conduit Stub-Up, paid a back-charge over one, or reported a near-miss on one. Stub-EASE II™ removes the condition. It’s easy to position, easy to train on and easy to stock.",
+    "body": "The problem is on every commercial concrete job in North America. Every contractor has worked around conduit Stub-Ups, and now there is a product that removes them. Stub-EASE II™ gives your customers a clear deck. It’s easy to position, easy to train on and easy to stock.",
     "quote": "Plan the work; work the plan. A little bit of pre-planning goes a long way.",
     "benefits": [
       {
@@ -313,7 +313,7 @@ export const roles = [
     "steps": [
       "Ask the customer about the field condition: elevated deck or below-slab?",
       "Match the product.",
-      "Lead with the hazard and back-charge story.",
+      "Lead with the clear-deck story: no Stub-Ups, no repairs, no back-charges.",
       "Restock the same catalog numbers job after job."
     ],
     "btn": {
