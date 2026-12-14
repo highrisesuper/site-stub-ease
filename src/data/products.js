@@ -7,7 +7,7 @@ export const submittals = [
   {
     title: 'Stub-EASE® Pocket Former Submittal',
     description:
-      'Submittal for the original Stub-EASE® pocket former for slab-on-grade and large pours: trade sizes 1/2" to 1-1/2", bill of materials, resin, colorant and foam data, and certification block.',
+      'Submittal for the original Stub-EASE® pocket former for slab-on-grade and large pours: trade sizes 1/2" to 1-1/2", dimensions for all sizes, dimensioned drawings, bill of materials, resin, colorant and foam data, and certification block.',
     url: '/documents/CSUE_StubEASE_Submittal_RevE.pdf',
   },
   {
