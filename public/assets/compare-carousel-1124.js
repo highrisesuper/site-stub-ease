@@ -3,6 +3,8 @@
  * Before/After carousel slider with draggable divider.
  * Pairs cycle automatically; each pair can have image or video on either side.
  * Auto-advances every INTERVAL ms. Pauses on user interaction, resumes after.
+ * 2026-12-14: a slide with a video stays up until its video has played all the
+ * way through, and the video always starts from the beginning when the slide comes up.
  */
 
 (function () {
@@ -71,6 +73,7 @@
   let autoTimer    = null;
   let resumeTimer  = null;
   let activeVideo  = null;
+  let autoOn       = false;
 
   /* ─── Build DOM ─── */
   function buildSlider() {
@@ -169,8 +172,14 @@
     const vid = goodEl.querySelector('video');
     if (vid) {
       vid.muted = true;
-      vid.loop  = true;
+      vid.loop  = false;          // play once so we know when it has finished
       vid.playsInline = true;
+      try { vid.currentTime = 0; } catch (e) {}
+      vid.addEventListener('ended', () => {
+        if (vid !== activeVideo) return;
+        if (autoOn) { advance(); }
+        else { vid.currentTime = 0; vid.play().catch(() => {}); } // user is on this slide: replay
+      });
       vid.play().catch(() => {});
       activeVideo = vid;
     }
@@ -208,7 +217,7 @@
     const poster = pair.goodPoster || '';
 
     if (type === 'video') {
-      return `<video src="${src}" autoplay muted loop playsinline poster="${poster}"
+      return `<video src="${src}#t=0" muted playsinline preload="auto" poster="${poster}"
                 aria-label="${alt}" style="width:100%;height:100%;object-fit:cover;display:block;"></video>`;
     }
     return `<img src="${src}" alt="${alt}" style="width:100%;height:100%;object-fit:cover;display:block;" draggable="false">`;
@@ -289,15 +298,36 @@
   }
 
   /* ─── Auto-advance ─── */
+  function advance() {
+    clearTimeout(autoTimer);
+    autoTimer = null;
+    goTo((currentPair + 1) % PAIRS.length);
+    scheduleNext();
+  }
+
+  // Image slides stay up INTERVAL ms. Video slides stay up until the video ends
+  // (the 'ended' handler advances); a safety timer covers a video that never loads.
+  function scheduleNext() {
+    clearTimeout(autoTimer);
+    autoTimer = null;
+    if (!autoOn) return;
+    const v = activeVideo;
+    if (v) {
+      const left = (v.duration && isFinite(v.duration)) ? (v.duration - (v.currentTime || 0)) : 30;
+      autoTimer = setTimeout(advance, Math.max(left, 1) * 1000 + 3000);
+    } else {
+      autoTimer = setTimeout(advance, INTERVAL);
+    }
+  }
+
   function startAuto() {
-    autoTimer = setInterval(() => {
-      const next = (currentPair + 1) % PAIRS.length;
-      goTo(next);
-    }, INTERVAL);
+    autoOn = true;
+    scheduleNext();
   }
 
   function pauseAuto() {
-    clearInterval(autoTimer);
+    autoOn = false;
+    clearTimeout(autoTimer);
     autoTimer = null;
     clearTimeout(resumeTimer);
     resumeTimer = null;
@@ -306,7 +336,7 @@
   function scheduleResume() {
     clearTimeout(resumeTimer);
     resumeTimer = setTimeout(() => {
-      if (!autoTimer) startAuto();
+      if (!autoOn) startAuto();
     }, RESUME_MS);
   }
 
