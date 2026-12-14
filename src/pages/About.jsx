@@ -39,11 +39,17 @@ export default function About() {
             <p className="mt-4 text-steel-soft">
               Stub-EASE® was born from a career in high-rise construction as a General Superintendent — managing crews, managing risk, and managing the inevitable chaos of a concrete pour. Between 2002 and 2004, on the University Center of Chicago project, built by what is today the No. 1 contractor in the U.S., a worker tripped on an unprotected conduit Stub-Up. The settlement that followed exceeded <strong className="text-steel-bright">$1.3 million</strong>.
             </p>
+            <blockquote className="mt-6 border-l-2 border-signal pl-5">
+              <p className="font-display text-lg italic text-steel-bright">
+                "Before I created this product line, I didn't know any better either. Like everyone else, I saw conduit Stub-Ups as a necessary evil and wished somebody would give me the tools to fix it. It started simply as me trying to eliminate a safety hazard on one of my job sites. If there's one thing I've done, it's made people aware that there is a means and method to eliminate this issue instead of mitigating it."
+              </p>
+              <div className="mono-label mt-3 text-xs text-steel-soft">— Founder, CSUE Technologies, Inc.</div>
+            </blockquote>
             <p className="mt-4 text-steel-soft">
               Responsibility for that job site didn't end with the incident. It drove twenty years of product development — not in a lab, but on job sites, with electricians, with concrete finishers, with the people who actually have to deal with Stub-Ups every single day.
             </p>
             <p className="mt-4 text-steel-soft">
-              The result is <strong className="text-steel-bright">Stub-EASE II™</strong> — a complete, engineered system that eliminates conduit Stub-Up hazards before the pour, leaves a protected sleeve above finished slab, and extracts in seconds with a standard impact driver.
+              The result is <strong className="text-steel-bright">Stub-EASE II™</strong> — a complete, engineered system that eliminates conduit Stub-Up hazards before the pour, leaves the Convex Cap at the top of slab with nothing above it, and extracts in seconds with a standard impact driver.
             </p>
           </Reveal>
         </div>

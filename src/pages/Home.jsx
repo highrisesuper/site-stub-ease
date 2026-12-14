@@ -300,6 +300,9 @@ export default function Home() {
             <h2 className="mt-3 font-display text-3xl font-semibold text-steel-bright md:text-4xl">
               Built for Every Trade on the Deck
             </h2>
+            <p className="mt-4 max-w-3xl text-steel-soft">
+              For years, everyone on the deck treated conduit Stub-Ups as a necessary evil, because nobody had the tools to do it any other way. Now there is a means and method to eliminate the hazard instead of mitigating it. Knowing that gives every trade the power to plan it out before the pour.
+            </p>
           </Reveal>
           <div className="mt-12">
             <RoleTabs />
