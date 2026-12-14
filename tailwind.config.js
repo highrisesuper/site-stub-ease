@@ -13,9 +13,9 @@ export default {
           bright: '#E9ECF1',
         },
         signal: {
-          DEFAULT: '#FF9900',
-          dim: '#B36B00',
-          glow: '#FFB347',
+          DEFAULT: '#FF5A1F',
+          dim: '#B4441C',
+          glow: '#FF8A4C',
         },
       },
       fontFamily: {
@@ -25,14 +25,14 @@ export default {
       },
       backgroundImage: {
         blueprint:
-          'linear-gradient(rgba(255, 153, 0,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 153, 0,0.06) 1px, transparent 1px)',
+          'linear-gradient(rgba(255,90,31,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,90,31,0.06) 1px, transparent 1px)',
       },
       backgroundSize: {
         grid: '48px 48px',
         'grid-sm': '24px 24px',
       },
       boxShadow: {
-        signal: '0 0 40px -8px rgba(255, 153, 0,0.55)',
+        signal: '0 0 40px -8px rgba(255,90,31,0.55)',
       },
     },
   },
