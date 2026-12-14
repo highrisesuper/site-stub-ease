@@ -11,6 +11,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Keep #section targets clear of the fixed navigation bar. */
+[id] {
+  scroll-margin-top: 72px;
+}
+
 body {
   cursor: none;
 }
