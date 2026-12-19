@@ -116,7 +116,14 @@ export default function LoadScreen({ onDone }) {
           <div className="bp-grid pointer-events-none absolute inset-0 opacity-20" />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-void via-transparent to-void" />
 
-          <div className="hud-frame relative w-full max-w-sm border border-signal/30 bg-black sm:max-w-md md:max-w-lg">
+          <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg">
+            {/* separate blurred glow layer: stays visible around the white video frames (box-shadow on a video's parent can drop out on iOS Safari) */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -inset-4 bg-signal/45 blur-2xl"
+              style={{ transform: 'translateZ(0)', WebkitTransform: 'translateZ(0)' }}
+            />
+          <div className="hud-frame relative w-full border border-signal/30 bg-black">
             <video
               ref={setVideoNode}
               src="/videos/stub-ease-ii-loader.mp4"
@@ -131,6 +138,7 @@ export default function LoadScreen({ onDone }) {
               onError={handleBlocked}
               className="block h-auto w-full"
             />
+          </div>
           </div>
 
           {/* progress bar tied to actual video playback */}
