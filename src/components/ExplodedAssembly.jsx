@@ -59,14 +59,6 @@ export default function ExplodedAssembly() {
           style={{ rotate: rigRotate, transformStyle: 'preserve-3d' }}
           className="relative flex w-full max-w-3xl items-center justify-between px-8 sm:px-12"
         >
-          {/* corner reticle frame around the whole stage */}
-          <div className="pointer-events-none absolute -inset-6 hidden sm:block">
-            <span className="absolute left-0 top-0 h-5 w-5 border-l border-t border-signal/40" />
-            <span className="absolute right-0 top-0 h-5 w-5 border-r border-t border-signal/40" />
-            <span className="absolute bottom-0 left-0 h-5 w-5 border-b border-l border-signal/40" />
-            <span className="absolute bottom-0 right-0 h-5 w-5 border-b border-r border-signal/40" />
-          </div>
-
           {/* vertical scanning HUD line sweeping across the rig */}
           <motion.div
             style={{ opacity: scanOpacity, left: scanX }}
