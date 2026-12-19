@@ -67,6 +67,12 @@ body {
 /* Corner bracket HUD frame */
 .hud-frame {
   position: relative;
+  /* orange halo behind every framed box (Jeff, Dec 18, 2026) */
+  box-shadow: 0 0 40px -8px rgba(255, 90, 31, 0.55);
+  transition: box-shadow 0.3s ease;
+}
+.hud-frame:hover {
+  box-shadow: 0 0 48px -6px rgba(255, 90, 31, 0.7);
 }
 .hud-frame::before,
 .hud-frame::after {

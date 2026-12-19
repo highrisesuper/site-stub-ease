@@ -116,7 +116,7 @@ export default function LoadScreen({ onDone }) {
           <div className="bp-grid pointer-events-none absolute inset-0 opacity-20" />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-void via-transparent to-void" />
 
-          <div className="hud-frame relative w-full max-w-sm border border-signal/30 bg-black sm:max-w-md md:max-w-lg">
+          <div style={{ boxShadow: "none" }} className="hud-frame relative w-full max-w-sm border border-signal/30 bg-black sm:max-w-md md:max-w-lg">
             <video
               ref={setVideoNode}
               src="/videos/stub-ease-ii-loader.mp4"
