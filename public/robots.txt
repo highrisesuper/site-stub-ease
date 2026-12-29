@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /call-confirmed
+
+Sitemap: https://www.stubease.com/sitemap.xml
