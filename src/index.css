@@ -16,14 +16,26 @@ html {
   scroll-margin-top: 72px;
 }
 
-body {
-  cursor: none;
+/* Orange dot drawn by the computer itself, so it cannot lag behind the mouse. */
+@media (min-width: 901px) and (hover: hover) {
+  body {
+    cursor: url('/cursors/dot.svg') 16 16, auto;
+  }
+  a[href],
+  button:not(:disabled),
+  [role='button'],
+  [data-cursor-hover]:not(input):not(textarea):not(:disabled),
+  input[type='submit'],
+  input[type='button'],
+  input[type='checkbox'],
+  input[type='radio'],
+  select,
+  summary {
+    cursor: url('/cursors/dot-hover.svg') 16 16, pointer;
+  }
 }
 
 @media (max-width: 900px), (hover: none) {
-  body {
-    cursor: auto;
-  }
   .cursor-glow {
     display: none !important;
   }
