@@ -29,7 +29,12 @@
     },
     {
       "source": "/documents/CSUE_StubEASE_Safety_Positioning_RevB.pdf",
-      "destination": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf",
+      "destination": "/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CSUE_StubEASE_Safety_Positioning_RevC.pdf",
+      "destination": "/documents/CSUE_StubEASE_Safety_Positioning_RevD.pdf",
       "permanent": true
     },
     {
